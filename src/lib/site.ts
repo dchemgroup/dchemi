@@ -13,6 +13,10 @@ export const SITE = {
   phoneHref: 'tel:+8615866781826',
   whatsapp: 'https://wa.me/8615866781826',
   logo: '/images/logo.png',
+  /** Header / footer mark: 80 px, covers a 40 px display at 2x. */
+  logoSmall: '/images/logo-80.png',
+  /** Default social card, 1.91:1, used when a page has no specific image. */
+  brandOg: '/images/brand-1200x630.png',
   logoWidth: 512,
   logoHeight: 512,
   addressCountry: 'CN',
