@@ -42,7 +42,6 @@ export const NAV = [
   { href: '/compare', label: 'Compare' },
   { href: '/peppedia', label: 'PepPedia' },
   { href: '/about-compliance', label: 'About' },
-  { href: '/rfq', label: 'Request Quote' },
 ] as const;
 
 export function money(value: number | null | undefined, currency = 'USD'): string {
