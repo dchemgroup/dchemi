@@ -2,7 +2,7 @@
 
 > For Research, Laboratory, and Analytical Use Only. Not for Human or Veterinary Use.
 
-Source: https://dchemi.com · generated 2026-11-26 · currency USD · unit Kit (10 vials)
+Source: https://dchemi.com · generated 2026-11-28 · currency USD · unit Kit (10 vials)
 Products in this category: 15
 Index: https://dchemi.com/llms.txt · Full dataset: https://dchemi.com/llms-full.txt
 
@@ -25,7 +25,7 @@ Index: https://dchemi.com/llms.txt · Full dataset: https://dchemi.com/llms-full
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $6.62 – $15.32 per kit (USD)
-- Last reviewed: 2026-11-26
+- Last reviewed: 2026-11-28
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -63,7 +63,7 @@ A: Acetic Acid is stocked in 3 pack sizes (3 mL, 5 mL, 10 mL), 10 vials per kit,
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $12.76 – $20.00 per kit (USD)
-- Last reviewed: 2026-11-26
+- Last reviewed: 2026-11-28
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -100,7 +100,7 @@ A: Acetic Acid Water 0.6% is stocked in 2 pack sizes (3 mL, 10 mL), 10 vials per
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $7.96 – $11.26 per kit (USD)
-- Last reviewed: 2026-11-26
+- Last reviewed: 2026-11-28
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -137,7 +137,7 @@ A: Bacteriostatic Water is stocked in 2 pack sizes (3 mL, 10 mL), 10 vials per k
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $13.60 – $20.00 per kit (USD)
-- Last reviewed: 2026-11-26
+- Last reviewed: 2026-11-28
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -174,7 +174,7 @@ A: Bacteriostatic Water is stocked in 2 pack sizes (3 mL, 10 mL), 10 vials per k
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $13.60 – $20.00 per kit (USD)
-- Last reviewed: 2026-11-26
+- Last reviewed: 2026-11-28
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -211,7 +211,7 @@ A: Bacteriostatic Water 0.9% Benzyl Alcohol is stocked in 2 pack sizes (3 mL, 10
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $10.20 – $18.00 per kit (USD)
-- Last reviewed: 2026-11-26
+- Last reviewed: 2026-11-28
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -249,7 +249,7 @@ A: Benzyl Alcohol 0.9% is stocked in 3 pack sizes (3 mL, 5 mL, 10 mL), 10 vials 
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $21.90 – $61.28 per kit (USD)
-- Last reviewed: 2026-11-26
+- Last reviewed: 2026-11-28
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -290,7 +290,7 @@ A: L-Carnitine is stocked in 6 pack sizes (2 mg, 10 mL, 200 mg, 400 mg, 600 mg, 
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $50.32 – $59.20 per kit (USD)
-- Last reviewed: 2026-11-26
+- Last reviewed: 2026-11-28
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -326,7 +326,7 @@ A: Lipo-C is stocked in 1 pack size (10 mL), 10 vials per kit, MOQ 1 kit. At 1�
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $88.40 – $104.46 per kit (USD)
-- Last reviewed: 2026-11-26
+- Last reviewed: 2026-11-28
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -363,7 +363,7 @@ A: MIC (Lipo-C with B12) is stocked in 2 pack sizes (10 mg, 10 mL), 10 vials per
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $25.50 – $30.00 per kit (USD)
-- Last reviewed: 2026-11-26
+- Last reviewed: 2026-11-28
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -399,7 +399,7 @@ A: Vitamin B Complex Injection is stocked in 1 pack size (2 mL), 10 vials per ki
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $40.26 – $47.36 per kit (USD)
-- Last reviewed: 2026-11-26
+- Last reviewed: 2026-11-28
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -435,7 +435,7 @@ A: Vitamin B12 is stocked in 1 pack size (1 mg), 10 vials per kit, MOQ 1 kit. At
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $10.20 – $12.00 per kit (USD)
-- Last reviewed: 2026-11-26
+- Last reviewed: 2026-11-28
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -471,7 +471,7 @@ A: Vitamin B12 Injection is stocked in 1 pack size (1 mL), 10 vials per kit, MOQ
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $25.50 – $30.00 per kit (USD)
-- Last reviewed: 2026-11-26
+- Last reviewed: 2026-11-28
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -507,7 +507,7 @@ A: Vitamin B6 Injection is stocked in 1 pack size (2 mL), 10 vials per kit, MOQ 
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $10.20 – $12.00 per kit (USD)
-- Last reviewed: 2026-11-26
+- Last reviewed: 2026-11-28
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -543,7 +543,7 @@ A: Vitamin C Injection is stocked in 1 pack size (2 mL), 10 vials per kit, MOQ 1
 - Pack size: 6 vials per kit
 - Price unit: USD per kit of 6 vials
 - Price range: $57.80 – $68.00 per kit (USD)
-- Last reviewed: 2026-11-26
+- Last reviewed: 2026-11-28
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |

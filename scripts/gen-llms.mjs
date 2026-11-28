@@ -218,7 +218,7 @@ idx.push(`- Catalogue size: ${data.productCount} products · ${data.products.red
 idx.push('- Currency and unit: USD per kit (10 vials per kit)');
 idx.push('- Quality: RP-HPLC purity ≥99.0%, ESI-MS identity, lot-specific COA per batch');
 idx.push('- Storage: lyophilized powder at -20 °C; solutions at 2–8 °C');
-idx.push('- Ordering: email info@dchemi.com or WhatsApp +86 15866781826 (RFQ, no checkout)');
+idx.push('- Ordering: email info@dchemi.com or WhatsApp +86 15725127839 (RFQ, no checkout)');
 idx.push(`- Generated: ${TODAY} · every dataset page carries its own \`Last reviewed\` date`);
 idx.push('');
 idx.push('## Category datasets');

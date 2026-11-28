@@ -33,7 +33,7 @@ export const COMPARISONS: Comparison[] = [
     b: 'tirzepatide',
     title: 'Semaglutide vs Tirzepatide — Analytical Comparison | Dchemi',
     description:
-      'Side-by-side comparison of semaglutide and tirzepatide: backbone length, receptor class, fatty-acid acylation, molecular formula and weight, CAS numbers, and per-kit catalogue pricing.',
+      'Semaglutide vs tirzepatide: backbone length, receptor class, acylation, formula, mass, CAS numbers and per-kit pricing.',
     lead:
       'Semaglutide is a 31-residue acylated GLP-1 receptor agonist; tirzepatide is a 39-residue dual GIP/GLP-1 receptor agonist.',
     intro: [
@@ -77,7 +77,7 @@ export const COMPARISONS: Comparison[] = [
     b: 'tb-500-thymosin-beta-4-fragment',
     title: 'BPC-157 vs TB-500 — Analytical Comparison | Dchemi',
     description:
-      'BPC-157 (15-residue, 1419.5 Da) compared with TB-500, the 7-residue acetylated thymosin β4 fragment (889 Da): sequence, formula, CAS, stability notes and catalogue pricing.',
+      'BPC-157 (15 residues, 1419.5 Da) vs TB-500 (7-residue thymosin β4 fragment, 889 Da): sequence, formula, CAS and pricing.',
     lead:
       'BPC-157 is a 15-residue synthetic peptide; TB-500 is the acetylated 7-residue actin-binding fragment of thymosin β4 — an order of magnitude smaller.',
     intro: [
@@ -120,7 +120,7 @@ export const COMPARISONS: Comparison[] = [
     b: 'ahk-cu',
     title: 'GHK-Cu vs AHK-Cu — Analytical Comparison | Dchemi',
     description:
-      'GHK-Cu (Gly-His-Lys copper complex, 403.93 Da) versus AHK-Cu (Ala-His-Lys copper complex, 415.94 Da): tripeptide sequence, formula, CAS, and handling differences.',
+      'GHK-Cu (Gly-His-Lys copper complex, 403.93 Da) vs AHK-Cu (Ala-His-Lys, 415.94 Da): sequence, formula, CAS and handling.',
     lead:
       'GHK-Cu and AHK-Cu are both copper(II) tripeptide complexes; they differ by a single N-terminal residue — glycine versus alanine — and by 12 Da.',
     intro: [
@@ -162,7 +162,7 @@ export const COMPARISONS: Comparison[] = [
     b: 'ghrp-6',
     title: 'Ipamorelin vs GHRP-6 — Analytical Comparison | Dchemi',
     description:
-      'Ipamorelin (5 residues, 711.9 Da) versus GHRP-6 (6 residues, 873.0 Da): non-natural residues, amidation, CAS numbers, and why their LC-MS behaviour differs.',
+      'Ipamorelin (5 residues, 711.9 Da) vs GHRP-6 (6 residues, 873.0 Da): residues, amidation, CAS and LC-MS behaviour.',
     lead:
       'Ipamorelin is a pentapeptide GH secretagogue with a 2-naphthylalanine residue; GHRP-6 is a hexapeptide built on a different non-natural scaffold.',
     intro: [
@@ -205,7 +205,7 @@ export const COMPARISONS: Comparison[] = [
     b: 'semax',
     title: 'Selank vs Semax — Analytical Comparison | Dchemi',
     description:
-      'Selank (TKPRPGP, 751.9 Da) versus Semax (MEHFPGP, 813.9 Da): both heptapeptides, different origins, sequences, CAS numbers and assay considerations.',
+      'Selank (TKPRPGP, 751.9 Da) vs Semax (MEHFPGP, 813.9 Da): heptapeptide sequences, origins, CAS and assay notes.',
     lead:
       'Selank and Semax are both heptapeptides, but they are unrelated in sequence: Selank is a tuftsin analogue, Semax an ACTH(4–7) analogue.',
     intro: [
@@ -247,7 +247,7 @@ export const COMPARISONS: Comparison[] = [
     b: 'melanotan-ii-mt-2',
     title: 'Melanotan I vs Melanotan II — Analytical Comparison | Dchemi',
     description:
-      'Melanotan I (afamelanotide, linear 13-residue, 1646.8 Da) versus Melanotan II (cyclic 7-residue lactam, 1024.2 Da): sequence architecture, CAS and handling.',
+      'Melanotan I (linear 13-residue, 1646.8 Da) vs Melanotan II (cyclic 7-residue, 1024.2 Da): architecture, CAS and handling.',
     lead:
       'Melanotan I is a linear 13-residue α-MSH analogue; Melanotan II is a cyclic 7-residue lactam — different backbone, different molecular weight, different handling.',
     intro: [
@@ -289,7 +289,7 @@ export const COMPARISONS: Comparison[] = [
     b: 'sermorelin-acetate',
     title: 'CJC-1295 vs Sermorelin — Analytical Comparison | Dchemi',
     description:
-      'CJC-1295 (DAC-conjugated GRF(1-29), 3647.2 Da) versus sermorelin (GRF(1-29), 3357.9 Da): the DAC conjugation, mass shift, CAS numbers and assay implications.',
+      'CJC-1295 (DAC-conjugated GRF(1-29), 3647.2 Da) vs sermorelin (GRF(1-29), 3357.9 Da): DAC, mass shift, CAS and assays.',
     lead:
       'Both are built on the GRF(1–29) backbone; CJC-1295 adds a maleimidopropionic acid–DAC conjugate that raises the mass by roughly 289 Da.',
     intro: [
@@ -331,7 +331,7 @@ export const COMPARISONS: Comparison[] = [
     b: 'tirzepatide',
     title: 'Retatrutide vs Tirzepatide — Analytical Comparison | Dchemi',
     description:
-      'Retatrutide (triple GCGR/GIP/GLP-1 agonist, 4731 Da) versus tirzepatide (dual GIP/GLP-1 agonist, 4813 Da): receptor profile, sequence length, CAS and mass differences.',
+      'Retatrutide (triple GCGR/GIP/GLP-1 agonist, 4731 Da) vs tirzepatide (dual GIP/GLP-1, 4813 Da): receptors, CAS and mass.',
     lead:
       'Retatrutide and tirzepatide are both 39-residue acylated incretin peptides; retatrutide adds glucagon-receptor activity to the GIP/GLP-1 profile.',
     intro: [

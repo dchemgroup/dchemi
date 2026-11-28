@@ -21,9 +21,9 @@ export const CATEGORY_PAGES: CategoryPage[] = [
     slug: 'glp1-metabolic',
     navLabel: 'Metabolic',
     h1: 'GLP-1, GIP and Metabolic Research Peptides',
-    title: 'GLP-1 & Metabolic Peptides — Kits, COA & Tier Pricing | Dchemi',
+    title: 'GLP-1 & Metabolic Peptides — Kits & COA | Dchemi',
     description:
-      'Semaglutide, tirzepatide, retatrutide, liraglutide and related incretin research peptides, supplied as 10-vial lyophilized kits with batch COA and per-kit tier pricing.',
+      'Semaglutide, tirzepatide, retatrutide, liraglutide and related incretin peptides as 10-vial kits with batch COA and tier pricing.',
     intro: [
       'This category covers incretin-mimetic and metabolic research peptides: GLP-1 receptor agonists, dual GIP/GLP-1 agonists, triple agonists, amylin analogues and small-molecule metabolic tool compounds. The catalogue carries sixteen products in this group, supplied as lyophilized powder in 10-vial kits.',
       'The analytical differences inside the group are substantial. Backbones range from 31 residues (semaglutide) to 39 residues (tirzepatide, retatrutide), and most carry a fatty-acid side chain that dominates reversed-phase retention. Mass, acylation chemistry and receptor profile — not trade name — are what a validated method has to key on, and each product page states the parameters the catalogue actually holds.',
@@ -65,7 +65,7 @@ export const CATEGORY_PAGES: CategoryPage[] = [
     h1: 'Repair & Recovery Research Peptides',
     title: 'Repair & Recovery Peptides — Kits & COA | Dchemi',
     description:
-      'BPC-157, TB-500, LL-37, KPV, thymosin alpha-1 and related repair-research peptides in 10-vial lyophilized kits, with batch COA and per-kit tier pricing.',
+      'BPC-157, TB-500, LL-37, KPV, thymosin alpha-1 and related repair-research peptides in 10-vial kits with COA and tier pricing.',
     intro: [
       'The repair and recovery group collects peptides that appear in tissue-repair-adjacent research: gastric-derived fragments, thymosin fragments, antimicrobial peptides and short immunomodulatory sequences. It is a structurally heterogeneous set — sequence length in this category runs from seven residues (TB-500, KPV) to thirty-seven (LL-37).',
       'Because the group is heterogeneous, the catalogue is explicit about what is known and what is not. Products with a published CAS number and molecular formula carry them on the page; the rest state that chemistry is published in the batch certificate of analysis rather than guessing at a value.',
@@ -149,7 +149,7 @@ export const CATEGORY_PAGES: CategoryPage[] = [
     h1: 'Growth Hormone Secretagogue Research Peptides',
     title: 'GH Secretagogues — Ipamorelin, GHRP-6, CJC-1295 | Dchemi',
     description:
-      'GHRH analogues and ghrelin-receptor mimetics — ipamorelin, GHRP-6, GHRP-2, hexarelin, CJC-1295, sermorelin, tesamorelin — supplied as 10-vial kits with COA.',
+      'GHRH analogues and ghrelin mimetics — ipamorelin, GHRP-6, GHRP-2, hexarelin, CJC-1295, sermorelin, tesamorelin — as 10-vial kits with COA.',
     intro: [
       'Growth hormone secretagogues split into two mechanistic families: GHRH analogues that act on the pituitary GHRH receptor (sermorelin, CJC-1295, tesamorelin) and ghrelin-receptor mimetics (ipamorelin, GHRP-2, GHRP-6, hexarelin). Most of the small ghrelin mimetics are heavily modified — D-amino acids, 2-naphthylalanine, Aib and a C-terminal amide — which is why they behave unlike typical linear peptides on HPLC.',
       'The practical consequence for a laboratory is that UV quantitation is unreliable for most of this group: only the tryptophan-containing sequences (GHRP-2, GHRP-6, hexarelin) have usable absorbance near 280 nm. For the rest, mass spectrometric detection or an established derivatisation method is needed.',
@@ -191,7 +191,7 @@ export const CATEGORY_PAGES: CategoryPage[] = [
     h1: 'Bioregulator & Longevity Research Peptides',
     title: 'Bioregulator Peptides — Short Peptides & Kits | Dchemi',
     description:
-      'Short synthetic bioregulator peptides — Epitalon, Pinealon, Cartalax, Livagen, Thymalin and related sequences — supplied as 10-vial lyophilized kits with batch COA.',
+      'Short bioregulator peptides — Epitalon, Pinealon, Cartalax, Livagen, Thymalin — supplied as 10-vial kits with batch COA.',
     intro: [
       'Bioregulators are short synthetic peptides — typically two to four residues — studied in the gerontology and tissue-specific research literature. Many share an acidic motif: Ala-Glu-Asp appears in several catalogue entries (Cartalax, Bronchogen, Cortagen, Livagen), while Epitalon is Ala-Glu-Asp-Gly and Pinealon is Glu-Asp-Arg.',
       'The practical caveat for this category is documentation. Public chemical databases hold only a subset of these sequences, so the catalogue marks a value as published only where it has been verified; the remainder states that the parameter is published in the batch COA. Buyers running regulated work should request the lot COA before committing.',
@@ -273,7 +273,7 @@ export const CATEGORY_PAGES: CategoryPage[] = [
     slug: 'ancillary',
     navLabel: 'Ancillary',
     h1: 'Reconstitution Solvents & Ancillary Reagents',
-    title: 'Ancillary Reagents — BAC Water, Acetic Acid, Vitamins | Dchemi',
+    title: 'Ancillary Reagents — BAC Water & Acetic Acid | Dchemi',
     description:
       'Bacteriostatic water, 0.6% acetic acid, benzyl alcohol and ancillary reagents supplied in 10-vial kits for laboratory reconstitution, with batch COA.',
     intro: [

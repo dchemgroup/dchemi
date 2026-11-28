@@ -9,9 +9,9 @@ export const SITE = {
   tagline: 'Research-Grade Peptides, Supplied by the Kit',
   legalName: 'Shandong Vicory Biotechnology Co., Ltd.',
   email: 'info@dchemi.com',
-  phone: '+86 15866781826',
-  phoneHref: 'tel:+8615866781826',
-  whatsapp: 'https://wa.me/8615866781826',
+  phone: '+86 15725127839',
+  phoneHref: 'tel:+8615725127839',
+  whatsapp: 'https://wa.me/8615725127839',
   logo: '/images/logo.png',
   /** Header / footer mark: 80 px, covers a 40 px display at 2x. */
   logoSmall: '/images/logo-80.png',

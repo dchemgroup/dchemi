@@ -2,7 +2,7 @@
 
 > For Research, Laboratory, and Analytical Use Only. Not for Human or Veterinary Use.
 
-Source: https://dchemi.com · generated 2026-11-26 · currency USD · unit Kit (10 vials)
+Source: https://dchemi.com · generated 2026-11-28 · currency USD · unit Kit (10 vials)
 Products in this category: 14
 Index: https://dchemi.com/llms.txt · Full dataset: https://dchemi.com/llms-full.txt
 
@@ -25,7 +25,7 @@ Index: https://dchemi.com/llms.txt · Full dataset: https://dchemi.com/llms-full
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $60.26 – $97.86 per kit (USD)
-- Last reviewed: 2026-11-26
+- Last reviewed: 2026-11-28
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -62,7 +62,7 @@ A: AHK-Cu is stocked in 2 pack sizes (50 mg, 100 mg), 10 vials per kit, MOQ 1 ki
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $67.12 – $78.96 per kit (USD)
-- Last reviewed: 2026-11-26
+- Last reviewed: 2026-11-28
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -98,7 +98,7 @@ A: Botulinum Toxin Type A is stocked in 1 pack size (100 IU), 10 vials per kit, 
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $58.60 – $68.94 per kit (USD)
-- Last reviewed: 2026-11-26
+- Last reviewed: 2026-11-28
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -134,7 +134,7 @@ A: Bremelanotide (PT-141) is stocked in 1 pack size (10 mg), 10 vials per kit, M
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $89.96 – $376.04 per kit (USD)
-- Last reviewed: 2026-11-26
+- Last reviewed: 2026-11-28
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -171,7 +171,7 @@ A: FOXO4-DRI is stocked in 2 pack sizes (2 mg, 10 mg), 10 vials per kit, MOQ 1 k
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $22.50 – $30.04 per kit (USD)
-- Last reviewed: 2026-11-26
+- Last reviewed: 2026-11-28
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -208,7 +208,7 @@ A: GHK-Cu is stocked in 2 pack sizes (50 mg, 100 mg), 10 vials per kit, MOQ 1 ki
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $13.50 – $180.00 per kit (USD)
-- Last reviewed: 2026-11-26
+- Last reviewed: 2026-11-28
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -248,7 +248,7 @@ A: Glutathione is stocked in 5 pack sizes (0.6 g, 1.5 g, 400 mg, 600 mg, 1500 mg
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $88.40 – $104.00 per kit (USD)
-- Last reviewed: 2026-11-26
+- Last reviewed: 2026-11-28
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -284,7 +284,7 @@ A: Healthy Hair, Skin & Nails Blend is stocked in 1 pack size (10 mL), 10 vials 
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $50.44 – $59.34 per kit (USD)
-- Last reviewed: 2026-11-26
+- Last reviewed: 2026-11-28
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -320,7 +320,7 @@ A: Lemon Bottle is stocked in 1 pack size (10 mL), 10 vials per kit, MOQ 1 kit. 
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $35.52 – $41.78 per kit (USD)
-- Last reviewed: 2026-11-26
+- Last reviewed: 2026-11-28
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -356,7 +356,7 @@ A: Matrixyl is stocked in 1 pack size (10 mg), 10 vials per kit, MOQ 1 kit. At 1
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $46.18 – $54.32 per kit (USD)
-- Last reviewed: 2026-11-26
+- Last reviewed: 2026-11-28
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -392,7 +392,7 @@ A: Melanotan I is stocked in 1 pack size (10 mg), 10 vials per kit, MOQ 1 kit. A
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $106.24 – $125.00 per kit (USD)
-- Last reviewed: 2026-11-26
+- Last reviewed: 2026-11-28
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -428,7 +428,7 @@ A: Melanotan II (MT-2) is stocked in 1 pack size (10 mg), 10 vials per kit, MOQ 
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $44.98 – $186.62 per kit (USD)
-- Last reviewed: 2026-11-26
+- Last reviewed: 2026-11-28
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -466,7 +466,7 @@ A: PNC-27 is stocked in 3 pack sizes (2 mg, 5 mg, 10 mg), 10 vials per kit, MOQ 
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $48.72 – $57.32 per kit (USD)
-- Last reviewed: 2026-11-26
+- Last reviewed: 2026-11-28
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -502,7 +502,7 @@ A: PTD-DBM is stocked in 1 pack size (1 mg), 10 vials per kit, MOQ 1 kit. At 1�
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $31.96 – $214.20 per kit (USD)
-- Last reviewed: 2026-11-26
+- Last reviewed: 2026-11-28
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
