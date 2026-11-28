@@ -22,6 +22,10 @@ export const SITE = {
   addressCountry: 'CN',
   addressRegion: 'Shandong',
   addressLocality: 'Jinan',
+  addressStreet: 'Building 5, Xinfeng Biology City, High-tech Zone',
+  fullAddress: 'Building 5, Xinfeng Biology City, High-tech Zone, Jinan, Shandong, China',
+  /** Optional: fill in once confirmed (Jinan High-tech Zone is 250101). */
+  postalCode: '',
   ruo: 'For Research, Laboratory, and Analytical Use Only. Not for Human or Veterinary Use.',
   ruoShort: 'Research use only. Not for human or veterinary use.',
   established: '2016',

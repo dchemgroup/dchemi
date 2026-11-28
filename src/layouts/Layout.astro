@@ -67,9 +67,11 @@ const organization = {
   ],
   address: {
     '@type': 'PostalAddress',
+    streetAddress: SITE.addressStreet,
     addressCountry: SITE.addressCountry,
     addressRegion: SITE.addressRegion,
     addressLocality: SITE.addressLocality,
+    ...(SITE.postalCode ? { postalCode: SITE.postalCode } : {}),
   },
   // GEO: founding year, known profiles and topic tags for entity consistency
   foundingDate: SITE.established,
