@@ -49,6 +49,50 @@ const specJson = JSON.stringify(
   }))
 );
 
+/* --------- Prefilled enquiry so the buyer only has to press send --------- */
+function tierForQty(tiers: { label: string; price: number }[] = [], qty: number) {
+  for (const t of tiers) {
+    const range = /(\d+)\s*[–-]\s*(\d+)/.exec(t.label);
+    if (range) {
+      if (qty >= Number(range[1]) && qty <= Number(range[2])) return t;
+      continue;
+    }
+    const open = /(\d+)\s*\+/.exec(t.label);
+    if (open && qty >= Number(open[1])) return t;
+  }
+  return tiers[0] ?? null;
+}
+
+function inquiryText(
+  spec: { label: string; vials: number; perKit: number | null; tiers?: { label: string; price: number }[] },
+  qty = 1
+) {
+  const tier = tierForQty(spec.tiers, qty);
+  const unit = tier?.price ?? spec.perKit ?? null;
+  const usd = (v: number) => `USD ${v.toFixed(2)}`;
+  return [
+    'Hello Dchemi,',
+    '',
+    'I would like a quotation for the following:',
+    '',
+    `Product: ${p.name}`,
+    `Short code: ${p.shortCode}`,
+    `Pack size: ${spec.label} (${spec.vials} vials per kit)`,
+    `Quantity: ${qty} ${qty === 1 ? 'kit' : 'kits'}`,
+    unit != null ? `Indicative unit price: ${usd(Number(unit))} per kit${tier ? ` (${tier.label})` : ''}` : null,
+    unit != null ? `Indicative total: ${usd(Number(unit) * qty)} ex-works` : null,
+    '',
+    'Please confirm stock, lead time, freight to my destination and the lot-specific COA.',
+    '',
+    'Thank you.',
+  ]
+    .filter((l): l is string => l !== null)
+    .join('\n');
+}
+
+const defaultInquiry = inquiryText(defaultSpec);
+const defaultSubject = `RFQ — ${p.name} (${defaultSpec.label} × 1 kit)`;
+
 /* ---------------------- Chemistry: real values take priority ---------------------- */
 // Show the real value when the data holds one; only fall back to the COA note otherwise (including blends).
 const COA_FALLBACK = 'Published in batch COA';
@@ -362,10 +406,10 @@ const summaryRows = [
               <span class="hidden sm:inline">Add to RFQ</span>
             </button>
             <div class="flex w-full gap-2 sm:contents">
-              <a href={`mailto:${SITE.email}?subject=${encodeURIComponent(`RFQ — ${p.name}`)}`} class="btn-secondary flex-1 justify-center !px-3 !py-2 sm:flex-none sm:!px-5 sm:!py-3">
+              <a id="cta-email" href={`mailto:${SITE.email}?subject=${encodeURIComponent(defaultSubject)}&body=${encodeURIComponent(defaultInquiry)}`} class="btn-secondary flex-1 justify-center !px-3 !py-2 sm:flex-none sm:!px-5 sm:!py-3">
                 Email Sales
               </a>
-              <a href={`${SITE.whatsapp}?text=${encodeURIComponent(`Hello Dchemi, I would like a quote for ${p.name} [${p.shortCode}].`)}`} target="_blank" rel="noopener" class="btn-secondary flex-1 justify-center !px-3 !py-2 sm:flex-none sm:!px-5 sm:!py-3">
+              <a id="cta-whatsapp" href={`${SITE.whatsapp}?text=${encodeURIComponent(defaultInquiry)}`} target="_blank" rel="noopener" class="btn-secondary flex-1 justify-center !px-3 !py-2 sm:flex-none sm:!px-5 sm:!py-3">
                 WhatsApp
               </a>
             </div>
@@ -556,7 +600,7 @@ const summaryRows = [
   </section>
 
   <script type="application/json" id="spec-data" set:html={specJson} />
-  <script is:inline define:vars={{ productName: p.name, productSlug: p.slug, shortCode: p.shortCode }}>
+  <script is:inline define:vars={{ productName: p.name, productSlug: p.slug, shortCode: p.shortCode, contactEmail: SITE.email, whatsappBase: SITE.whatsapp }}>
     (function () {
       var raw = document.getElementById('spec-data');
       var specs = raw ? JSON.parse(raw.textContent || '[]') : [];
@@ -567,11 +611,76 @@ const summaryRows = [
       var tiersEl = document.getElementById('sel-tiers');
       var addBtn = document.getElementById('sel-add');
       var qtyEl = document.getElementById('sel-qty');
+      var emailLink = document.getElementById('cta-email');
+      var waLink = document.getElementById('cta-whatsapp');
       var buttons = Array.prototype.slice.call(document.querySelectorAll('.js-spec'));
       var current = 0;
 
       function money(v) {
         return v == null ? 'RFQ' : '$' + Number(v).toFixed(2);
+      }
+
+      function currentQty() {
+        return Math.max(1, Math.min(9999, Number(qtyEl && qtyEl.value) || 1));
+      }
+
+      function tierForQty(tiers, qty) {
+        tiers = tiers || [];
+        for (var i = 0; i < tiers.length; i++) {
+          var label = tiers[i].label || '';
+          var range = /(\d+)\s*[–-]\s*(\d+)/.exec(label);
+          if (range) {
+            if (qty >= Number(range[1]) && qty <= Number(range[2])) return tiers[i];
+            continue;
+          }
+          var open = /(\d+)\s*\+/.exec(label);
+          if (open && qty >= Number(open[1])) return tiers[i];
+        }
+        return tiers[0] || null;
+      }
+
+      // Same wording as the server-rendered default, rebuilt for the live selection
+      function inquiryText(s, qty) {
+        var tier = tierForQty(s.tiers, qty);
+        var unit = tier && tier.price != null ? tier.price : s.perKit;
+        var usd = function (v) {
+          return 'USD ' + Number(v).toFixed(2);
+        };
+        var lines = [
+          'Hello Dchemi,',
+          '',
+          'I would like a quotation for the following:',
+          '',
+          'Product: ' + productName,
+          'Short code: ' + shortCode,
+          'Pack size: ' + s.label + ' (' + s.vials + ' vials per kit)',
+          'Quantity: ' + qty + (qty === 1 ? ' kit' : ' kits'),
+        ];
+        if (unit != null) {
+          lines.push('Indicative unit price: ' + usd(unit) + ' per kit' + (tier ? ' (' + tier.label + ')' : ''));
+          lines.push('Indicative total: ' + usd(Number(unit) * qty) + ' ex-works');
+        }
+        lines.push('');
+        lines.push('Please confirm stock, lead time, freight to my destination and the lot-specific COA.');
+        lines.push('');
+        lines.push('Thank you.');
+        return lines.join('\n');
+      }
+
+      function refreshContactLinks(s, qty) {
+        if (!s) return;
+        var text = inquiryText(s, qty);
+        var subject =
+          'RFQ — ' + productName + ' (' + s.label + ' × ' + qty + (qty === 1 ? ' kit' : ' kits') + ')';
+        if (emailLink) {
+          emailLink.setAttribute(
+            'href',
+            'mailto:' + contactEmail + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(text)
+          );
+        }
+        if (waLink) {
+          waLink.setAttribute('href', whatsappBase + '?text=' + encodeURIComponent(text));
+        }
       }
 
       // Recompute the payload from specs[current] so it can never drift from the selected pack size
@@ -632,6 +741,7 @@ const summaryRows = [
             (perVial != null ? '≈ ' + money(perVial) + ' / vial' : '') + ' · ' + (s.vials || 10) + ' vials/kit';
         }
         if (tiersEl) tiersEl.innerHTML = tiersHtml(s);
+        refreshContactLinks(s, currentQty());
         if (addBtn) {
           addBtn.dataset.payload = JSON.stringify(payloadFor(s));
           addBtn.setAttribute('aria-label', 'Add ' + productName + ' ' + s.label + ' to RFQ list');
@@ -647,6 +757,14 @@ const summaryRows = [
           select(i);
         });
       });
+
+      if (qtyEl) {
+        var syncQty = function () {
+          refreshContactLinks(specs[current], currentQty());
+        };
+        qtyEl.addEventListener('input', syncQty);
+        qtyEl.addEventListener('change', syncQty);
+      }
 
       if (addBtn) {
         addBtn.addEventListener('click', function () {
