@@ -74,12 +74,12 @@ const rows = [
 ];
 
 const mailSubject = `COA request — ${p.name} [${p.shortCode}]`;
-const mailBody = `Hello Dchemi sales,%0D%0A%0D%0APlease send the batch-specific COA (PDF) for:%0D%0AProduct: ${encodeURIComponent(
+const mailBody = `Hello Abel,%0D%0A%0D%0APlease send the batch-specific COA (PDF) for:%0D%0AProduct: ${encodeURIComponent(
   p.name
 )}%0D%0AShort code: ${p.shortCode}%0D%0ALot: ${p.coa.lotExample}%0D%0A%0D%0AThank you.`;
 const mailHref = `mailto:${SITE.email}?subject=${encodeURIComponent(mailSubject)}&body=${mailBody}`;
 const waHref = `${SITE.whatsapp}?text=${encodeURIComponent(
-  `Hello Dchemi, please send the batch COA (PDF) for ${p.name} [${p.shortCode}].`
+  `Hello Abel, please send the batch COA (PDF) for ${p.name} [${p.shortCode}].`
 )}`;
 ---
 
