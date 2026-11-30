@@ -1,6 +1,8 @@
 ---
 title: 'The B2B Peptide RFQ Checklist: 12 Questions Before You Order'
 description: 'A procurement checklist for laboratory buyers: what to ask about purity method, lot traceability, salt form, water content, end-use documentation, lead time and private label.'
+seoTitle: 'B2B Peptide RFQ Checklist: 12 Questions — PepPedia'
+seoDescription: 'A procurement checklist for lab buyers: purity method, lot traceability, salt form, water content, end-use documentation, lead time and private label.'
 category: sourcing
 tags: ['RFQ', 'procurement', 'supplier evaluation', 'documents']
 publishedAt: 2026-08-18

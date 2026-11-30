@@ -1,6 +1,8 @@
 ---
 title: 'Multi-Peptide Blends: Specification, Testing and Sourcing'
 description: 'What “fixed composition” means for peptide blends, why a single purity figure is not enough, and how to specify and verify a blend before you buy it.'
+seoTitle: 'Multi-Peptide Blends: Specification and Testing — PepPedia'
+seoDescription: 'What fixed composition means for peptide blends, why a single purity figure is not enough, and how to specify and verify a blend before you buy.'
 category: fundamentals
 tags: ['blend', 'formulation', 'specification', 'QC']
 publishedAt: 2026-08-11

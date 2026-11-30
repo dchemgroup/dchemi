@@ -21,6 +21,22 @@ const { Content, headings } = await render(entry);
 const { title, description, category, tags, publishedAt, updatedAt, readingMinutes, faqs, relatedPeptides } =
   entry.data;
 
+/* SERP metadata: clamp to the 60 / 155 budgets. The visible H1 and lead paragraph
+   keep `title` / `description` untouched; `seoTitle` / `seoDescription` override
+   them for the <title> tag and meta description only. */
+const TITLE_MAX = 60;
+const DESC_MAX = 155;
+const fit = (s: string, max: number) => {
+  if (s.length <= max) return s;
+  const cut = s.slice(0, max - 1);
+  const at = cut.lastIndexOf(' ');
+  return (at > max * 0.6 ? cut.slice(0, at) : cut).replace(/[\s,;:·—-]+$/, '') + '…';
+};
+const withSuffix = `${title} — PepPedia`;
+const resolvedSeoTitle = entry.data.seoTitle ?? (withSuffix.length <= TITLE_MAX ? withSuffix : title);
+const seoTitle = resolvedSeoTitle.length <= TITLE_MAX ? resolvedSeoTitle : fit(resolvedSeoTitle, TITLE_MAX);
+const seoDescription = fit(entry.data.seoDescription ?? description, DESC_MAX);
+
 const all = (await getCollection('peppedia')).sort(
   (a, b) => b.data.publishedAt.getTime() - a.data.publishedAt.getTime()
 );
@@ -76,8 +92,9 @@ const structured = faqLd ? [articleLd, faqLd] : [articleLd];
 ---
 
 <Layout
-  title={`${title} — PepPedia`}
-  description={description}
+  title={seoTitle}
+  exactTitle
+  description={seoDescription}
   path={`/peppedia/${entry.id}`}
   structuredData={structured}
 >

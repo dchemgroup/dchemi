@@ -10,6 +10,9 @@ const peppedia = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string(),
+    /** Optional SERP-only variants: keep the visible H1 / lead untouched. */
+    seoTitle: z.string().optional(),
+    seoDescription: z.string().optional(),
     category: z.enum(['fundamentals', 'analytics', 'handling', 'sourcing', 'chemistry']),
     tags: z.array(z.string()).default([]),
     publishedAt: z.coerce.date(),

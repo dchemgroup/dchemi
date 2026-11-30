@@ -1,6 +1,8 @@
 ---
 title: 'Analytical Testing of GLP-1, GIP and Amylin-Class Peptides'
 description: 'Why lipidated and modified metabolic peptides are harder to analyse than they look: aggregation, deamidation, carryover and the chromatography choices that separate a real 99% from a flattering one.'
+seoTitle: 'Analytical Testing of GLP-1 and GIP Peptides — PepPedia'
+seoDescription: 'Why lipidated metabolic peptides are harder to analyse than they look: aggregation, deamidation, carryover and chromatography that separates a real 99%.'
 category: analytics
 tags: ['GLP-1', 'LC-MS', 'aggregation', 'method development']
 publishedAt: 2026-09-08

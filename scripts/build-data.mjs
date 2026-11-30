@@ -445,6 +445,87 @@ function diversifyProduct(p) {
 
 products.forEach(diversifyProduct);
 
+/* ---------- SEO title / description ------------------------------------
+ * Priority when trimming (the brand is NOT part of the title: Google prints
+ * the site name on its own line from the WebSite/Organization schema):
+ *   1. name — spec × N Vials/Kit | COA
+ *   2. name — spec × N Vials/Kit            (drop COA)
+ *   3. name without its trailing (…) — spec × N Vials/Kit | COA
+ *   4. name without its trailing (…) — spec × N Vials/Kit
+ *   5. … × N Vials                          (last resort)
+ */
+const TITLE_MAX = 60;
+const DESC_MAX = 155;
+
+const stripTrailingParen = (s) => String(s).replace(/\s*\([^)]*\)\s*$/, '').trim();
+
+function fit(s, max) {
+  if (s.length <= max) return s;
+  const cut = s.slice(0, max - 1);
+  const at = cut.lastIndexOf(' ');
+  return (at > max * 0.6 ? cut.slice(0, at) : cut).replace(/[\s,;:·—-]+$/, '') + '…';
+}
+
+function seoTitle(p, withCode = false) {
+  const spec = p.specs[0]?.label ?? '';
+  const v = p.kitVials;
+  const name = p.name;
+  const short = stripTrailingParen(name);
+  const tag = withCode ? ` (${p.shortCode})` : '';
+  const tiers = [
+    `${name}${tag} — ${spec} × ${v} Vials/Kit | COA`,
+    `${name}${tag} — ${spec} × ${v} Vials/Kit`,
+    `${short}${tag} — ${spec} × ${v} Vials/Kit | COA`,
+    `${short}${tag} — ${spec} × ${v} Vials/Kit`,
+    `${short}${tag} — ${spec} × ${v} Vials`,
+  ];
+  return tiers.find((t) => t.length <= TITLE_MAX) ?? fit(tiers[0], TITLE_MAX);
+}
+
+function seoDescription(p, withCode = false) {
+  const spec = p.specs[0]?.label ?? '';
+  const v = p.kitVials;
+  const name = stripTrailingParen(p.name) + (withCode ? ` (${p.shortCode})` : '');
+  const from = p.priceFrom != null ? `$${Number(p.priceFrom).toFixed(2)}` : null;
+  const range =
+    p.priceFrom != null && p.priceTo != null
+      ? `USD $${Number(p.priceFrom).toFixed(2)}–$${Number(p.priceTo).toFixed(2)} per kit`
+      : from
+        ? `from ${from} per kit`
+        : null;
+  const tiers = [
+    range
+      ? `${name}: ${spec} × ${v} vials/kit, ${range}. RP-HPLC ≥99%, lot COA, B2B tier pricing. Research use only.`
+      : null,
+    from
+      ? `${name}: ${spec} × ${v} vials/kit from ${from}. RP-HPLC ≥99%, lot COA, B2B pricing. Research use only.`
+      : null,
+    from
+      ? `${p.name}: ${spec}, ${v} vials/kit from ${from}. RP-HPLC ≥99%, lot COA. Research use only.`
+      : null,
+    from
+      ? `${p.name} research peptide ${spec}, ${v} vials/kit from ${from}. RP-HPLC ≥99%. Research use only.`
+      : null,
+  ].filter(Boolean);
+  return tiers.find((t) => t.length <= DESC_MAX) ?? fit(tiers[0] ?? `${p.name}. Research use only.`, DESC_MAX);
+}
+
+for (const p of products) {
+  p.seoTitle = seoTitle(p);
+  p.seoDescription = seoDescription(p);
+}
+
+/* Two catalogue entries can share a name (the two bacteriostatic water SKUs, for
+   example). Titles must stay unique, so re-run those with the short code added. */
+const titleCount = new Map();
+for (const p of products) titleCount.set(p.seoTitle, (titleCount.get(p.seoTitle) ?? 0) + 1);
+for (const p of products) {
+  if (titleCount.get(p.seoTitle) < 2) continue;
+  p.seoTitle = seoTitle(p, true);
+  p.seoDescription = seoDescription(p, true);
+}
+
+
 /* Validation */
 const slugs = new Set();for (const p of products) {
   if (slugs.has(p.slug)) throw new Error(`duplicate slug: ${p.slug}`);

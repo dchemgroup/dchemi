@@ -1,6 +1,8 @@
 ---
 title: 'What Are Research Peptides? A Buyer''s Primer'
 description: 'A practical introduction to research-grade peptides: how they are synthesised, why they ship as 10-vial kits, what purity figures actually mean, and how to evaluate a supplier.'
+seoTitle: 'What Are Research Peptides? — PepPedia'
+seoDescription: 'A practical introduction to research peptides: how they are made, why they ship as 10-vial kits, what purity figures mean, and how to evaluate a supplier.'
 category: fundamentals
 tags: ['research peptides', 'SPPS', 'purity', 'B2B']
 publishedAt: 2026-10-06

@@ -1,6 +1,8 @@
 ---
 title: 'Reading Peptide Sequences: One-Letter Codes, Salts and Aliases'
 description: 'How to decode a peptide sequence line — one-letter vs three-letter codes, acetylation, amidation, D-amino acids, disulfides and the acronyms that make two products look identical.'
+seoTitle: 'Reading Peptide Sequences — PepPedia'
+seoDescription: 'How to decode a peptide sequence line: one-letter codes, acetylation, amidation, D-amino acids and the acronyms that make two products look identical.'
 category: chemistry
 tags: ['sequence', 'nomenclature', 'modifications', 'aliases']
 publishedAt: 2026-08-25

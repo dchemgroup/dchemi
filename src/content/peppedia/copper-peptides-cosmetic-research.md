@@ -1,6 +1,8 @@
 ---
 title: 'Copper Peptides (GHK-Cu, AHK-Cu) in Cosmetic Raw-Material Research'
 description: 'The chemistry behind copper peptide raw materials: Cu(II) coordination, the blue colour, formulation compatibility, and how to verify copper content analytically.'
+seoTitle: 'Copper Peptides (GHK-Cu, AHK-Cu) — PepPedia'
+seoDescription: 'Copper peptide raw materials: Cu(II) coordination, the blue colour, formulation compatibility, and how to verify copper content analytically.'
 category: chemistry
 tags: ['GHK-Cu', 'copper peptide', 'cosmetic raw material', 'ICP-MS']
 publishedAt: 2026-09-01

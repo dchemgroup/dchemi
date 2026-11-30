@@ -1,6 +1,8 @@
 ---
 title: 'Handling and Storing Lyophilised Peptides in the Lab'
 description: 'Cold-chain reality for lyophilised peptides: equilibration, desiccant, reconstitution solvents, freeze–thaw, adsorption losses and solution stability factors.'
+seoTitle: 'Handling and Storing Lyophilised Peptides — PepPedia'
+seoDescription: 'Cold-chain practice for lyophilised peptides: equilibration, desiccant, reconstitution solvents, freeze–thaw, adsorption losses and solution stability.'
 category: handling
 tags: ['storage', '-20C', 'reconstitution', 'freeze-thaw']
 publishedAt: 2026-09-15

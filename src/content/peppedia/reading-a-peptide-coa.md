@@ -1,6 +1,8 @@
 ---
 title: 'How to Read a Peptide Certificate of Analysis (COA)'
 description: 'Field-by-field walkthrough of a peptide COA: lot identification, RP-HPLC purity, ESI-MS identity, Karl Fischer water, endotoxin, and the red flags that mean “ask again”.'
+seoTitle: 'How to Read a Peptide COA — PepPedia'
+seoDescription: 'Field-by-field guide to a peptide COA: lot ID, RP-HPLC purity, ESI-MS identity, Karl Fischer water, endotoxin, and the red flags that mean ask again.'
 category: analytics
 tags: ['COA', 'RP-HPLC', 'ESI-MS', 'QA']
 publishedAt: 2026-09-29

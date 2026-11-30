@@ -1,6 +1,8 @@
 ---
 title: 'Purity vs. Content: The Two Numbers Buyers Confuse'
 description: 'HPLC purity and peptide content are not the same measurement. Why a 99% pure vial can contain far less than 99% peptide, and how salt form and moisture change your calculations.'
+seoTitle: 'Purity vs Content: Two Numbers Buyers Confuse — PepPedia'
+seoDescription: 'HPLC purity and peptide content differ. Why a 99% pure vial can hold far less than 99% peptide, and how salt form and moisture change it.'
 category: analytics
 tags: ['purity', 'content', 'mass balance', 'salt form']
 publishedAt: 2026-09-22
