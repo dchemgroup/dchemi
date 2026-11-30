@@ -1,7 +1,8 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
-  "name": "vicory01",
+  "name": "dchemi",
   "compatibility_date": "2025-09-01",
+  "workers_dev": false,
   "assets": {
     "directory": "./dist",
     "html_handling": "drop-trailing-slash",
