@@ -33,8 +33,8 @@ export const SITE = {
    * Verified official profiles (Organization.sameAs).
    * Only real accounts; add LinkedIn / YouTube / GitHub URLs once available.
    */
-  facebook: 'https://www.facebook.com/profile.php?id=61597245145762',
-  social: ['https://www.facebook.com/profile.php?id=61597245145762'] as string[],
+  facebook: 'https://www.facebook.com/people/Shandong-Vicory-Biotechnology-Co-Ltd/61597245145762',
+  social: ['https://www.facebook.com/people/Shandong-Vicory-Biotechnology-Co-Ltd/61597245145762'] as string[],
   currency: 'USD',
   priceUnit: 'Kit (10 vials)',
   fxFilename: 'dchemi-price-list-2026.csv',
