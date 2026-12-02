@@ -291,6 +291,23 @@ const productCount = data.productCount;
     const form = document.getElementById('rfq-form') as HTMLFormElement | null;
     const status = document.getElementById('rfq-status');
 
+    const TONE = {
+      ok: ['border-emerald-200', 'bg-emerald-50', 'text-emerald-800'],
+      warn: ['border-amber-200', 'bg-amber-50', 'text-amber-800'],
+    };
+    function setStatus(tone: 'ok' | 'warn', text: string) {
+      if (!status) return;
+      status.classList.remove(...TONE.ok, ...TONE.warn);
+      status.classList.add(...TONE[tone]);
+      status.textContent = text;
+      status.classList.remove('hidden');
+    }
+    const showSent = () =>
+      setStatus(
+        'ok',
+        'Your request has been submitted — we will reply within one business day.'
+      );
+
     form?.addEventListener('submit', async (e) => {
       e.preventDefault();
       if (!form.reportValidity()) return;
@@ -358,8 +375,7 @@ const productCount = data.productCount;
             body: fd,
           });
           if (res.ok) {
-            // Deliberately silent: the cleared fields are the only confirmation.
-            if (status) status.classList.add('hidden');
+            showSent();
             form.reset();
             return;
           }
@@ -379,7 +395,7 @@ const productCount = data.productCount;
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify(payload),
           });
-          if (status) status.classList.add('hidden');
+          showSent();
           form.reset();
           return;
         } catch {
@@ -389,14 +405,12 @@ const productCount = data.productCount;
 
       // 3) Nothing was sent: tell the buyer to use the Email Directly button.
       //    We never open a mail client on their behalf.
-      if (status) {
-        status.classList.remove('border-emerald-200', 'bg-emerald-50', 'text-emerald-800');
-        status.classList.add('border-amber-200', 'bg-amber-50', 'text-amber-800');
-        status.textContent = `We could not send this automatically${
+      setStatus(
+        'warn',
+        `We could not send this automatically${
           postError ? ` (${postError})` : ''
-        }. Please use the Email Directly button, or write to ${MAIL_TO}.`;
-        status.classList.remove('hidden');
-      }
+        }. Please use the Email Directly button, or write to ${MAIL_TO}.`
+      );
     });
 
     renderSummary();
