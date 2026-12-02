@@ -333,6 +333,7 @@ const productCount = data.productCount;
       const subject = `B2B RFQ — ${payload.company || payload.name} (${payload.country})`;
 
       // 1) Form service (Web3Forms): delivers straight to the RFQ inbox, no mail client needed.
+      let postError = '';
       if (FORM_KEY) {
         try {
           const res = await fetch('https://api.web3forms.com/submit', {
@@ -355,8 +356,11 @@ const productCount = data.productCount;
             form.reset();
             return;
           }
-        } catch {
-          /* fall through to the webhook / mailto path */
+          postError = `HTTP ${res.status}`;
+          console.warn('[rfq] form service returned', res.status);
+        } catch (err) {
+          postError = String(err);
+          console.warn('[rfq] form service unreachable', err);
         }
       }
 
@@ -377,7 +381,9 @@ const productCount = data.productCount;
       location.href = `mailto:${MAIL_TO}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 
       if (status) {
-        status.textContent = `Your email client has been opened with the full RFQ. If it did not open, copy the list and send it to ${MAIL_TO}.`;
+        status.textContent = postError
+          ? `The form service could not be reached (${postError}), so your email client has been opened with the full RFQ. Press send, or write to ${MAIL_TO} directly.`
+          : `Your email client has been opened with the full RFQ. If it did not open, copy the list and send it to ${MAIL_TO}.`;
         status.classList.remove('hidden');
       }
     });
