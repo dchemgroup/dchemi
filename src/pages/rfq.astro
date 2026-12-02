@@ -16,17 +16,17 @@ const productCount = data.productCount;
   <Breadcrumbs items={[{ label: 'Request Quote' }]} />
 
   <section class="border-b border-slate-200 bg-white">
-    <div class="container-x py-12">
+    <div class="container-x py-6 sm:py-12">
       <p class="label">B2B quotation</p>
-      <h1 class="mt-2 text-3xl font-extrabold tracking-tight text-slateink sm:text-4xl">
+      <h1 class="mt-1 text-2xl font-extrabold tracking-tight text-slateink sm:mt-2 sm:text-4xl">
         Request a quote
       </h1>
-      <p class="mt-3 max-w-3xl text-[15px] leading-7 text-slate-600">
+      <p class="mt-3 hidden max-w-3xl text-[15px] leading-7 text-slate-600 sm:block">
         Tell us what you need and we will return a line-by-line quotation with tier pricing, freight
         options and the matching batch COAs. No online payment — orders are confirmed by proforma
         invoice.
       </p>
-      <div class="mt-5 flex flex-wrap gap-2">
+      <div class="mt-5 hidden flex-wrap gap-2 sm:flex">
         <span class="chip">Response within 1 business day</span>
         <span class="chip">{productCount} products available</span>
         <span class="chip">MOQ 1 kit</span>
@@ -60,8 +60,8 @@ const productCount = data.productCount;
               <input id="f-phone" name="phone" type="tel" class="field mt-1" autocomplete="tel" placeholder="+1 555 010 2030" />
             </div>
             <div>
-              <label for="f-country" class="label">Country *</label>
-              <input id="f-country" name="country" type="text" class="field mt-1" required autocomplete="country-name" placeholder="United States" />
+              <label for="f-country" class="label">Country</label>
+              <input id="f-country" name="country" type="text" class="field mt-1" autocomplete="country-name" placeholder="United States" />
             </div>
             <div>
               <label for="f-type" class="label">Buyer type *</label>
@@ -134,21 +134,27 @@ const productCount = data.productCount;
             </span>
           </label>
 
-          <div class="flex flex-wrap items-center gap-3">
-            <button type="submit" class="btn-primary" id="rfq-submit">
+          <div class="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
+            <button type="submit" class="btn-primary w-full sm:w-auto" id="rfq-submit">
               Generate quote request
             </button>
-            <a href={`mailto:${SITE.rfqEmail}?subject=${encodeURIComponent('B2B RFQ — Dchemi')}`} class="btn-secondary">
-              Email directly
-            </a>
-            <a href={SITE.whatsapp} target="_blank" rel="noopener" class="btn-secondary">
-              WhatsApp
-            </a>
+            <div class="flex gap-3">
+              <a
+                href={`mailto:${SITE.rfqEmail}?subject=${encodeURIComponent('B2B RFQ — Dchemi')}`}
+                class="btn-secondary flex-1 sm:flex-none"
+              >
+                <span class="sm:hidden">E-Mail</span>
+                <span class="hidden sm:inline">Email Directly</span>
+              </a>
+              <a href={SITE.whatsapp} target="_blank" rel="noopener" class="btn-secondary flex-1 sm:flex-none">
+                WhatsApp
+              </a>
+            </div>
           </div>
           <p id="rfq-status" class="hidden rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-xs font-medium text-emerald-800"></p>
           <p class="text-[11px] leading-4 text-slate-500">
-            Submissions go to {SITE.rfqEmail}. If your browser has no mail client configured, copy
-            the list and email us directly — nothing is stored on this site.
+            Submissions go to {SITE.rfqEmail}. If the send fails, use Email Directly — nothing is
+            stored on this site.
           </p>
         </form>
       </div>
@@ -333,26 +339,27 @@ const productCount = data.productCount;
       const subject = `B2B RFQ — ${payload.company || payload.name} (${payload.country})`;
 
       // 1) Form service (Web3Forms): delivers straight to the RFQ inbox, no mail client needed.
+      //    Sent as multipart form data rather than JSON: that keeps the request "simple",
+      //    so the browser skips the CORS preflight that extensions and strict privacy
+      //    settings routinely break.
       let postError = '';
       if (FORM_KEY) {
         try {
+          const fd = new FormData();
+          fd.append('access_key', FORM_KEY);
+          fd.append('subject', subject);
+          fd.append('from_name', payload.company || payload.name || 'Dchemi RFQ');
+          fd.append('email', payload.email);
+          fd.append('replyto', payload.email);
+          fd.append('message', body);
           const res = await fetch('https://api.web3forms.com/submit', {
             method: 'POST',
-            headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-            body: JSON.stringify({
-              access_key: FORM_KEY,
-              subject,
-              from_name: payload.company || payload.name || 'Dchemi RFQ',
-              email: payload.email,
-              replyto: payload.email,
-              message: body,
-            }),
+            headers: { Accept: 'application/json' },
+            body: fd,
           });
           if (res.ok) {
-            if (status) {
-              status.textContent = `Request received — our sales team replies within one business day. Urgent? Email ${MAIL_TO} directly.`;
-              status.classList.remove('hidden');
-            }
+            // Deliberately silent: the cleared fields are the only confirmation.
+            if (status) status.classList.add('hidden');
             form.reset();
             return;
           }
@@ -365,25 +372,29 @@ const productCount = data.productCount;
       }
 
       // 2) Optional custom webhook.
-      if (WEBHOOK) {
+      if (WEBHOOK && !postError) {
         try {
           await fetch(WEBHOOK, {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify(payload),
           });
+          if (status) status.classList.add('hidden');
+          form.reset();
+          return;
         } catch {
-          /* fall through to mailto */
+          postError = 'webhook unreachable';
         }
       }
 
-      // 3) Fallback: open the buyer's mail client with everything pre-filled.
-      location.href = `mailto:${MAIL_TO}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-
+      // 3) Nothing was sent: tell the buyer to use the Email Directly button.
+      //    We never open a mail client on their behalf.
       if (status) {
-        status.textContent = postError
-          ? `The form service could not be reached (${postError}), so your email client has been opened with the full RFQ. Press send, or write to ${MAIL_TO} directly.`
-          : `Your email client has been opened with the full RFQ. If it did not open, copy the list and send it to ${MAIL_TO}.`;
+        status.classList.remove('border-emerald-200', 'bg-emerald-50', 'text-emerald-800');
+        status.classList.add('border-amber-200', 'bg-amber-50', 'text-amber-800');
+        status.textContent = `We could not send this automatically${
+          postError ? ` (${postError})` : ''
+        }. Please use the Email Directly button, or write to ${MAIL_TO}.`;
         status.classList.remove('hidden');
       }
     });
