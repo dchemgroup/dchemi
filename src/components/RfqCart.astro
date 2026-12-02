@@ -52,7 +52,7 @@ import { SITE } from '../lib/site';
     </p>
 
     <div class="mt-3 grid grid-cols-2 gap-2">
-      <a id="rfq-mail" href={`mailto:${SITE.email}`} class="btn-primary btn-sm">
+      <a id="rfq-mail" href={`mailto:${SITE.rfqEmail}`} class="btn-primary btn-sm">
         <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
           <path d="M3 6.5h18v11H3z" stroke-linejoin="round" />
           <path d="m3.5 7 8.5 6 8.5-6" stroke-linecap="round" stroke-linejoin="round" />
@@ -98,6 +98,8 @@ import { SITE } from '../lib/site';
 ></div>
 
 <script>
+  import { SITE } from '../lib/site';
+
   type Tier = { min: number; max: number | null; price: number; label: string };
   type Item = {
     slug: string;
@@ -261,7 +263,7 @@ import { SITE } from '../lib/site';
     const body = buildText();
     const mail = $('#rfq-mail') as HTMLAnchorElement | null;
     if (mail) {
-      mail.href = `mailto:${'info@dchemi.com'}?subject=${encodeURIComponent(
+      mail.href = `mailto:${SITE.rfqEmail}?subject=${encodeURIComponent(
         'B2B RFQ — Dchemi'
       )}&body=${encodeURIComponent(body)}`;
     }

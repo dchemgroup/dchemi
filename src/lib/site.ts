@@ -9,6 +9,8 @@ export const SITE = {
   tagline: 'Research-Grade Peptides, Supplied by the Kit',
   legalName: 'Shandong Vicory Biotechnology Co., Ltd.',
   email: 'info@dchemi.com',
+  /** Inbox that receives RFQ form submissions (kept separate from the general info address). */
+  rfqEmail: 'dchemi@126.com',
   phone: '+86 15725127839',
   phoneHref: 'tel:+8615725127839',
   whatsapp: 'https://wa.me/8615725127839',

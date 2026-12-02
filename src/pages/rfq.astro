@@ -138,7 +138,7 @@ const productCount = data.productCount;
             <button type="submit" class="btn-primary" id="rfq-submit">
               Generate quote request
             </button>
-            <a href={`mailto:${SITE.email}?subject=${encodeURIComponent('B2B RFQ — Dchemi')}`} class="btn-secondary">
+            <a href={`mailto:${SITE.rfqEmail}?subject=${encodeURIComponent('B2B RFQ — Dchemi')}`} class="btn-secondary">
               Email directly
             </a>
             <a href={SITE.whatsapp} target="_blank" rel="noopener" class="btn-secondary">
@@ -147,8 +147,8 @@ const productCount = data.productCount;
           </div>
           <p id="rfq-status" class="hidden rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-xs font-medium text-emerald-800"></p>
           <p class="text-[11px] leading-4 text-slate-500">
-            This form generates a pre-filled email in your mail client. No data is stored on this
-            site — the only server call is an optional webhook you configure yourself.
+            Submissions go to {SITE.rfqEmail}. If your browser has no mail client configured, copy
+            the list and email us directly — nothing is stored on this site.
           </p>
         </form>
       </div>
@@ -197,8 +197,19 @@ const productCount = data.productCount;
   </section>
 
   <script>
+    import { SITE } from '../lib/site';
+
     const KEY = 'dchemi.rfq.v1';
-    const WEBHOOK = ''; // Optional: set a Worker URL to POST JSON
+    /** Custom endpoint (e.g. your own Worker) that accepts the JSON payload. */
+    const WEBHOOK = '';
+    /**
+     * Web3Forms access key. When set, the form posts straight to that service and
+     * the enquiry lands in the inbox the key was created with — the buyer never
+     * has to open a mail client. Create one at https://web3forms.com using the
+     * destination inbox, then paste the key here.
+     */
+    const FORM_KEY = '';
+    const MAIL_TO = SITE.rfqEmail;
 
     type Item = { slug: string; name: string; shortCode: string; spec: string; label: string; vials: number; price: number; tiers: any[]; qty: number };
 
@@ -311,11 +322,45 @@ const productCount = data.productCount;
         '',
         payload.notes ? `Notes: ${payload.notes}` : '',
         '',
+        `Sent from: ${payload.source}`,
+        `Submitted: ${payload.submittedAt}`,
+        '',
         'For Research, Laboratory, and Analytical Use Only. Not for Human or Veterinary Use.',
       ]
         .filter(Boolean)
         .join('\n');
 
+      const subject = `B2B RFQ — ${payload.company || payload.name} (${payload.country})`;
+
+      // 1) Form service (Web3Forms): delivers straight to the RFQ inbox, no mail client needed.
+      if (FORM_KEY) {
+        try {
+          const res = await fetch('https://api.web3forms.com/submit', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+            body: JSON.stringify({
+              access_key: FORM_KEY,
+              subject,
+              from_name: payload.company || payload.name || 'Dchemi RFQ',
+              email: payload.email,
+              replyto: payload.email,
+              message: body,
+            }),
+          });
+          if (res.ok) {
+            if (status) {
+              status.textContent = `Request received — our sales team replies within one business day. Urgent? Email ${MAIL_TO} directly.`;
+              status.classList.remove('hidden');
+            }
+            form.reset();
+            return;
+          }
+        } catch {
+          /* fall through to the webhook / mailto path */
+        }
+      }
+
+      // 2) Optional custom webhook.
       if (WEBHOOK) {
         try {
           await fetch(WEBHOOK, {
@@ -328,11 +373,11 @@ const productCount = data.productCount;
         }
       }
 
-      const subject = `B2B RFQ — ${payload.company || payload.name} (${payload.country})`;
-      location.href = `mailto:info@dchemi.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      // 3) Fallback: open the buyer's mail client with everything pre-filled.
+      location.href = `mailto:${MAIL_TO}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 
       if (status) {
-        status.textContent = 'Your email client has been opened with the full RFQ. If it did not open, copy the list and send it to info@dchemi.com.';
+        status.textContent = `Your email client has been opened with the full RFQ. If it did not open, copy the list and send it to ${MAIL_TO}.`;
         status.classList.remove('hidden');
       }
     });
