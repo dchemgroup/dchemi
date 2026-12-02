@@ -24,8 +24,8 @@ const sections = [
   {
     h: '3. Prices and validity',
     body: [
-      'All prices are quoted in US dollars, ex-works, per kit, and exclude freight, insurance, duties and taxes unless the quotation states otherwise.',
-      'A quotation is valid for seven calendar days from its issue date unless the document states a different period. After that we may re-quote if stock, raw-material cost or freight has changed.',
+      'All prices are quoted in US dollars, per kit. Catalogue prices cover the product and its documentation; freight, insurance and import charges are quoted separately and appear as their own lines on the proforma invoice.',
+      'A quotation is valid for fifteen calendar days from its issue date unless the document states a different period. After that we may re-quote if stock, raw-material cost or freight has changed.',
       'Tier pricing applies per line item: the band is determined by the quantity of that product in that pack size, and bands cannot be combined across different products or sizes.',
     ],
   },
@@ -33,21 +33,24 @@ const sections = [
     h: '4. Payment',
     body: [
       'Payment is made against a proforma invoice by bank transfer or another method named on the invoice. We do not accept card details through this website.',
-      'Unless the invoice states otherwise, the full amount is due before dispatch. Bank charges levied by the sending or intermediary bank are for the buyer’s account, so the credited amount must equal the invoiced amount.',
+      'The full amount is due before dispatch. We do not offer credit terms, payment in instalments or deposits: production and dispatch begin only after the invoice has been settled in full.',
+      'Bank charges levied by the sending or intermediary bank are for the buyer’s account, so the credited amount must equal the invoiced amount.',
     ],
   },
   {
     h: '5. Delivery, risk and title',
     body: [
       'Lead times stated on this site are indicative and counted from payment confirmation, not from the date of your enquiry.',
-      'Delivery terms follow the Incoterms 2020 rule named on the proforma invoice. If no rule is named, goods are supplied ex-works and risk passes to the buyer when the shipment leaves our facility; the buyer arranges and pays for carriage, insurance, import clearance and any duty.',
+      'Our standard delivery term is DDP (Delivered Duty Paid, Incoterms 2020) to the address confirmed on the proforma invoice: we arrange carriage, clear the goods for import and pay the duties and taxes due on arrival. Risk passes to the buyer when the goods are delivered to that address.',
+      'A different Incoterms rule can be agreed in writing before the quotation is issued; if the invoice names one, that rule governs instead of DDP.',
       'Title passes when we have received payment in full.',
     ],
   },
   {
     h: '6. Import compliance and end use',
     body: [
-      'The buyer is responsible for confirming that the products may lawfully be imported, held and used in the destination country, and for obtaining any permit, registration or licence that applies.',
+      'Under our standard DDP terms we handle import clearance and pay duty. The buyer remains responsible for confirming that the products may lawfully be imported, held and used in the destination country, and for obtaining any permit, registration or licence that must be held in the buyer’s own name.',
+      'If a customs authority requests an end-use statement, an import permit or the batch certificate, send us the request and we will supply the documents we hold the same day.',
       'All products are supplied for laboratory, analytical and research use only. They are not medicines, are not for human or veterinary administration, and must not be resold or repackaged for those purposes.',
     ],
   },
@@ -66,10 +69,11 @@ const sections = [
     ],
   },
   {
-    h: '9. Returns',
+    h: '9. Returns and replacements',
     body: [
-      'Because these are laboratory materials, opened or reconstituted goods cannot be returned. Unopened kits may be returned within fourteen days of delivery if the seals are intact and the packaging is undamaged; return freight and any restocking cost are for the buyer’s account.',
-      'If a shipment arrives damaged, incomplete or incorrect, tell us within seven days with photographs of the outer carton and the affected vials. We will replace the goods or credit the invoice line.',
+      'We do not accept returns. Laboratory materials cannot be resold once they have left our facility, and unopened kits are not taken back.',
+      'If a shipment arrives damaged, incomplete, incorrect, or if a lot fails the specification recorded on its certificate of analysis, tell us within seven days of delivery with photographs of the outer carton, the packing list and the affected vials, together with the lot number. We will confirm against our dispatch and release records and reship the affected quantity at our cost.',
+      'The remedy for a damaged or non-conforming shipment is replacement. We do not issue cash refunds, and we are not able to reimburse freight, duty or any laboratory cost incurred around the shipment.',
     ],
   },
   {

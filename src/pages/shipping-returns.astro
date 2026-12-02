@@ -7,9 +7,9 @@ import { SITE } from '../lib/site';
 const UPDATED = '2026-12-02';
 
 const timeline = [
-  { t: 'Quotation', d: 'Within one business day of a complete RFQ, including tier pricing, freight options and the lot COA where one is already released.' },
-  { t: 'Dispatch', d: '3–7 business days ex-works for stocked SKUs; 10–14 business days for blends, private label and items produced to order.' },
-  { t: 'Transit', d: 'Express air freight is typically 3–7 business days to the United States and the European Union, longer for remote destinations or where customs requests extra paperwork.' },
+  { t: 'Quotation', d: 'Within one business day of a complete RFQ, including tier pricing, the DDP delivered price and the lot COA where one is already released.' },
+  { t: 'Dispatch', d: '3–7 business days to dispatch for stocked SKUs; 10–14 business days for blends, private label and items produced to order.' },
+  { t: 'Transit', d: 'DDP air freight is typically 3–7 business days to the United States and the European Union, longer for remote destinations or where customs requests extra paperwork.' },
 ];
 
 const sections = [
@@ -22,11 +22,12 @@ const sections = [
     ],
   },
   {
-    h: 'Customs and import duty',
+    h: 'Delivery terms and import duty',
     body: [
-      'The buyer is the importer of record. Duties, taxes, customs brokerage, and any inspection or permit cost are for the buyer’s account unless the quotation states otherwise.',
-      'We declare the shipment accurately as laboratory reagents for research use and will not under-declare value or misdescribe the contents. If a customs authority asks for the end-use statement or the certificate of analysis, send us the request and we will supply the documents the same day.',
-      'Where a destination requires an import permit or registration, obtaining it is the buyer’s responsibility; we will provide the technical documents the application needs.',
+      'Our standard term is DDP (Delivered Duty Paid, Incoterms 2020): we book the carriage, clear the goods for import and pay the duty and taxes due on arrival, so the price on the proforma invoice is the delivered price with no extra charge at your door.',
+      'We declare the shipment accurately as laboratory reagents for research use and will not under-declare value or misdescribe the contents. If a customs authority asks for an end-use statement or the batch certificate of analysis, send us the request and we will supply the documents the same day.',
+      'Where a destination requires a permit or registration that must be held in the buyer’s own name, obtaining it remains the buyer’s responsibility; we will provide the technical documents the application needs.',
+      'If you would rather ship on EXW or FOB and clear the goods yourself, tell us before the quotation is issued and we will quote on that basis instead.',
     ],
   },
   {
@@ -38,25 +39,26 @@ const sections = [
     ],
   },
   {
-    h: 'Damaged, short or wrong goods',
+    h: 'Damaged, short or non-conforming goods',
     body: [
-      'Tell us within seven days of delivery, with photographs of the outer carton, the packing list and the affected vials. We will confirm against our dispatch record and either replace the goods or credit the invoice line.',
+      'Tell us within seven days of delivery, with photographs of the outer carton, the packing list and the affected vials, plus the lot number. We will check the claim against our dispatch and release records and reship the affected quantity at our cost.',
+      'A lot that fails the purity or identity specification recorded on its certificate of analysis is treated the same way: send us the analysis showing the failure and we will replace the material.',
       'Claims raised after the material has been reconstituted or consumed cannot be assessed, because the original condition can no longer be verified.',
     ],
   },
   {
     h: 'Returns',
     body: [
-      'Opened, reconstituted or partially used materials cannot be returned.',
-      'Unopened kits may be returned within fourteen days of delivery provided the tamper seal is intact and the carton is undamaged. Contact us first for a return authorisation; goods sent back without one cannot be accepted. Return freight and any restocking cost are for the buyer’s account, and refunds are issued to the original payment route once the goods are inspected.',
-      'Custom blends and private-label items are produced to order and are not returnable unless they fail the specification on their certificate of analysis.',
+      'We do not accept returns. Laboratory materials cannot be resold once they have left our facility, so unopened kits are not taken back either.',
+      'The remedy for a damaged, short or non-conforming shipment is replacement, not a cash refund. Freight, duty and any laboratory cost incurred around the shipment are not reimbursed.',
+      'Custom blends and private-label items are produced to order and are replaced only if they fail the specification on their certificate of analysis.',
     ],
   },
   {
     h: 'Lost or delayed shipments',
     body: [
       'Every shipment carries a tracking number. If tracking shows no movement for five business days, contact us and we will open a trace with the carrier.',
-      'A parcel confirmed lost by the carrier is replaced or credited. Delays caused by customs inspection or by missing import documentation are outside carrier liability, and we will help resolve them rather than close the case.',
+      'A parcel confirmed lost by the carrier is reshipped at our cost. Delays caused by customs inspection or by missing documents are handled by us under DDP; tell us what the authority has asked for and we will supply it rather than close the case.',
     ],
   },
 ];
@@ -65,7 +67,7 @@ const sections = [
 <Layout
   title="Shipping & Returns — Dchemi"
   exactTitle
-  description="Lead times, packaging, customs responsibility, arrival checks and the return policy for Dchemi research peptide kits shipped from China."
+  description="Lead times, DDP delivery, packaging, arrival checks, replacement of damaged or non-conforming kits, and the no-returns policy for Dchemi peptide orders."
   path="/shipping-returns"
 >
   <Breadcrumbs items={[{ label: 'Shipping & Returns' }]} />
@@ -77,7 +79,7 @@ const sections = [
         Shipping &amp; Returns
       </h1>
       <p class="mt-4 max-w-3xl text-[15px] leading-7 text-slate-600">
-        How a kit is packed, how long it takes to reach you, who is responsible for import clearance,
+        How a kit is packed, how long it takes to reach you, how DDP clearance and duty are handled,
         and what happens if something arrives damaged.
       </p>
       <p class="mt-2 text-[11px] font-medium uppercase tracking-wider text-slate-400">

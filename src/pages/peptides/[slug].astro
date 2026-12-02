@@ -80,9 +80,9 @@ function inquiryText(
     `Pack size: ${spec.label} (${spec.vials} vials per kit)`,
     `Quantity: ${qty} ${qty === 1 ? 'kit' : 'kits'}`,
     unit != null ? `Indicative unit price: ${usd(Number(unit))} per kit${tier ? ` (${tier.label})` : ''}` : null,
-    unit != null ? `Indicative total: ${usd(Number(unit) * qty)} ex-works` : null,
+    unit != null ? `Indicative total: ${usd(Number(unit) * qty)} (product only)` : null,
     '',
-    'Please confirm stock, lead time, freight to my destination and the lot-specific COA.',
+    'Please confirm stock, lead time, the DDP delivered price and the lot-specific COA.',
     '',
     'Thank you.',
   ]
@@ -345,7 +345,7 @@ const summaryRows = [
               </p>
             </div>
             <p class="text-right text-[11px] leading-4 text-slate-500">
-              USD, ex-works · {p.specs.length} pack size{p.specs.length > 1 ? 's' : ''} listed.
+              USD per kit · DDP delivered price quoted on the proforma invoice.
             </p>
           </div>
 
@@ -659,10 +659,10 @@ const summaryRows = [
         ];
         if (unit != null) {
           lines.push('Indicative unit price: ' + usd(unit) + ' per kit' + (tier ? ' (' + tier.label + ')' : ''));
-          lines.push('Indicative total: ' + usd(Number(unit) * qty) + ' ex-works');
+          lines.push('Indicative total: ' + usd(Number(unit) * qty) + ' (product only; DDP freight on the proforma invoice)');
         }
         lines.push('');
-        lines.push('Please confirm stock, lead time, freight to my destination and the lot-specific COA.');
+        lines.push('Please confirm stock, lead time, the DDP delivered price and the lot-specific COA.');
         lines.push('');
         lines.push('Thank you.');
         return lines.join('\n');
