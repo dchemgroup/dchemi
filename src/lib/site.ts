@@ -34,7 +34,11 @@ export const SITE = {
    * Only real accounts; add LinkedIn / YouTube / GitHub URLs once available.
    */
   facebook: 'https://www.facebook.com/people/Shandong-Vicory-Biotechnology-Co-Ltd/61597245145762',
-  social: ['https://www.facebook.com/people/Shandong-Vicory-Biotechnology-Co-Ltd/61597245145762'] as string[],
+  linkedin: 'https://www.linkedin.com/company/dchem/',
+  social: [
+    'https://www.facebook.com/people/Shandong-Vicory-Biotechnology-Co-Ltd/61597245145762',
+    'https://www.linkedin.com/company/dchem/',
+  ] as string[],
   currency: 'USD',
   priceUnit: 'Kit (10 vials)',
   fxFilename: 'dchemi-price-list-2026.csv',
