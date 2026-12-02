@@ -1,0 +1,147 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import ComplianceNotice from '../components/ComplianceNotice.astro';
+import { SITE } from '../lib/site';
+
+const UPDATED = '2026-12-02';
+
+const sections = [
+  {
+    h: '1. Scope',
+    body: [
+      `These terms govern every quotation we issue and every order we accept for research peptides, peptide blends and ancillary laboratory reagents supplied by ${SITE.legalName} ("Dchemi").`,
+      'Placing an order means you have read and accepted them. If you buy on behalf of an organisation, you confirm you are authorised to bind that organisation.',
+    ],
+  },
+  {
+    h: '2. How an order is formed',
+    body: [
+      'There is no online checkout. You send a request for quotation with the products, pack sizes and quantities you need; we reply with a written quotation; if you accept it we issue a proforma invoice; the order exists when we confirm payment and dispatch.',
+      'A listing, catalogue page or price shown on this website is an invitation to request a quotation, not a binding offer, and does not reserve stock.',
+    ],
+  },
+  {
+    h: '3. Prices and validity',
+    body: [
+      'All prices are quoted in US dollars, ex-works, per kit, and exclude freight, insurance, duties and taxes unless the quotation states otherwise.',
+      'A quotation is valid for seven calendar days from its issue date unless the document states a different period. After that we may re-quote if stock, raw-material cost or freight has changed.',
+      'Tier pricing applies per line item: the band is determined by the quantity of that product in that pack size, and bands cannot be combined across different products or sizes.',
+    ],
+  },
+  {
+    h: '4. Payment',
+    body: [
+      'Payment is made against a proforma invoice by bank transfer or another method named on the invoice. We do not accept card details through this website.',
+      'Unless the invoice states otherwise, the full amount is due before dispatch. Bank charges levied by the sending or intermediary bank are for the buyer’s account, so the credited amount must equal the invoiced amount.',
+    ],
+  },
+  {
+    h: '5. Delivery, risk and title',
+    body: [
+      'Lead times stated on this site are indicative and counted from payment confirmation, not from the date of your enquiry.',
+      'Delivery terms follow the Incoterms 2020 rule named on the proforma invoice. If no rule is named, goods are supplied ex-works and risk passes to the buyer when the shipment leaves our facility; the buyer arranges and pays for carriage, insurance, import clearance and any duty.',
+      'Title passes when we have received payment in full.',
+    ],
+  },
+  {
+    h: '6. Import compliance and end use',
+    body: [
+      'The buyer is responsible for confirming that the products may lawfully be imported, held and used in the destination country, and for obtaining any permit, registration or licence that applies.',
+      'All products are supplied for laboratory, analytical and research use only. They are not medicines, are not for human or veterinary administration, and must not be resold or repackaged for those purposes.',
+    ],
+  },
+  {
+    h: '7. Documentation',
+    body: [
+      'Each lot is released against a lot-specific certificate of analysis reporting identity and purity data. A safety data sheet is available on request. The certificate issued with the shipment is the authoritative record for that lot.',
+      'Chromatograms and mass spectra are retained for twelve months and can be re-issued on request within that period.',
+    ],
+  },
+  {
+    h: '8. Cancellation and changes',
+    body: [
+      'You may cancel or change an order free of charge until we confirm dispatch. Once goods have left our facility, cancellation is handled under the returns section below and any freight already incurred is not refundable.',
+      'Custom blends and private-label items are produced to order and cannot be cancelled once synthesis has begun.',
+    ],
+  },
+  {
+    h: '9. Returns',
+    body: [
+      'Because these are laboratory materials, opened or reconstituted goods cannot be returned. Unopened kits may be returned within fourteen days of delivery if the seals are intact and the packaging is undamaged; return freight and any restocking cost are for the buyer’s account.',
+      'If a shipment arrives damaged, incomplete or incorrect, tell us within seven days with photographs of the outer carton and the affected vials. We will replace the goods or credit the invoice line.',
+    ],
+  },
+  {
+    h: '10. Warranty and liability',
+    body: [
+      'We warrant that each lot meets the specification stated on its certificate of analysis at the time of release. That is our only warranty; we give no warranty of merchantability, fitness for a particular purpose, or suitability for any specific research design.',
+      'To the extent permitted by law, our total liability for any claim is limited to the invoiced value of the goods concerned. We are not liable for indirect or consequential loss, including lost research time, lost samples or lost profit.',
+    ],
+  },
+  {
+    h: '11. Governing law',
+    body: [
+      'These terms are governed by the laws of the People’s Republic of China. The parties will first attempt to resolve any dispute by negotiation; if that fails, the dispute will be submitted to the competent court at our registered place of business.',
+      'If any provision is held unenforceable, the remaining provisions continue in force.',
+    ],
+  },
+  {
+    h: '12. Changes to these terms',
+    body: [
+      'We may update these terms; the version published here when we issue a quotation is the version that applies to that quotation.',
+    ],
+  },
+];
+---
+
+<Layout
+  title="Terms of Sale — Dchemi"
+  exactTitle
+  description="Quotation validity, payment, delivery and risk, import responsibility, returns and liability for Dchemi research peptide orders. Research use only."
+  path="/terms"
+>
+  <Breadcrumbs items={[{ label: 'Terms of Sale' }]} />
+
+  <section class="border-b border-slate-200 bg-white">
+    <div class="container-x py-12">
+      <p class="label">Legal</p>
+      <h1 class="mt-2 text-3xl font-extrabold tracking-tight text-slateink sm:text-4xl">
+        Terms of Sale
+      </h1>
+      <p class="mt-4 max-w-3xl text-[15px] leading-7 text-slate-600">
+        How a quotation becomes an order, what the price does and does not include, who carries the
+        risk in transit, and the limits of what we warrant.
+      </p>
+      <p class="mt-2 text-[11px] font-medium uppercase tracking-wider text-slate-400">
+        Last updated: {UPDATED}
+      </p>
+    </div>
+  </section>
+
+  <ComplianceNotice variant="bar" />
+
+  <section class="container-x py-14">
+    <div class="max-w-3xl space-y-10">
+      {
+        sections.map((s) => (
+          <div>
+            <h2 class="text-xl font-bold text-slateink">{s.h}</h2>
+            {s.body.map((p) => (
+              <p class="mt-3 text-[15px] leading-7 text-slate-700">{p}</p>
+            ))}
+          </div>
+        ))
+      }
+
+      <div class="rounded-2xl border border-slate-200 bg-slate-50 p-6">
+        <h2 class="text-lg font-bold text-slateink">Questions about a specific order</h2>
+        <p class="mt-2 text-sm leading-6 text-slate-700">
+          Quote the proforma invoice number and write to{' '}
+          <a href={`mailto:${SITE.email}`} class="text-ocean-700 underline decoration-ocean-300 underline-offset-2">{SITE.email}</a>{' '}
+          or message {SITE.phone} on WhatsApp.
+        </p>
+      </div>
+    </div>
+  </section>
+</Layout>

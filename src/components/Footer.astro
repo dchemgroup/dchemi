@@ -161,8 +161,11 @@ const cols = [
 
   <div class="border-t border-slate-200">
     <div class="container-x flex flex-col gap-3 py-6 text-[12.5px] text-slate-500 md:flex-row md:items-center md:justify-between">
-      <p>
-        © {year} {SITE.legalName}
+      <p class="flex flex-wrap items-center gap-x-3 gap-y-1">
+        <span>© {year} {SITE.legalName}</span>
+        <a href="/privacy" class="transition-colors hover:text-ocean-700">Privacy</a>
+        <a href="/terms" class="transition-colors hover:text-ocean-700">Terms</a>
+        <a href="/shipping-returns" class="transition-colors hover:text-ocean-700">Shipping &amp; Returns</a>
       </p>
       <p class="max-w-2xl md:text-right">
         Products are sold for laboratory, analytical and research purposes only. Not for human or

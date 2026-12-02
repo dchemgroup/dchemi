@@ -34,6 +34,9 @@ export const GET: APIRoute = async () => {
     { loc: '/quality-coa', priority: '0.7', changefreq: 'monthly' },
     { loc: '/about-compliance', priority: '0.6', changefreq: 'monthly' },
     { loc: '/rfq', priority: '0.8', changefreq: 'monthly' },
+    { loc: '/shipping-returns', priority: '0.5', changefreq: 'yearly' },
+    { loc: '/terms', priority: '0.4', changefreq: 'yearly' },
+    { loc: '/privacy', priority: '0.4', changefreq: 'yearly' },
   ];
 
   const comparisons = COMPARISONS.map((c) => c.pair);

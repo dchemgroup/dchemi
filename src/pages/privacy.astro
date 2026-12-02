@@ -1,0 +1,155 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import ComplianceNotice from '../components/ComplianceNotice.astro';
+import { SITE } from '../lib/site';
+
+const UPDATED = '2026-12-02';
+
+const sections = [
+  {
+    h: '1. Who we are',
+    body: [
+      `${SITE.legalName} ("Dchemi", "we", "us") supplies research peptides, peptide blends and ancillary laboratory reagents as wholesale kits. Our registered address is ${SITE.fullAddress}.`,
+      `For any privacy question, or to exercise a right described below, write to ${SITE.email} or message ${SITE.phone} on WhatsApp. We answer within five business days.`,
+    ],
+  },
+  {
+    h: '2. What we collect',
+    body: [
+      'We collect only what is needed to answer a quotation request and to ship an order:',
+    ],
+    list: [
+      'Contact details you type into the RFQ form or send by email or WhatsApp — name, organisation, business email, telephone number, destination country.',
+      'Order content — product, pack size, quantity, and any documentation or labelling requirement you state.',
+      'Correspondence — the messages exchanged while a quotation is prepared or an order is fulfilled.',
+      'Technical data recorded by our hosting provider — IP address, requested URL, user agent, timestamp — kept for security and abuse prevention.',
+    ],
+  },
+  {
+    h: '3. What we do not collect',
+    body: [
+      'This website has no shopping cart and no checkout. We never ask for, receive or store card numbers, bank credentials or identity documents through the site. Payment is arranged only after a proforma invoice has been issued.',
+      'We do not knowingly collect data from anyone under 18, and we do not sell products or services to minors.',
+    ],
+  },
+  {
+    h: '4. Why we process it',
+    body: [
+      'To prepare and send a quotation, to confirm stock and freight, to issue the proforma invoice, to release the shipment with the correct documentation, and to answer after-sales questions about a lot.',
+      'To keep the records a supplier of laboratory materials is expected to hold — which lot went to which destination, and on which certificate of analysis it was released.',
+      'To keep the site available and secure, and to understand in aggregate which pages are read.',
+    ],
+  },
+  {
+    h: '5. Who we share it with',
+    body: [
+      'We share the minimum necessary with the parties that perform the work:',
+    ],
+    list: [
+      'Our hosting and content delivery provider (Cloudflare) — serves the pages and provides security filtering.',
+      'The express carrier that delivers the shipment — name, address, telephone number and the commercial invoice.',
+      'Our business email provider — stores and transmits correspondence.',
+      'Meta Platforms (WhatsApp) — only if you choose to contact us on WhatsApp; that conversation is also governed by their terms.',
+    ],
+    bulletsLead: '',
+    after: [
+      'We do not sell, rent or trade personal data to third parties, and we do not share it for advertising.',
+    ],
+  },
+  {
+    h: '6. How long we keep it',
+    body: [
+      'Quotation enquiries that do not become orders are deleted after 24 months. Order, shipment and certificate-of-analysis records are retained for the period our quality system requires, and in any case for as long as a buyer may reasonably need to re-issue a lot certificate.',
+    ],
+  },
+  {
+    h: '7. Cookies and analytics',
+    body: [
+      'The site sets no advertising cookies and runs no third-party tracking pixels. It stores one local value in your browser — your RFQ list — so that a list you build survives a page reload; that value stays on your device and can be cleared at any time.',
+      'Server-side logs kept by our hosting provider record the technical data described in section 2 for security purposes.',
+    ],
+  },
+  {
+    h: '8. Your rights',
+    body: [
+      'Depending on where you are located you may have the right to ask for a copy of the personal data we hold about you, to have it corrected, to have it deleted, to restrict how it is used, or to object to a particular use. Residents of California may also ask us not to share personal information; we do not sell or share it.',
+      `To exercise any of these rights, write to ${SITE.email}. We will confirm your identity before acting, and making a request will not end a commercial relationship with us.`,
+    ],
+  },
+  {
+    h: '9. International transfers',
+    body: [
+      'We are established in China and serve buyers worldwide, so your data will be transferred to and processed in China and in the countries where our hosting and email providers operate. We take reasonable steps to keep that transfer secure and limited to the purposes above.',
+    ],
+  },
+  {
+    h: '10. Changes',
+    body: [
+      'If this policy changes materially we will update the date at the top of this page. The version in force is the one published here when you contact us.',
+    ],
+  },
+];
+---
+
+<Layout
+  title="Privacy Policy — Dchemi"
+  exactTitle
+  description="How Dchemi uses the contact and order data sent through an RFQ, what is never collected, who it is shared with, and how to exercise your rights."
+  path="/privacy"
+>
+  <Breadcrumbs items={[{ label: 'Privacy Policy' }]} />
+
+  <section class="border-b border-slate-200 bg-white">
+    <div class="container-x py-12">
+      <p class="label">Legal</p>
+      <h1 class="mt-2 text-3xl font-extrabold tracking-tight text-slateink sm:text-4xl">
+        Privacy Policy
+      </h1>
+      <p class="mt-4 max-w-3xl text-[15px] leading-7 text-slate-600">
+        What we collect when you send a quotation request, what we deliberately never collect, and
+        how to have your data corrected or removed.
+      </p>
+      <p class="mt-2 text-[11px] font-medium uppercase tracking-wider text-slate-400">
+        Last updated: {UPDATED}
+      </p>
+    </div>
+  </section>
+
+  <ComplianceNotice variant="bar" />
+
+  <section class="container-x py-14">
+    <div class="max-w-3xl space-y-10">
+      {
+        sections.map((s) => (
+          <div>
+            <h2 class="text-xl font-bold text-slateink">{s.h}</h2>
+            {s.body.map((p) => (
+              <p class="mt-3 text-[15px] leading-7 text-slate-700">{p}</p>
+            ))}
+            {s.list ? (
+              <ul class="mt-3 list-disc space-y-2 pl-5 text-[15px] leading-7 text-slate-700">
+                {s.list.map((li) => (
+                  <li>{li}</li>
+                ))}
+              </ul>
+            ) : null}
+            {s.after ? (
+              <p class="mt-3 text-[15px] leading-7 text-slate-700">{s.after[0]}</p>
+            ) : null}
+          </div>
+        ))
+      }
+
+      <div class="rounded-2xl border border-slate-200 bg-slate-50 p-6">
+        <h2 class="text-lg font-bold text-slateink">Contact</h2>
+        <p class="mt-2 text-sm leading-6 text-slate-700">
+          {SITE.legalName}<br />
+          {SITE.fullAddress}<br />
+          Email: <a href={`mailto:${SITE.email}`} class="text-ocean-700 underline decoration-ocean-300 underline-offset-2">{SITE.email}</a><br />
+          Telephone / WhatsApp: {SITE.phone}
+        </p>
+      </div>
+    </div>
+  </section>
+</Layout>

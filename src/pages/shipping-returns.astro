@@ -1,0 +1,124 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import ComplianceNotice from '../components/ComplianceNotice.astro';
+import { SITE } from '../lib/site';
+
+const UPDATED = '2026-12-02';
+
+const timeline = [
+  { t: 'Quotation', d: 'Within one business day of a complete RFQ, including tier pricing, freight options and the lot COA where one is already released.' },
+  { t: 'Dispatch', d: '3–7 business days ex-works for stocked SKUs; 10–14 business days for blends, private label and items produced to order.' },
+  { t: 'Transit', d: 'Express air freight is typically 3–7 business days to the United States and the European Union, longer for remote destinations or where customs requests extra paperwork.' },
+];
+
+const sections = [
+  {
+    h: 'How the goods are packed',
+    body: [
+      'Lyophilized peptides travel as sealed 10-vial kits inside a rigid outer carton, with desiccant and a tamper-evident seal. They are not shipped on dry ice: a lyophilized powder is stable at ambient temperature for the duration of an express transit.',
+      'Liquid ancillary reagents and reconstituted-format items ship with cold packs and are marked accordingly on the packing list.',
+      'Every shipment includes the packing list and a batch-specific certificate of analysis. A safety data sheet is supplied on request.',
+    ],
+  },
+  {
+    h: 'Customs and import duty',
+    body: [
+      'The buyer is the importer of record. Duties, taxes, customs brokerage, and any inspection or permit cost are for the buyer’s account unless the quotation states otherwise.',
+      'We declare the shipment accurately as laboratory reagents for research use and will not under-declare value or misdescribe the contents. If a customs authority asks for the end-use statement or the certificate of analysis, send us the request and we will supply the documents the same day.',
+      'Where a destination requires an import permit or registration, obtaining it is the buyer’s responsibility; we will provide the technical documents the application needs.',
+    ],
+  },
+  {
+    h: 'On arrival',
+    body: [
+      'Inspect the carton before signing for it. If the outer packaging is crushed, wet or has been opened, note it with the carrier and photograph it before unpacking further.',
+      'Store lyophilized kits at −20 °C as soon as they reach your facility, protected from light and humidity. Bring a vial to room temperature before opening to avoid condensation on the powder.',
+      'Check the lot number on each vial against the certificate of analysis and the packing list. Any mismatch should be reported before the material is used.',
+    ],
+  },
+  {
+    h: 'Damaged, short or wrong goods',
+    body: [
+      'Tell us within seven days of delivery, with photographs of the outer carton, the packing list and the affected vials. We will confirm against our dispatch record and either replace the goods or credit the invoice line.',
+      'Claims raised after the material has been reconstituted or consumed cannot be assessed, because the original condition can no longer be verified.',
+    ],
+  },
+  {
+    h: 'Returns',
+    body: [
+      'Opened, reconstituted or partially used materials cannot be returned.',
+      'Unopened kits may be returned within fourteen days of delivery provided the tamper seal is intact and the carton is undamaged. Contact us first for a return authorisation; goods sent back without one cannot be accepted. Return freight and any restocking cost are for the buyer’s account, and refunds are issued to the original payment route once the goods are inspected.',
+      'Custom blends and private-label items are produced to order and are not returnable unless they fail the specification on their certificate of analysis.',
+    ],
+  },
+  {
+    h: 'Lost or delayed shipments',
+    body: [
+      'Every shipment carries a tracking number. If tracking shows no movement for five business days, contact us and we will open a trace with the carrier.',
+      'A parcel confirmed lost by the carrier is replaced or credited. Delays caused by customs inspection or by missing import documentation are outside carrier liability, and we will help resolve them rather than close the case.',
+    ],
+  },
+];
+---
+
+<Layout
+  title="Shipping & Returns — Dchemi"
+  exactTitle
+  description="Lead times, packaging, customs responsibility, arrival checks and the return policy for Dchemi research peptide kits shipped from China."
+  path="/shipping-returns"
+>
+  <Breadcrumbs items={[{ label: 'Shipping & Returns' }]} />
+
+  <section class="border-b border-slate-200 bg-white">
+    <div class="container-x py-12">
+      <p class="label">Logistics</p>
+      <h1 class="mt-2 text-3xl font-extrabold tracking-tight text-slateink sm:text-4xl">
+        Shipping &amp; Returns
+      </h1>
+      <p class="mt-4 max-w-3xl text-[15px] leading-7 text-slate-600">
+        How a kit is packed, how long it takes to reach you, who is responsible for import clearance,
+        and what happens if something arrives damaged.
+      </p>
+      <p class="mt-2 text-[11px] font-medium uppercase tracking-wider text-slate-400">
+        Last updated: {UPDATED}
+      </p>
+    </div>
+  </section>
+
+  <ComplianceNotice variant="bar" />
+
+  <section class="container-x py-14">
+    <dl class="grid gap-4 sm:grid-cols-3">
+      {
+        timeline.map((s) => (
+          <div class="rounded-2xl border border-slate-200 bg-white p-5">
+            <dt class="text-[11px] font-semibold uppercase tracking-wider text-slate-500">{s.t}</dt>
+            <dd class="mt-2 text-sm leading-6 text-slate-700">{s.d}</dd>
+          </div>
+        ))
+      }
+    </dl>
+
+    <div class="mt-12 max-w-3xl space-y-10">
+      {
+        sections.map((s) => (
+          <div>
+            <h2 class="text-xl font-bold text-slateink">{s.h}</h2>
+            {s.body.map((p) => (
+              <p class="mt-3 text-[15px] leading-7 text-slate-700">{p}</p>
+            ))}
+          </div>
+        ))
+      }
+
+      <div class="rounded-2xl border border-slate-200 bg-slate-50 p-6">
+        <h2 class="text-lg font-bold text-slateink">Report a problem with a shipment</h2>
+        <p class="mt-2 text-sm leading-6 text-slate-700">
+          Send the proforma invoice number, the tracking number and photographs to{' '}
+          <a href={`mailto:${SITE.email}`} class="text-ocean-700 underline decoration-ocean-300 underline-offset-2">{SITE.email}</a>, or message {SITE.phone} on WhatsApp.
+        </p>
+      </div>
+    </div>
+  </section>
+</Layout>
