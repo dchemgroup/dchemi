@@ -35,9 +35,11 @@ export const SITE = {
    */
   facebook: 'https://www.facebook.com/people/Shandong-Vicory-Biotechnology-Co-Ltd/61597245145762',
   linkedin: 'https://www.linkedin.com/company/dchemi/',
+  youtube: 'https://www.youtube.com/channel/UCxWQjKzY7p56z7-YdTDAceg',
   social: [
     'https://www.facebook.com/people/Shandong-Vicory-Biotechnology-Co-Ltd/61597245145762',
     'https://www.linkedin.com/company/dchemi/',
+    'https://www.youtube.com/channel/UCxWQjKzY7p56z7-YdTDAceg',
   ] as string[],
   currency: 'USD',
   priceUnit: 'Kit (10 vials)',
