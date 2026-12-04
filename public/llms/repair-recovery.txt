@@ -2,7 +2,7 @@
 
 > For Research, Laboratory, and Analytical Use Only. Not for Human or Veterinary Use.
 
-Source: https://dchemi.com · generated 2026-12-02 · currency USD · unit Kit (10 vials)
+Source: https://dchemi.com · generated 2026-12-04 · currency USD · unit Kit (10 vials)
 Products in this category: 13
 Index: https://dchemi.com/llms.txt · Full dataset: https://dchemi.com/llms-full.txt
 
@@ -25,7 +25,7 @@ Index: https://dchemi.com/llms.txt · Full dataset: https://dchemi.com/llms-full
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $33.14 – $39.00 per kit (USD)
-- Last reviewed: 2026-12-02
+- Last reviewed: 2026-12-04
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -61,7 +61,7 @@ A: ACE-031 is stocked in 1 pack size (1 mg), 10 vials per kit, MOQ 1 kit. At 1�
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $50.90 – $212.72 per kit (USD)
-- Last reviewed: 2026-12-02
+- Last reviewed: 2026-12-04
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -99,7 +99,7 @@ A: B7-33 is stocked in 2 pack sizes (2 mg, 10 mg), 10 vials per kit, MOQ 1 kit. 
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $23.02 – $160.00 per kit (USD)
-- Last reviewed: 2026-12-02
+- Last reviewed: 2026-12-04
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -138,7 +138,7 @@ A: BPC-157 is stocked in 4 pack sizes (2 mg, 5 mg, 10 mg, 20 mg), 10 vials per k
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $67.02 – $280.00 per kit (USD)
-- Last reviewed: 2026-12-02
+- Last reviewed: 2026-12-04
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -176,7 +176,7 @@ A: Cibinetide (ARA-290) is stocked in 3 pack sizes (10 mg, 16 mg, 40 mg), 10 via
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $163.36 – $192.20 per kit (USD)
-- Last reviewed: 2026-12-02
+- Last reviewed: 2026-12-04
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -212,7 +212,7 @@ A: Follistatin (FST-344) is stocked in 1 pack size (1 mg), 10 vials per kit, MOQ
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $168.12 – $197.78 per kit (USD)
-- Last reviewed: 2026-12-02
+- Last reviewed: 2026-12-04
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -248,7 +248,7 @@ A: GDF-8 (Myostatin) is stocked in 1 pack size (1 mg), 10 vials per kit, MOQ 1 k
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $14.22 – $217.28 per kit (USD)
-- Last reviewed: 2026-12-02
+- Last reviewed: 2026-12-04
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -286,7 +286,7 @@ A: IGF-1 LR3 is stocked in 3 pack sizes (0.1 mg, 1 mg, 100 mcg), 10 vials per ki
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $32.56 – $190.00 per kit (USD)
-- Last reviewed: 2026-12-02
+- Last reviewed: 2026-12-04
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -325,7 +325,7 @@ A: KPV is stocked in 3 pack sizes (5 mg, 10 mg, 30 mg), 10 vials per kit, MOQ 1 
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $89.32 – $400.00 per kit (USD)
-- Last reviewed: 2026-12-02
+- Last reviewed: 2026-12-04
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -363,7 +363,7 @@ A: LL-37 is stocked in 3 pack sizes (5 mg, 5 mL, 10 mL), 10 vials per kit, MOQ 1
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $52.28 – $61.50 per kit (USD)
-- Last reviewed: 2026-12-02
+- Last reviewed: 2026-12-04
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -399,7 +399,7 @@ A: MGF (Mechano Growth Factor) is stocked in 1 pack size (2 mg), 10 vials per ki
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $73.04 – $85.94 per kit (USD)
-- Last reviewed: 2026-12-02
+- Last reviewed: 2026-12-04
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -436,7 +436,7 @@ A: PEG-MGF is stocked in 1 pack size (2 mg), 10 vials per kit, MOQ 1 kit. At 1�
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $38.78 – $158.78 per kit (USD)
-- Last reviewed: 2026-12-02
+- Last reviewed: 2026-12-04
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -474,7 +474,7 @@ A: TB-500 (Thymosin Beta-4 Fragment) is stocked in 3 pack sizes (2 mg, 5 mg, 10 
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $29.84 – $73.96 per kit (USD)
-- Last reviewed: 2026-12-02
+- Last reviewed: 2026-12-04
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
