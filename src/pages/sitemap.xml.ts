@@ -32,6 +32,7 @@ export const GET: APIRoute = async () => {
     { loc: '/compare', priority: '0.8', changefreq: 'monthly' },
     { loc: '/peppedia', priority: '0.85', changefreq: 'weekly' },
     { loc: '/quality-coa', priority: '0.7', changefreq: 'monthly' },
+    { loc: '/coa', priority: '0.65', changefreq: 'monthly' },
     { loc: '/about-compliance', priority: '0.6', changefreq: 'monthly' },
     { loc: '/rfq', priority: '0.8', changefreq: 'monthly' },
     { loc: '/shipping-returns', priority: '0.5', changefreq: 'yearly' },

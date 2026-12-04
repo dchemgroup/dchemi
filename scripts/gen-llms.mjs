@@ -210,6 +210,7 @@ idx.push('');
 idx.push(`- [Full dataset (single file, ~260 KB)](${SITE}/llms-full.txt): every product, all parameters and tiers`);
 idx.push(`- [Product JSON]( ${SITE}/peptides/{slug}.json ): one file per product, schema \`dchemi.product/1\``);
 idx.push(`- [Comparisons](${SITE}/compare): side-by-side analytical comparisons (X vs Y)`);
+idx.push(`- [COA & quality reports](${SITE}/coa): request the lot certificate for any product by short code and lot number`);
 idx.push('');
 idx.push('## Key facts');
 idx.push('');

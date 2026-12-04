@@ -10,6 +10,7 @@
 - [Full dataset (single file, ~260 KB)](https://dchemi.com/llms-full.txt): every product, all parameters and tiers
 - [Product JSON]( https://dchemi.com/peptides/{slug}.json ): one file per product, schema `dchemi.product/1`
 - [Comparisons](https://dchemi.com/compare): side-by-side analytical comparisons (X vs Y)
+- [COA & quality reports](https://dchemi.com/coa): request the lot certificate for any product by short code and lot number
 
 ## Key facts
 

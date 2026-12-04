@@ -1,0 +1,310 @@
+---
+import Layout from '../layouts/Layout.astro';
+import ComplianceNotice from '../components/ComplianceNotice.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { SITE, abs, jsonLd } from '../lib/site';
+import data from '../data/peptides.json';
+import type { Peptide } from '../types/peptide';
+
+const products = (data.products as unknown as Peptide[]).slice().sort((a, b) => {
+  const c = a.category.localeCompare(b.category);
+  return c !== 0 ? c : a.name.localeCompare(b.name);
+});
+
+const categories = data.categories;
+
+/** One row per product: short code, strengths and the lot format used on its COA. */
+const rows = products.map((p) => ({
+  slug: p.slug,
+  name: p.name,
+  shortCode: p.shortCode,
+  category: p.category,
+  categoryLabel: p.categoryLabel,
+  strengths: p.specs.map((s) => s.label).join(' · '),
+  lotFormat: p.coa?.lotFormat ?? '',
+  method: p.coa?.method ?? 'RP-HPLC (purity) · ESI-MS (identity)',
+  search: [p.name, p.shortCode, p.categoryLabel, ...(p.aliases ?? [])].join(' ').toLowerCase(),
+  mail: `mailto:${SITE.email}?subject=${encodeURIComponent(
+    `COA request — ${p.shortCode} ${p.name}`
+  )}&body=${encodeURIComponent(
+    `Product: ${p.name} (${p.shortCode})\nStrength:\nLot number (from the vial label):\nQuantity ordered:\n\nPlease send the lot-specific COA (RP-HPLC purity + ESI-MS identity).`
+  )}`,
+}));
+
+const pageLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  '@id': `${SITE.url}/coa#page`,
+  name: 'COA and quality reports',
+  description:
+    'Request the lot-specific certificate of analysis for any Dchemi research peptide: RP-HPLC purity and ESI-MS identity per batch.',
+  url: `${SITE.url}/coa`,
+  isPartOf: { '@id': `${SITE.url}/#website` },
+  about: { '@id': `${SITE.url}/#organization` },
+};
+
+const faqs = [
+  {
+    q: 'What is in a Dchemi certificate of analysis?',
+    a: 'Lot number, manufacture and release dates, RP-HPLC purity with the method conditions, ESI-MS identity with observed versus theoretical mass, water content, appearance and the storage statement. One certificate per lot, not per product.',
+  },
+  {
+    q: 'How fast is a COA request answered?',
+    a: 'Within one business day. Requests that quote the short code and the lot number printed on the vial are answered fastest, because the lot can be located in the release records without a follow-up question.',
+  },
+  {
+    q: 'Can I see a sample before ordering?',
+    a: 'Yes. Ask for the specimen certificate and we will send the current format, including the analytical methods, without waiting for a purchase. The specimen is illustrative; the certificate issued with your shipment covers the lot you receive.',
+  },
+  {
+    q: 'Is the COA available for a product I have not ordered yet?',
+    a: 'For a released lot, yes — the certificate already exists and can be sent before the order. If the material has not been released yet, we can send the previous lot together with the specification the next lot will be released against.',
+  },
+];
+
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+---
+
+<Layout
+  title="COA & Quality Reports — Request a Lot Certificate"
+  exactTitle
+  description="Request the lot-specific COA for any Dchemi peptide: RP-HPLC purity, ESI-MS identity, water content and release dates. Answered within one business day."
+  path="/coa"
+  structuredData={[pageLd, faqLd]}
+>
+  <Breadcrumbs items={[{ label: 'COA & quality reports' }]} />
+
+  <section class="border-b border-slate-200 bg-white">
+    <div class="container-x py-10 sm:py-12">
+      <p class="label">Quality</p>
+      <h1 class="mt-1 text-3xl font-extrabold tracking-tight text-slateink sm:text-4xl">
+        COA &amp; quality reports
+      </h1>
+      <p class="mt-3 max-w-3xl text-[15px] leading-7 text-slate-600">
+        Every lot is released against a written specification and documented on its own certificate
+        of analysis. Find the product below, quote the short code and the lot number from the vial,
+        and the certificate for that exact lot comes back within one business day.
+      </p>
+      <div class="mt-5 flex flex-wrap gap-2">
+        <span class="chip">RP-HPLC purity</span>
+        <span class="chip">ESI-MS identity</span>
+        <span class="chip">Lot-specific, not product-level</span>
+        <span class="chip">Reply within 1 business day</span>
+      </div>
+    </div>
+  </section>
+
+  <ComplianceNotice variant="bar" />
+
+  <!-- Product finder -->
+  <section id="finder" class="container-x scroll-mt-24 py-12">
+    <div class="flex flex-wrap items-end justify-between gap-4">
+      <div>
+        <h2 class="text-2xl font-bold text-slateink">Find your product</h2>
+        <p class="mt-1 text-sm text-slate-600">
+          {products.length} products · the lot format column shows how the number on the vial is
+          built.
+        </p>
+      </div>
+      <p class="text-xs font-medium text-slate-500" id="coa-count" aria-live="polite">
+        Showing {products.length} of {products.length}
+      </p>
+    </div>
+
+    <div class="mt-5 flex flex-col gap-3 sm:flex-row sm:items-center">
+      <label class="sr-only" for="coa-q">Search products</label>
+      <input
+        id="coa-q"
+        type="search"
+        class="field sm:max-w-sm"
+        placeholder="Search name, short code or alias…"
+        autocomplete="off"
+      />
+      <label class="sr-only" for="coa-cat">Filter by category</label>
+      <select id="coa-cat" class="field sm:max-w-xs">
+        <option value="">All categories</option>
+        {categories.map((c) => <option value={c.key}>{c.label}</option>)}
+      </select>
+    </div>
+
+    <div class="mt-6 overflow-x-auto rounded-2xl border border-slate-200 bg-white">
+      <table class="table-lab min-w-[860px]" id="coa-table">
+        <caption class="sr-only">Products with their short code, strengths and lot-number format</caption>
+        <thead>
+          <tr>
+            <th scope="col">Product</th>
+            <th scope="col">Short code</th>
+            <th scope="col">Pack sizes</th>
+            <th scope="col">Lot format</th>
+            <th scope="col">Report</th>
+          </tr>
+        </thead>
+        <tbody>
+          {
+            rows.map((r) => (
+              <tr data-search={r.search} data-cat={r.category}>
+                <td>
+                  <a href={`/peptides/${r.slug}`} class="font-semibold text-slateink hover:text-ocean-700">
+                    {r.name}
+                  </a>
+                  <span class="mt-0.5 block text-[11px] uppercase tracking-wider text-slate-400">
+                    {r.categoryLabel}
+                  </span>
+                </td>
+                <td class="font-mono text-xs text-slate-700">{r.shortCode}</td>
+                <td class="text-xs text-slate-600">{r.strengths}</td>
+                <td class="font-mono text-[11px] text-slate-500">{r.lotFormat || '—'}</td>
+                <td>
+                  <a href={r.mail} class="whitespace-nowrap text-xs font-semibold text-ocean-700 hover:underline">
+                    Request COA
+                  </a>
+                </td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </div>
+
+    <p
+      id="coa-empty"
+      class="mt-4 hidden rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm text-slate-600"
+    >
+      No product matches that search. Try the short code printed on the vial, or
+      <a href="/products" class="font-semibold text-ocean-700 hover:underline">browse the catalogue</a>.
+    </p>
+  </section>
+
+  <!-- What the report contains -->
+  <section class="border-y border-slate-200 bg-white py-14">
+    <div class="container-x">
+      <h2 class="text-2xl font-bold text-slateink">What the certificate reports</h2>
+      <p class="mt-2 max-w-2xl text-sm leading-6 text-slate-600">
+        The same release panel applies to every peptide lot. A certificate is issued per lot and
+        stays attached to that lot; it is not a product-level datasheet.
+      </p>
+      <dl class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        {
+          [
+            ['Identity', 'ESI-MS observed mass against the theoretical mass of the sequence.'],
+            ['Purity', 'RP-HPLC area percentage, with column, gradient and detection wavelength stated.'],
+            ['Water content', 'Karl Fischer, because residual water is mass that is not peptide.'],
+            ['Release record', 'Lot number, manufacture and release dates, QC reviewer and storage statement.'],
+          ].map(([t, d]) => (
+            <div class="rounded-2xl border border-slate-200 p-5">
+              <dt class="text-[11px] font-semibold uppercase tracking-wider text-slate-500">{t}</dt>
+              <dd class="mt-2 text-sm leading-6 text-slate-700">{d}</dd>
+            </div>
+          ))
+        }
+      </dl>
+      <p class="mt-6 text-sm text-slate-600">
+        The full testing panel, the acceptance criteria and the batch-lookup path live on the
+        <a href="/quality-coa" class="font-semibold text-ocean-700 hover:underline">quality &amp; COA centre</a>.
+      </p>
+    </div>
+  </section>
+
+  <!-- How to request -->
+  <section class="container-x py-14">
+    <div class="grid gap-10 lg:grid-cols-[1.15fr_0.85fr]">
+      <div>
+        <h2 class="text-2xl font-bold text-slateink">How to request one</h2>
+        <ol class="mt-5 space-y-4 text-sm leading-6 text-slate-700">
+          <li class="flex gap-3">
+            <span class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-brand-50 text-xs font-bold text-brand-700">1</span>
+            <span>Pick the product in the table above. The short code (for example <span class="font-mono">BC</span> for BPC-157) is what locates the release record.</span>
+          </li>
+          <li class="flex gap-3">
+            <span class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-brand-50 text-xs font-bold text-brand-700">2</span>
+            <span>Copy the lot number from the vial label. The format is shown in the table, so a mismatch is obvious before you send.</span>
+          </li>
+          <li class="flex gap-3">
+            <span class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-brand-50 text-xs font-bold text-brand-700">3</span>
+            <span>Press <strong>Request COA</strong> on the row and send the pre-filled message. You get the PDF for that lot within one business day.</span>
+          </li>
+        </ol>
+        <p class="mt-5 text-sm leading-6 text-slate-600">
+          Ordering documentation for a quotation rather than a placed order? Ask for the specimen
+          certificate in the same message — it carries the current format and methods, so the
+          analytical side can be reviewed before the RFQ.
+        </p>
+      </div>
+
+      <div class="rounded-2xl border border-slate-200 bg-slate-50 p-6">
+        <h3 class="text-lg font-bold text-slateink">Request directly</h3>
+        <p class="mt-2 text-sm leading-6 text-slate-700">
+          Email the short code and lot number, or send the product name if you do not have the vial
+          to hand.
+        </p>
+        <div class="mt-4 space-y-2 text-sm">
+          <a
+            href={`mailto:${SITE.email}?subject=${encodeURIComponent('COA request')}&body=${encodeURIComponent('Product (name or short code):\nLot number:\n\nPlease send the lot-specific COA.')}`}
+            class="block font-semibold text-ocean-700 hover:underline"
+          >
+            {SITE.email}
+          </a>
+          <a href={SITE.whatsapp} target="_blank" rel="noopener" class="block text-ocean-700 hover:underline">
+            WhatsApp {SITE.phone}
+          </a>
+        </div>
+        <p class="mt-4 text-[11px] leading-4 text-slate-500">
+          Batch lookup by lot number is also available on the
+          <a href="/quality-coa#batch-lookup" class="font-semibold text-ocean-700 hover:underline">quality page</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="border-t border-slate-200 bg-white py-14">
+    <div class="container-x">
+      <h2 class="text-2xl font-bold text-slateink">COA questions</h2>
+      <div class="mt-6 grid gap-4 md:grid-cols-2">
+        {
+          faqs.map((f) => (
+            <div class="rounded-2xl border border-slate-200 p-5">
+              <h3 class="text-sm font-bold text-slateink">{f.q}</h3>
+              <p class="mt-2 text-sm leading-6 text-slate-700">{f.a}</p>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const q = document.getElementById('coa-q') as HTMLInputElement | null;
+    const cat = document.getElementById('coa-cat') as HTMLSelectElement | null;
+    const rows = Array.from(document.querySelectorAll('#coa-table tbody tr')) as HTMLTableRowElement[];
+    const count = document.getElementById('coa-count');
+    const empty = document.getElementById('coa-empty');
+
+    function apply() {
+      const term = (q?.value ?? '').trim().toLowerCase();
+      const c = cat?.value ?? '';
+      let shown = 0;
+      for (const row of rows) {
+        const hay = row.dataset.search ?? '';
+        const okTerm = !term || hay.includes(term);
+        const okCat = !c || row.dataset.cat === c;
+        const show = okTerm && okCat;
+        row.classList.toggle('hidden', !show);
+        if (show) shown++;
+      }
+      if (count) count.textContent = `Showing ${shown} of ${rows.length}`;
+      empty?.classList.toggle('hidden', shown !== 0);
+    }
+
+    q?.addEventListener('input', apply);
+    cat?.addEventListener('change', apply);
+  </script>
+</Layout>
