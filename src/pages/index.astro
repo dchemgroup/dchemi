@@ -14,7 +14,8 @@ const products = data.products as unknown as Peptide[];
 const categories = data.categories;
 
 // Hero cards show the real photograph when data/image-map.json supplies one
-const heroImage = (slug: string) => products.find((p) => p.slug === slug)?.imageUrl ?? null;
+const heroProduct = (slug: string) => products.find((p) => p.slug === slug) ?? null;
+const heroImage = (slug: string) => heroProduct(slug)?.imageUrl ?? null;
 
 // Latest three PepPedia articles (home page internal links)
 const latestArticles = (await getCollection('peppedia'))
@@ -140,9 +141,11 @@ const heroStats = [
           <PeptideVialPlaceholder
             slug="hero-bpc"
             code="BC"
-            spec="10mg"
+            spec={heroProduct('bpc-157')?.specs[0]?.label ?? '5mg'}
             purity="≥99%"
             category="repair_recovery"
+            name={heroProduct('bpc-157')?.name}
+            priority
             imageUrl={heroImage('bpc-157')}
           />
         </div>
@@ -150,9 +153,11 @@ const heroStats = [
           <PeptideVialPlaceholder
             slug="hero-rt"
             code="RT"
-            spec="20mg"
+            spec={heroProduct('retatrutide')?.specs[0]?.label ?? '5mg'}
             purity="≥99%"
             category="glp1_metabolic"
+            name={heroProduct('retatrutide')?.name}
+            priority
             imageUrl={heroImage('retatrutide')}
           />
         </div>
@@ -160,9 +165,11 @@ const heroStats = [
           <PeptideVialPlaceholder
             slug="hero-cu"
             code="CU"
-            spec="50mg"
+            spec={heroProduct('ghk-cu')?.specs[0]?.label ?? '50mg'}
             purity="≥99%"
             category="cosmetic_antiaging"
+            name={heroProduct('ghk-cu')?.name}
+            priority
             imageUrl={heroImage('ghk-cu')}
           />
         </div>

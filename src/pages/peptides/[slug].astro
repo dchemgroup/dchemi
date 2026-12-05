@@ -249,6 +249,7 @@ const summaryRows = [
   description={p.seoDescription}
   path={`/peptides/${p.slug}`}
   image={imageUrl || SITE.logo}
+  imageAlt={`${p.name} ${defaultSpec.label} vial — Dchemi research catalogue`}
   structuredData={[productLd, faqLd, webPageLd]}
 >
   <Breadcrumbs
@@ -274,6 +275,8 @@ const summaryRows = [
             imageUrl={imageUrl}
             vials={defaultSpec.vials}
             form={p.form}
+            name={p.name}
+            priority
             class="rounded-2xl"
           />
         </div>

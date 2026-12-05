@@ -12,6 +12,8 @@ interface Props {
   /** Page-level JSON-LD; arrays are split into multiple <script> blocks */
   structuredData?: unknown[];
   image?: string;
+  /** Alt text for the social preview image; defaults to the page title */
+  imageAlt?: string;
   noindex?: boolean;
   /**
    * true = emit the given title verbatim, without the automatic ' | Dchemi' suffix.
@@ -27,6 +29,7 @@ const {
   path,
   structuredData = [],
   image = SITE.brandOg,
+  imageAlt,
   noindex = false,
   exactTitle = false,
 } = Astro.props;
@@ -126,11 +129,16 @@ const allJsonLd = [organization, website, ...structuredData];
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={ogImage} />
+    <meta property="og:image:alt" content={imageAlt ?? fullTitle} />
+    <meta property="og:image:type" content={ogImage.endsWith('.webp') ? 'image/webp' : 'image/png'} />
+    <meta property="og:image:width" content="840" />
+    <meta property="og:image:height" content="920" />
     <meta property="og:locale" content="en_US" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={fullTitle} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImage} />
+    <meta name="twitter:image:alt" content={imageAlt ?? fullTitle} />
 
     <link rel="preload" href="/fonts/inter-latin-wght-100-900.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="icon" href="/favicon.ico" sizes="any" />

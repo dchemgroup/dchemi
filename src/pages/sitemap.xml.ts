@@ -6,6 +6,14 @@ import { CATEGORY_PAGES } from '../lib/categories';
 
 const SITE = 'https://dchemi.com';
 
+const escapeXml = (value: string) =>
+  value
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&apos;');
+
 export const GET: APIRoute = async () => {
   const today = new Date().toISOString().slice(0, 10);
   const products = (data.products as any[]) || [];
@@ -51,14 +59,24 @@ export const GET: APIRoute = async () => {
     <priority>${p.priority}</priority>
   </url>`
     ),
-    ...products.map(
-      (p) => `  <url>
+    ...products.map((p) => {
+      const spec = p.specs?.[0]?.label ?? '';
+      const image =
+        p.imageUrl
+          ? `    <image:image>
+      <image:loc>${SITE}${p.imageUrl}</image:loc>
+      <image:title>${escapeXml(`${p.name} ${spec} vial`)}</image:title>
+      <image:caption>${escapeXml(`${p.name} ${spec} research vial, ${p.shortCode} short code, catalogue pack size.`)}</image:caption>
+    </image:image>
+`
+          : '';
+      return `  <url>
     <loc>${SITE}/peptides/${p.slug}</loc>
     <lastmod>${dataDate}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
-  </url>`
-    ),
+${image}  </url>`;
+    }),
     ...comparisons.map(
       (pair) => `  <url>
     <loc>${SITE}/compare/${pair}</loc>
@@ -78,7 +96,7 @@ export const GET: APIRoute = async () => {
   ];
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 ${urls.join('\n')}
 </urlset>
 `;

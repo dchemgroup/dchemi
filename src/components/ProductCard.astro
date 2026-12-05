@@ -9,9 +9,16 @@ interface Props {
   imageUrl?: string | null;
   /** Show the quick add-to-RFQ button */
   withRfq?: boolean;
+  /** First cards in the grid: load the photo eagerly instead of lazily */
+  priority?: boolean;
 }
 
-const { product: p, imageUrl: imageUrlProp = null, withRfq = true } = Astro.props;
+const {
+  product: p,
+  imageUrl: imageUrlProp = null,
+  withRfq = true,
+  priority = false,
+} = Astro.props;
 // data/image-map.json is the source of truth; the prop stays for explicit overrides
 const imageUrl = imageUrlProp ?? p.imageUrl ?? null;
 const defaultSpec = p.specs[0];
@@ -30,6 +37,8 @@ const extraSpecs = p.specs.length - 1;
         imageUrl={imageUrl}
         vials={defaultSpec.vials}
         form={p.form}
+        name={p.name}
+        priority={priority}
         compact
         class="transition-transform duration-500 group-hover:scale-[1.03]"
       />

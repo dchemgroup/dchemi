@@ -18,6 +18,10 @@ interface Props {
   vials?: number;
   compact?: boolean;
   form?: string;
+  /** Full product name, used in the alt text so the image describes itself */
+  name?: string | null;
+  /** Above-the-fold image: load eagerly with high fetch priority */
+  priority?: boolean;
 }
 
 const {
@@ -31,6 +35,8 @@ const {
   vials = 10,
   compact = false,
   form = 'lyophilized_powder',
+  name = null,
+  priority = false,
 } = Astro.props;
 
 const accent =
@@ -64,10 +70,11 @@ const formSpacing = formLabel.length > 17 ? 0.3 : 1.2;
   imageUrl ? (
     <img
       src={imageUrl}
-      alt={`${codeText} ${specText} ${form === 'sterile_solution' ? 'sterile solution vial' : form === 'mixed' ? 'powder or solution vial' : 'lyophilised powder vial'}`}
+      alt={`${name || codeText} ${specText} ${form === 'sterile_solution' ? 'sterile solution vial' : form === 'mixed' ? 'powder or solution vial' : 'lyophilised powder vial'}`}
       width="840"
       height="920"
-      loading="lazy"
+      loading={priority ? 'eager' : 'lazy'}
+      fetchpriority={priority ? 'high' : 'auto'}
       decoding="async"
       class:list={['h-full w-full object-cover', cls]}
     />
