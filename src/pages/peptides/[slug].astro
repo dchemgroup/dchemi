@@ -556,6 +556,18 @@ const summaryRows = [
   <!-- ======================= COA ======================= -->
   <section class="container-x py-6">
     <CoaPanel product={p} />
+    <p class="mt-3 text-xs text-slate-500">
+      <a
+        href={`/documents/specifications/${p.slug}-specification-sheet.pdf`}
+        target="_blank"
+        rel="noopener"
+        class="font-semibold text-ocean-700 hover:underline"
+      >
+        Specification sheet (PDF)
+      </a>
+      — identity, specification limits, methods and storage. Measured results belong to a specific lot and are
+      issued on that lot's certificate.
+    </p>
   </section>
 
   <!-- ======================= FAQ ======================= -->
