@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T08:31:16.935Z",
+  "generatedAt": "2026-12-05T08:40:51.025Z",
   "sourceVersion": "1.0.0",
   "currency": "USD",
   "priceUnit": "Kit (10 vials)",
@@ -6028,7 +6028,7 @@
         "chromatogram": false,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/ggh-10ml-vial.webp",
       "coaPdfUrl": null,
       "overview": "GGH — short code GGH — is a solution blend in the Bioregulators & Longevity Peptides range, supplied as 10 vials per kit. The catalogue prices 1 configuration between $102.00 and $120.00 per kit, with volume tiers applied at 10 and 50 kits.",
       "catalogueNotes": [
@@ -7466,7 +7466,7 @@
         "chromatogram": false,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/healthy-hair-skin-and-nails-blend-10ml-vial.webp",
       "coaPdfUrl": null,
       "overview": "Catalogued under Cosmetic & Dermal Peptides, Healthy Hair, Skin & Nails Blend is a solution blend presented as a sterile solution. Each kit carries 10 vials; the single pack size is 10 mL, and the 50+ kit tier settles at $88.40 per kit.",
       "catalogueNotes": [
@@ -15236,7 +15236,7 @@
         "chromatogram": false,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/super-human-blend-10ml-vial.webp",
       "coaPdfUrl": null,
       "overview": "Super Human Blend (SHB) sits in the Multi-Component Blends group and ships as sterile solution in 10-vial kits. 1 pack size is listed (10 mL), with per-kit pricing from $88.40 to $104.00 depending on the tier.",
       "catalogueNotes": [
