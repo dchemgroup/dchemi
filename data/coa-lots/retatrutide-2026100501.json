@@ -1,0 +1,32 @@
+{
+  "slug": "retatrutide",
+  "lot": "2026100501",
+  "documentId": "COA-DC-2026100501",
+  "manufactureDate": "2026/10/05",
+  "analysisDate": "2026/10/06",
+  "retestDate": "2026/10/07",
+  "package": "5 mg",
+  "form": "Lyophilized",
+  "tests": {
+    "ms_theoretical": "4731.34",
+    "ms_observed": "4731.40",
+    "purity": "99.48",
+    "singleImpurity": "0.18",
+    "water": "2.64",
+    "peptideContent": "87.2",
+    "acetate": "6.85",
+    "tfa": "Not Detected (< 0.02%)",
+    "solubility": "Clear, colorless",
+    "solubilitySpec": "Clear, colorless solution in H<sub>2</sub>O",
+    "ph": "5.4",
+    "endotoxin": "< 0.15 EU/mg",
+    "bioburden": "Complies (Negative)",
+    "fill": "5.12",
+    "fillSpec": "5.0 mg ± 5.0%"
+  },
+  "signatures": {
+    "prepared": "zhu-mingming",
+    "reviewed": "zhang-qi",
+    "approved": "zhai-yunqian"
+  }
+}
