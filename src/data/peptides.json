@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T07:29:52.887Z",
+  "generatedAt": "2026-12-05T07:45:35.888Z",
   "sourceVersion": "1.0.0",
   "currency": "USD",
   "priceUnit": "Kit (10 vials)",
@@ -232,7 +232,7 @@
         "chromatogram": true,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/5-amino-1mq-5mg-vial.webp",
       "coaPdfUrl": null,
       "overview": "5-Amino-1MQ — short code 5AM — is a small molecule in the Metabolic & Weight-Management Peptides range, supplied as 10 vials per kit. The catalogue prices 3 configurations between $20.18 and $143.88 per kit, with volume tiers applied at 10 and 50 kits.",
       "catalogueNotes": [
@@ -348,7 +348,7 @@
         "chromatogram": true,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/ace-031-1mg-vial.webp",
       "coaPdfUrl": null,
       "overview": "ACE-031 — short code AC — is a protein in the Repair & Recovery Peptides range, supplied as 10 vials per kit. The catalogue prices 1 configuration between $33.14 and $39.00 per kit, with volume tiers applied at 10 and 50 kits.",
       "catalogueNotes": [
@@ -1128,7 +1128,7 @@
         "chromatogram": true,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/adipotide-ftpp-2mg-vial.webp",
       "coaPdfUrl": null,
       "overview": "Adipotide (FTPP) (AP) sits in the Metabolic & Weight-Management Peptides group and ships as lyophilized powder in 10-vial kits. 3 pack sizes are listed (2 mg, 5 mg, 10 mg), with per-kit pricing from $60.14 to $223.66 depending on the tier.",
       "catalogueNotes": [
@@ -1415,7 +1415,7 @@
         "chromatogram": true,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/aicar-50mg-vial.webp",
       "coaPdfUrl": null,
       "overview": "Catalogued under Metabolic & Weight-Management Peptides, AICAR is a small molecule presented as a lyophilized powder. Each kit carries 10 vials; the pack sizes are 50 mg, 100 mg, and the 50+ kit tier settles at $42.62 per kit.",
       "catalogueNotes": [
@@ -1589,7 +1589,7 @@
         "chromatogram": true,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/aod-9604-2mg-vial.webp",
       "coaPdfUrl": null,
       "overview": "Catalogued under Metabolic & Weight-Management Peptides, AOD-9604 is a modified peptide presented as a lyophilized powder. Each kit carries 10 vials; the pack sizes are 2 mg, 5 mg, 10 mg, and the 50+ kit tier settles at $39.06 per kit.",
       "catalogueNotes": [
@@ -1731,7 +1731,7 @@
         "chromatogram": true,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/b7-33-2mg-vial.webp",
       "coaPdfUrl": null,
       "overview": "B7-33 (B733) sits in the Repair & Recovery Peptides group and ships as lyophilized powder in 10-vial kits. 2 pack sizes are listed (2 mg, 10 mg), with per-kit pricing from $50.90 to $212.72 depending on the tier.",
       "catalogueNotes": [
@@ -3244,7 +3244,7 @@
         "chromatogram": true,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/cagrilintide-2mg-vial.webp",
       "coaPdfUrl": null,
       "overview": "Cagrilintide — short code CGL — is a modified peptide in the Metabolic & Weight-Management Peptides range, supplied as 10 vials per kit. The catalogue prices 3 configurations between $52.08 and $225.62 per kit, with volume tiers applied at 10 and 50 kits.",
       "catalogueNotes": [
@@ -3938,7 +3938,7 @@
         "chromatogram": true,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/cibinetide-ara-290-10mg-vial.webp",
       "coaPdfUrl": null,
       "overview": "Catalogued under Repair & Recovery Peptides, Cibinetide (ARA-290) is a linear peptide presented as a lyophilized powder. Each kit carries 10 vials; the pack sizes are 10 mg, 16 mg, 40 mg, and the 50+ kit tier settles at $67.02 per kit.",
       "catalogueNotes": [
@@ -5164,7 +5164,7 @@
         "chromatogram": true,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/dulaglutide-5mg-vial.webp",
       "coaPdfUrl": null,
       "overview": "Dulaglutide (DL) sits in the Metabolic & Weight-Management Peptides group and ships as lyophilized powder in 10-vial kits. 2 pack sizes are listed (5 mg, 10 mg), with per-kit pricing from $130.22 to $282.72 depending on the tier.",
       "catalogueNotes": [
@@ -5542,7 +5542,7 @@
         "chromatogram": true,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/follistatin-fst-344-1mg-vial.webp",
       "coaPdfUrl": null,
       "overview": "Catalogued under Repair & Recovery Peptides, Follistatin (FST-344) is a protein presented as a lyophilized powder. Each kit carries 10 vials; the single pack size is 1 mg, and the 50+ kit tier settles at $163.36 per kit.",
       "catalogueNotes": [
@@ -5801,7 +5801,7 @@
         "chromatogram": true,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/ftpp-adipotide-5mg-vial.webp",
       "coaPdfUrl": null,
       "overview": "FTPP (Adipotide) (FTPP) sits in the Metabolic & Weight-Management Peptides group and ships as lyophilized powder in 10-vial kits. 1 pack size is listed (5 mg), with per-kit pricing from $106.54 to $125.34 depending on the tier.",
       "catalogueNotes": [
@@ -5916,7 +5916,7 @@
         "chromatogram": true,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/gdf-8-myostatin-1mg-vial.webp",
       "coaPdfUrl": null,
       "overview": "GDF-8 (Myostatin) (GDF8) sits in the Repair & Recovery Peptides group and ships as lyophilized powder in 10-vial kits. 1 pack size is listed (1 mg), with per-kit pricing from $168.12 to $197.78 depending on the tier.",
       "catalogueNotes": [
@@ -8285,7 +8285,7 @@
         "chromatogram": true,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/hgh-fragment-176-191-1mg-vial.webp",
       "coaPdfUrl": null,
       "overview": "Catalogued under Metabolic & Weight-Management Peptides, HGH Fragment 176-191 is a modified peptide presented as a lyophilized powder. Each kit carries 10 vials; the pack sizes are 1 mg, 2 mg, 5 mg, 10 mg, 12 mg, 15 mg, and the 50+ kit tier settles at $30.20 per kit.",
       "catalogueNotes": [
@@ -8693,7 +8693,7 @@
         "chromatogram": true,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/igf-1-lr3-0-1mg-vial.webp",
       "coaPdfUrl": null,
       "overview": "IGF-1 LR3 — short code IG — is a protein in the Repair & Recovery Peptides range, supplied as 10 vials per kit. The catalogue prices 3 configurations between $14.22 and $217.28 per kit, with volume tiers applied at 10 and 50 kits.",
       "catalogueNotes": [
@@ -9319,7 +9319,7 @@
         "chromatogram": true,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/kpv-5mg-vial.webp",
       "coaPdfUrl": null,
       "overview": "KPV — short code KPV — is a linear peptide in the Repair & Recovery Peptides range, supplied as 10 vials per kit. The catalogue prices 3 configurations between $32.56 and $190.00 per kit, with volume tiers applied at 10 and 50 kits.",
       "catalogueNotes": [
@@ -9985,7 +9985,7 @@
         "chromatogram": true,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/liraglutide-5mg-vial.webp",
       "coaPdfUrl": null,
       "overview": "Liraglutide (LIRA) sits in the Metabolic & Weight-Management Peptides group and ships as lyophilized powder in 10-vial kits. 3 pack sizes are listed (5 mg, 10 mg, 30 mg), with per-kit pricing from $74.58 to $467.96 depending on the tier.",
       "catalogueNotes": [
@@ -10272,7 +10272,7 @@
         "chromatogram": true,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/ll-37-5mg-vial.webp",
       "coaPdfUrl": null,
       "overview": "LL-37 — short code LL — is a linear peptide in the Repair & Recovery Peptides range, supplied as 10 vials per kit. The catalogue prices 3 configurations between $89.32 and $400.00 per kit, with volume tiers applied at 10 and 50 kits.",
       "catalogueNotes": [
@@ -10530,7 +10530,7 @@
         "chromatogram": true,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/mazdutide-5mg-vial.webp",
       "coaPdfUrl": null,
       "overview": "Mazdutide — short code MZ — is a modified peptide in the Metabolic & Weight-Management Peptides range, supplied as 10 vials per kit. The catalogue prices 2 configurations between $61.56 and $238.16 per kit, with volume tiers applied at 10 and 50 kits.",
       "catalogueNotes": [
@@ -10760,7 +10760,7 @@
         "chromatogram": true,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/melanotan-ii-mt-2-10mg-vial.webp",
       "coaPdfUrl": null,
       "overview": "Melanotan II (MT-2) — short code MT2 — is a cyclic peptide in the Cosmetic & Dermal Peptides range, supplied as 10 vials per kit. The catalogue prices 1 configuration between $106.24 and $125.00 per kit, with volume tiers applied at 10 and 50 kits.",
       "catalogueNotes": [
@@ -10991,7 +10991,7 @@
         "chromatogram": true,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/mgf-mechano-growth-factor-2mg-vial.webp",
       "coaPdfUrl": null,
       "overview": "MGF (Mechano Growth Factor) (FM) sits in the Repair & Recovery Peptides group and ships as lyophilized powder in 10-vial kits. 1 pack size is listed (2 mg), with per-kit pricing from $52.28 to $61.50 depending on the tier.",
       "catalogueNotes": [
@@ -11464,7 +11464,7 @@
         "chromatogram": true,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/mots-c-10mg-vial.webp",
       "coaPdfUrl": null,
       "overview": "Catalogued under Metabolic & Weight-Management Peptides, MOTS-c is a linear peptide presented as a lyophilized powder. Each kit carries 10 vials; the pack sizes are 10 mg, 15 mg, 20 mg, 40 mg, and the 50+ kit tier settles at $63.34 per kit.",
       "catalogueNotes": [
@@ -12587,7 +12587,7 @@
         "chromatogram": true,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/peg-mgf-2mg-vial.webp",
       "coaPdfUrl": null,
       "overview": "Catalogued under Repair & Recovery Peptides, PEG-MGF is a modified peptide presented as a lyophilized powder. Each kit carries 10 vials; the single pack size is 2 mg, and the 50+ kit tier settles at $73.04 per kit.",
       "catalogueNotes": [
@@ -14344,7 +14344,7 @@
         "chromatogram": true,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/semaglutide-2mg-vial.webp",
       "coaPdfUrl": null,
       "overview": "Catalogued under Metabolic & Weight-Management Peptides, Semaglutide is a modified peptide presented as a lyophilized powder. Each kit carries 10 vials; the pack sizes are 2 mg, 5 mg, 10 mg, 15 mg, 20 mg, 30 mg, 50 mg, and the 50+ kit tier settles at $21.30 per kit.",
       "catalogueNotes": [
@@ -14805,7 +14805,7 @@
         "chromatogram": true,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/slu-pp-332-5mg-vial.webp",
       "coaPdfUrl": null,
       "overview": "Catalogued under Metabolic & Weight-Management Peptides, SLU-PP-332 is a small molecule presented as a lyophilized powder. Each kit carries 10 vials; the pack sizes are 5 mg, 10 mg, and the 50+ kit tier settles at $77.34 per kit.",
       "catalogueNotes": [
@@ -15350,7 +15350,7 @@
         "chromatogram": true,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/survodutide-10mg-vial.webp",
       "coaPdfUrl": null,
       "overview": "Catalogued under Metabolic & Weight-Management Peptides, Survodutide is a modified peptide presented as a lyophilized powder. Each kit carries 10 vials; the single pack size is 10 mg, and the 50+ kit tier settles at $188.22 per kit.",
       "catalogueNotes": [
@@ -15699,7 +15699,7 @@
         "chromatogram": true,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/tb-500-fragment-2mg-vial.webp",
       "coaPdfUrl": null,
       "overview": "TB-500 Fragment — short code TBFRAG — is a linear peptide in the Repair & Recovery Peptides range, supplied as 10 vials per kit. The catalogue prices 3 configurations between $29.84 and $73.96 per kit, with volume tiers applied at 10 and 50 kits.",
       "catalogueNotes": [
@@ -17103,7 +17103,7 @@
         "chromatogram": true,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/tirzepatide-2mg-vial.webp",
       "coaPdfUrl": null,
       "overview": "Tirzepatide — short code TR — is a modified peptide in the Metabolic & Weight-Management Peptides range, supplied as 10 vials per kit. The catalogue prices 12 configurations between $30.78 and $460.00 per kit, with volume tiers applied at 10 and 50 kits.",
       "catalogueNotes": [
