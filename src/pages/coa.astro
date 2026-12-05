@@ -166,19 +166,29 @@ const faqLd = {
                 <td class="text-xs text-slate-600">{r.strengths}</td>
                 <td class="font-mono text-[11px] text-slate-500">{r.lotFormat || '—'}</td>
                 <td>
-                  <a href={r.mail} class="whitespace-nowrap text-xs font-semibold text-ocean-700 hover:underline">
-                    Request COA
-                  </a>
                   {r.coaPdf ? (
                     <a
                       href={r.coaPdf.url}
-                      class="mt-1 block whitespace-nowrap text-[11px] font-semibold text-slate-500 hover:text-ocean-700 hover:underline"
+                      class="whitespace-nowrap text-xs font-semibold text-ocean-700 hover:underline"
                       target="_blank"
                       rel="noopener"
                     >
-                      Lot {r.coaPdf.lot} (PDF)
+                      Request COA
                     </a>
-                  ) : null}
+                    <span class="mt-0.5 block whitespace-nowrap text-[11px] text-slate-400">
+                      Lot {r.coaPdf.lot} &middot; PDF
+                    </span>
+                  ) : (
+                    <a
+                      href={r.mail}
+                      class="whitespace-nowrap text-xs font-semibold text-ocean-700 hover:underline"
+                    >
+                      Request COA
+                    </a>
+                    <span class="mt-0.5 block whitespace-nowrap text-[11px] text-slate-400">
+                      Lot certificate on request
+                    </span>
+                  )}
                 </td>
               </tr>
             ))
