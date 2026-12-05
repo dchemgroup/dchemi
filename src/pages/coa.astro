@@ -25,6 +25,8 @@ const rows = products.map((p) => ({
   lotFormat: p.coa?.lotFormat ?? '',
   /** Published certificate for a released lot, when one exists. */
   coaPdf: (coaLots as Record<string, { lot: string; url: string }>)[p.slug] ?? null,
+  /** Specification sheet: published for every product in the catalogue. */
+  specPdf: `/documents/specifications/${p.slug}-specification-sheet.pdf`,
   method: p.coa?.method ?? 'RP-HPLC (purity) · ESI-MS (identity)',
   search: [p.name, p.shortCode, p.categoryLabel, ...(p.aliases ?? [])].join(' ').toLowerCase(),
   mail: `mailto:${SITE.email}?subject=${encodeURIComponent(
@@ -176,7 +178,7 @@ const faqLd = {
                       Request COA
                     </a>
                     <span class="mt-0.5 block whitespace-nowrap text-[11px] text-slate-400">
-                      Lot {r.coaPdf.lot} &middot; PDF
+                      Lot {r.coaPdf.lot} · PDF
                     </span>
                   ) : (
                     <a
@@ -189,6 +191,14 @@ const faqLd = {
                       Lot certificate on request
                     </span>
                   )}
+                  <a
+                    href={r.specPdf}
+                    class="mt-1 block whitespace-nowrap text-[11px] font-semibold text-slate-500 hover:text-ocean-700 hover:underline"
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    Specification sheet (PDF)
+                  </a>
                 </td>
               </tr>
             ))
