@@ -1,7 +1,7 @@
 {
   "schema": "dchemi.product/1",
   "url": "https://dchemi.com/peptides/ghk-cu",
-  "lastReviewed": "2026-12-04",
+  "lastReviewed": "2026-12-05",
   "name": "GHK-Cu",
   "slug": "ghk-cu",
   "shortCode": "CU",
@@ -21,7 +21,7 @@
     "molecularFormula": "C14H24CuN6O4",
     "molecularWeight": "403.93",
     "purity": "≥99.0% (HPLC)",
-    "appearance": "White Lyophilized Powder",
+    "appearance": "Blue Lyophilized Powder",
     "form": "lyophilized_powder",
     "moleculeClass": "metal_complex",
     "sequenceType": "metal_complex"

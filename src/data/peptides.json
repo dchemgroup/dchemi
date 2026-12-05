@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T04:20:14.081Z",
+  "generatedAt": "2026-12-05T05:34:14.349Z",
   "sourceVersion": "1.0.0",
   "currency": "USD",
   "priceUnit": "Kit (10 vials)",
@@ -2336,7 +2336,7 @@
         "chromatogram": false,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/benzyl-alcohol-0-9-percent-3ml-vial.webp",
       "coaPdfUrl": null,
       "overview": "Catalogued under Solvents & Ancillary Reagents, Benzyl Alcohol 0.9% is a solvent presented as a sterile solution. Each kit carries 10 vials; the pack sizes are 3 mL, 5 mL, 10 mL, and the 50+ kit tier settles at $10.20 per kit.",
       "catalogueNotes": [
@@ -6060,7 +6060,7 @@
       "sequenceType": "metal_complex",
       "moleculeClass": "metal_complex",
       "form": "lyophilized_powder",
-      "appearance": "White Lyophilized Powder",
+      "appearance": "Blue Lyophilized Powder",
       "purity": "≥99.0% (HPLC)",
       "purityVerified": false,
       "storage": {
@@ -6165,7 +6165,7 @@
         "lotFormat": "VC-2026-CU-01",
         "lotExample": "VC-2026-CU-0X",
         "method": "RP-HPLC (purity) · ESI-MS (identity)",
-        "appearance": "White Lyophilized Powder",
+        "appearance": "Blue Lyophilized Powder",
         "puritySpec": "≥99.0% (HPLC)",
         "moistureSpec": "≤ 5.0 % (Karl Fischer)",
         "endotoxinSpec": "≤ 5 EU/mg (LAL, where applicable)",
@@ -6173,7 +6173,7 @@
         "chromatogram": true,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/ghk-cu-50mg-blue-peptide-vial.webp",
       "coaPdfUrl": null,
       "overview": "Catalogued under Cosmetic & Dermal Peptides, GHK-Cu is a metal complex presented as a lyophilized powder. Each kit carries 10 vials; the pack sizes are 50 mg, 100 mg, and the 50+ kit tier settles at $22.50 per kit.",
       "catalogueNotes": [
@@ -9812,7 +9812,7 @@
         "chromatogram": false,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/lipo-c-10ml-amber-vial.webp",
       "coaPdfUrl": null,
       "overview": "Lipo-C (LIPO) sits in the Solvents & Ancillary Reagents group and ships as sterile solution in 10-vial kits. 1 pack size is listed (10 mL), with per-kit pricing from $50.32 to $59.20 depending on the tier.",
       "catalogueNotes": [
@@ -13272,7 +13272,7 @@
         "chromatogram": false,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/relaxation-pm-10ml-clear-vial.webp",
       "coaPdfUrl": null,
       "overview": "Relaxation PM — short code RP — is a solution blend in the Bioregulators & Longevity Peptides range, supplied as 10 vials per kit. The catalogue prices 1 configuration between $88.40 and $104.00 per kit, with volume tiers applied at 10 and 50 kits.",
       "catalogueNotes": [
@@ -13657,7 +13657,7 @@
         "chromatogram": true,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/retatrutide-10mg-peptide-vial.webp",
       "coaPdfUrl": null,
       "overview": "Retatrutide (RT) sits in the Metabolic & Weight-Management Peptides group and ships as lyophilized powder in 10-vial kits. 10 pack sizes are listed (5 mg, 10 mg, 15 mg, 20 mg, 30 mg, 40 mg, 50 mg, 60 mg, 80 mg, 100 mg), with per-kit pricing from $53.88 to $479.66 depending on the tier.",
       "catalogueNotes": [
@@ -17699,7 +17699,7 @@
         "chromatogram": false,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/vitamin-b12-1mg-red-injection-vial.webp",
       "coaPdfUrl": null,
       "overview": "Catalogued under Solvents & Ancillary Reagents, Vitamin B12 is a non peptide presented as a sterile solution. Each kit carries 10 vials; the single pack size is 1 mg, and the 50+ kit tier settles at $40.26 per kit.",
       "catalogueNotes": [
@@ -17928,7 +17928,7 @@
         "chromatogram": false,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/vitamin-b6-injection-2ml-amber-vial.webp",
       "coaPdfUrl": null,
       "overview": "Catalogued under Solvents & Ancillary Reagents, Vitamin B6 Injection is a non peptide presented as a sterile solution. Each kit carries 10 vials; the single pack size is 2 mL, and the 50+ kit tier settles at $25.50 per kit.",
       "catalogueNotes": [

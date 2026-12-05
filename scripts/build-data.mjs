@@ -533,6 +533,29 @@ const slugs = new Set();for (const p of products) {
   if (!p.specs.length) throw new Error(`no specs: ${p.slug}`);
 }
 
+/* Product photography overrides live in data/image-map.json so they survive a
+   regeneration of this file from the master DB (which carries no images yet). */
+const IMAGE_MAP_FILE = resolve(ROOT, 'data/image-map.json');
+if (existsSync(IMAGE_MAP_FILE)) {
+  const imageMap = JSON.parse(readFileSync(IMAGE_MAP_FILE, 'utf8'));
+  let applied = 0;
+  for (const p of products) {
+    const entry = imageMap[p.slug];
+    if (!entry) continue;
+    const img = typeof entry === 'string' ? entry : entry.image;
+    if (typeof img === 'string' && img.startsWith('/')) {
+      p.imageUrl = img;
+      applied++;
+    }
+    // A photograph can also correct a stale master-DB field (e.g. copper peptides are blue)
+    if (typeof entry === 'object' && typeof entry.appearance === 'string') {
+      p.appearance = entry.appearance;
+      if (p.coa) p.coa.appearance = entry.appearance;
+    }
+  }
+  console.log(`[build-data] image-map applied to ${applied} product(s)`);
+}
+
 const counts = ORDER.map((k) => ({
   key: k,
   ...CATEGORY_META[k],

@@ -11,7 +11,9 @@ interface Props {
   withRfq?: boolean;
 }
 
-const { product: p, imageUrl = null, withRfq = true } = Astro.props;
+const { product: p, imageUrl: imageUrlProp = null, withRfq = true } = Astro.props;
+// data/image-map.json is the source of truth; the prop stays for explicit overrides
+const imageUrl = imageUrlProp ?? p.imageUrl ?? null;
 const defaultSpec = p.specs[0];
 const extraSpecs = p.specs.length - 1;
 ---

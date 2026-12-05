@@ -20,7 +20,7 @@
 - Quality: RP-HPLC purity ≥99.0%, ESI-MS identity, lot-specific COA per batch
 - Storage: lyophilized powder at -20 °C; solutions at 2–8 °C
 - Ordering: email info@dchemi.com or WhatsApp +86 15725127839 (RFQ, no checkout)
-- Generated: 2026-12-04 · every dataset page carries its own `Last reviewed` date
+- Generated: 2026-12-05 · every dataset page carries its own `Last reviewed` date
 
 ## Category datasets
 

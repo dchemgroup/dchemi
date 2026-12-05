@@ -25,10 +25,10 @@ export function getStaticPaths() {
 
 const { product: p } = Astro.props as { product: Peptide };
 
-// Real product image: switched in automatically when /public/images/products/{slug}.webp exists
+// Real product image: data/image-map.json wins, then the /public/images/products/{slug}.webp convention
 const relImage = `/images/products/${p.slug}.webp`;
 const hasRealImage = existsSync(join(process.cwd(), 'public', relImage));
-const imageUrl = hasRealImage ? relImage : null;
+const imageUrl = p.imageUrl ?? (hasRealImage ? relImage : null);
 
 // Related products: same category first, then same molecule class, up to 6
 const sameCat = products.filter((x) => x.category === p.category && x.slug !== p.slug);
@@ -277,6 +277,12 @@ const summaryRows = [
             class="rounded-2xl"
           />
         </div>
+        {imageUrl ? (
+          <p class="mt-2 px-1 text-center text-[10.5px] leading-4 text-slate-400">
+            Representative photograph — the strength printed on the vial may differ from the pack
+            size selected.
+          </p>
+        ) : null}
 
         <div class="mt-4 grid grid-cols-3 gap-3">
           {
