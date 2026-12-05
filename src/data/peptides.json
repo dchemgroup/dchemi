@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T08:18:59.704Z",
+  "generatedAt": "2026-12-05T08:31:16.935Z",
   "sourceVersion": "1.0.0",
   "currency": "USD",
   "priceUnit": "Kit (10 vials)",
@@ -17585,7 +17585,7 @@
         "chromatogram": false,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/vitamin-b-complex-injection-2ml-vial.webp",
       "coaPdfUrl": null,
       "overview": "Vitamin B Complex Injection (VB) sits in the Solvents & Ancillary Reagents group and ships as sterile solution in 10-vial kits. 1 pack size is listed (2 mL), with per-kit pricing from $25.50 to $30.00 depending on the tier.",
       "catalogueNotes": [
@@ -17813,7 +17813,7 @@
         "chromatogram": false,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/vitamin-b12-injection-1ml-vial.webp",
       "coaPdfUrl": null,
       "overview": "Vitamin B12 Injection (VB12) sits in the Solvents & Ancillary Reagents group and ships as sterile solution in 10-vial kits. 1 pack size is listed (1 mL), with per-kit pricing from $10.20 to $12.00 depending on the tier.",
       "catalogueNotes": [
