@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T08:40:51.025Z",
+  "generatedAt": "2026-12-05T09:02:40.420Z",
   "sourceVersion": "1.0.0",
   "currency": "USD",
   "priceUnit": "Kit (10 vials)",
@@ -521,7 +521,7 @@
         "chromatogram": false,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/acetic-acid-3ml-vial.webp",
       "coaPdfUrl": null,
       "overview": "Catalogued under Solvents & Ancillary Reagents, Acetic Acid is a solvent presented as a sterile solution. Each kit carries 10 vials; the pack sizes are 3 mL, 5 mL, 10 mL, and the 50+ kit tier settles at $13.02 per kit.",
       "catalogueNotes": [
@@ -665,7 +665,7 @@
         "chromatogram": false,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/acetic-acid-water-0-6-percent-3ml-vial.webp",
       "coaPdfUrl": null,
       "overview": "Acetic Acid Water 0.6% (AA06) sits in the Solvents & Ancillary Reagents group and ships as sterile solution in 10-vial kits. 2 pack sizes are listed (3 mL, 10 mL), with per-kit pricing from $12.76 to $20.00 depending on the tier.",
       "catalogueNotes": [
@@ -1873,7 +1873,7 @@
         "chromatogram": false,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/bacteriostatic-water-3ml-vial.webp",
       "coaPdfUrl": null,
       "overview": "Bacteriostatic Water (WA) sits in the Solvents & Ancillary Reagents group and ships as sterile solution in 10-vial kits. 2 pack sizes are listed (3 mL, 10 mL), with per-kit pricing from $7.96 to $11.26 depending on the tier.",
       "catalogueNotes": [
@@ -2017,7 +2017,7 @@
         "chromatogram": false,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/bacteriostatic-water-bw-3ml-vial.webp",
       "coaPdfUrl": null,
       "overview": "Bacteriostatic Water — short code BW — is a solvent in the Solvents & Ancillary Reagents range, supplied as 10 vials per kit. The catalogue prices 2 configurations between $13.60 and $20.00 per kit, with volume tiers applied at 10 and 50 kits.",
       "catalogueNotes": [
@@ -2161,7 +2161,7 @@
         "chromatogram": false,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/bacteriostatic-water-0-9-percent-benzyl-alcohol-3ml-vial.webp",
       "coaPdfUrl": null,
       "overview": "Catalogued under Solvents & Ancillary Reagents, Bacteriostatic Water 0.9% Benzyl Alcohol is a solvent presented as a sterile solution. Each kit carries 10 vials; the pack sizes are 3 mL, 10 mL, and the 50+ kit tier settles at $13.60 per kit.",
       "catalogueNotes": [
@@ -18043,7 +18043,7 @@
         "chromatogram": false,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/vitamin-c-injection-2ml-vial.webp",
       "coaPdfUrl": null,
       "overview": "Vitamin C Injection — short code VC — is a non peptide in the Solvents & Ancillary Reagents range, supplied as 10 vials per kit. The catalogue prices 1 configuration between $10.20 and $12.00 per kit, with volume tiers applied at 10 and 50 kits.",
       "catalogueNotes": [
@@ -18158,7 +18158,7 @@
         "chromatogram": false,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": null,
+      "imageUrl": "/img/products/vitamin-d2-injection-1ml-vial.webp",
       "coaPdfUrl": null,
       "overview": "Catalogued under Solvents & Ancillary Reagents, Vitamin D2 Injection is a non peptide presented as a sterile solution. Each kit carries 6 vials; the single pack size is 1 mL, and the 50+ kit tier settles at $57.80 per kit.",
       "catalogueNotes": [
