@@ -1,6 +1,7 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import data from '../data/peptides.json';
+import coaLots from '../../data/coa-lots.json';
 import { COMPARISONS } from '../lib/comparisons';
 import { CATEGORY_PAGES } from '../lib/categories';
 
@@ -91,6 +92,16 @@ ${image}  </url>`;
     <lastmod>${(post.data.updatedAt ?? post.data.publishedAt).toISOString().slice(0, 10)}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>`
+    ),
+    // Certificates of analysis: PDFs are indexable and this is the only machine
+    // readable list of them. lastmod is the lot's analysis date.
+    ...Object.values(coaLots as Record<string, { lot: string; url: string; analysisDate?: string }>).map(
+      (c) => `  <url>
+    <loc>${SITE}${c.url}</loc>
+    <lastmod>${(c.analysisDate ?? dataDate).replace(/\//g, '-')}</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
   </url>`
     ),
   ];

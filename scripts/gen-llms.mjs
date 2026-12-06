@@ -66,6 +66,11 @@ function readPeppedia() {
 
 const peppedia = readPeppedia();
 
+// Per-lot certificates of analysis, published as PDFs under /coa/
+const coaLotsPath = resolve(ROOT, 'data/coa-lots.json');
+const coaLots = existsSync(coaLotsPath) ? JSON.parse(readFileSync(coaLotsPath, 'utf8')) : {};
+const coaBySlug = data.products.reduce((acc, p) => { acc[p.slug] = p; return acc; }, {});
+
 /* ---------------- detailed Markdown block per product ---------------- */
 function productBlock(p) {
   const out = [];
@@ -196,6 +201,35 @@ for (const p of data.products) {
   writeFileSync(resolve(jsonDir, `${p.slug}.json`), JSON.stringify(productJson(p), null, 2), 'utf8');
 }
 
+/* ---------------- llms/coa.txt: the certificate index ---------------- */
+{
+  const body = [];
+  body.push('# Certificates of analysis — DCHEMI research peptide dataset');
+  body.push('');
+  body.push(`> ${RUO}`);
+  body.push('');
+  body.push(`Source: ${SITE} · generated ${TODAY} · one certificate per released lot`);
+  body.push(`Certificates: ${Object.keys(coaLots).length}`);
+  body.push(`Index: ${SITE}/llms.txt · Human page: ${SITE}/coa`);
+  body.push('');
+  body.push('---');
+  body.push('');
+  for (const [slug, c] of Object.entries(coaLots)) {
+    const cp = coaBySlug[slug];
+    if (!cp) continue;
+    body.push(`## ${cp.name} — lot ${c.lot}`);
+    body.push('');
+    body.push(`- Certificate: ${SITE}${c.url}`);
+    body.push(`- Product page: ${SITE}/peptides/${slug}`);
+    body.push(`- Short code: ${cp.shortCode}${cp.cas ? ` · CAS ${cp.cas}` : ''}`);
+    if (cp.molecularFormula) body.push(`- Formula: ${cp.molecularFormula}${cp.molecularWeight ? ` · M.W. ${cp.molecularWeight}` : ''}`);
+    body.push(`- Analysis date: ${c.analysisDate || 'see certificate'}`);
+    body.push('- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill');
+    body.push('');
+  }
+  writeFileSync(resolve(llmsDir, 'coa.txt'), body.join('\n'), 'utf8');
+}
+
 /* ---------------- llms.txt: index only ---------------- */
 const idx = [];
 idx.push('# Dchemi — Research Peptide Catalogue (LLM index)');
@@ -248,6 +282,15 @@ if (peppedia.length) {
   for (const a of peppedia) idx.push(`- [${a.title}](${SITE}/peppedia/${a.slug}): ${a.description}`);
 } else {
   idx.push('- (no articles yet)');
+}
+idx.push('');
+idx.push('## Certificates of analysis (one PDF per lot)');
+idx.push('');
+idx.push(`- [Full certificate index](${SITE}/llms/coa.txt): ${Object.keys(coaLots).length} lot certificates with purity, identity and fill`);
+for (const [slug, c] of Object.entries(coaLots)) {
+  const cp = coaBySlug[slug];
+  if (!cp) continue;
+  idx.push(`- [${cp.name} \u2014 lot ${c.lot}](${SITE}${c.url}): certificate of analysis, RP-HPLC purity and ESI-MS identity for this batch`);
 }
 idx.push('');
 idx.push('## Reference pages');

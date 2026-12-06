@@ -1,0 +1,1067 @@
+# Certificates of analysis — DCHEMI research peptide dataset
+
+> For Research, Laboratory, and Analytical Use Only. Not for Human or Veterinary Use.
+
+Source: https://dchemi.com · generated 2026-12-06 · one certificate per released lot
+Certificates: 119
+Index: https://dchemi.com/llms.txt · Human page: https://dchemi.com/coa
+
+---
+
+## 5-Amino-1MQ — lot 2026093001
+
+- Certificate: https://dchemi.com/coa/5-amino-1mq-2026093001-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/5-amino-1mq
+- Short code: 5AM · CAS 42464-96-0
+- Formula: C10H11IN2 · M.W. 286.11
+- Analysis date: 2026/10/01
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## ACE-031 — lot 2026113001
+
+- Certificate: https://dchemi.com/coa/ace-031-2026113001-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/ace-031
+- Short code: AC · CAS 1169766-01-1
+- Analysis date: 2026/12/01
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Acetic Acid — lot 2026051801
+
+- Certificate: https://dchemi.com/coa/acetic-acid-2026051801-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/acetic-acid
+- Short code: AA · CAS 64-19-7
+- Formula: C2H4O2 · M.W. 60.05
+- Analysis date: 2026/05/19
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Acetic Acid Water 0.6% — lot 2026111001
+
+- Certificate: https://dchemi.com/coa/acetic-acid-water-0-6-percent-2026111001-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/acetic-acid-water-0-6-percent
+- Short code: AA06 · CAS 64-19-7
+- Formula: C2H4O2 · M.W. 60.05
+- Analysis date: 2026/11/11
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## ACTH (1-39) — lot 2026070901
+
+- Certificate: https://dchemi.com/coa/acth-1-39-2026070901-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/acth-1-39
+- Short code: ACTH · CAS 9002-60-2
+- Formula: C207H308N56O58S · M.W. 4541
+- Analysis date: 2026/07/10
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Adamax — lot 2026101501
+
+- Certificate: https://dchemi.com/coa/adamax-2026101501-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/adamax
+- Short code: ADA · CAS 859216-15-2
+- Formula: C111H206N36O28S2 · M.W. 2557.18
+- Analysis date: 2026/10/16
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Adipotide (FTPP) — lot 2026072101
+
+- Certificate: https://dchemi.com/coa/adipotide-ftpp-2026072101-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/adipotide-ftpp
+- Short code: AP · CAS 859216-15-2
+- Formula: C111H206N36O28S2 · M.W. 2557.18
+- Analysis date: 2026/07/22
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## AHK-Cu — lot 2026091701
+
+- Certificate: https://dchemi.com/coa/ahk-cu-2026091701-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/ahk-cu
+- Short code: AU · CAS 300801-03-0
+- Formula: C15H24CuN6O4 · M.W. 415.94
+- Analysis date: 2026/09/18
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## AICAR — lot 2026072901
+
+- Certificate: https://dchemi.com/coa/aicar-2026072901-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/aicar
+- Short code: AR · CAS 3031-94-5
+- Formula: C9H15N4O8P · M.W. 338.21
+- Analysis date: 2026/07/30
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## AOD-9604 — lot 2026080801
+
+- Certificate: https://dchemi.com/coa/aod-9604-2026080801-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/aod-9604
+- Short code: AOD · CAS 221231-10-3
+- Formula: C78H123N23O23S2 · M.W. 1815.1
+- Analysis date: 2026/08/09
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## B7-33 — lot 2026110501
+
+- Certificate: https://dchemi.com/coa/b7-33-2026110501-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/b7-33
+- Short code: B733 · CAS 1818415-56-3
+- Formula: C131H229N41O36S · M.W. 2986.54
+- Analysis date: 2026/11/06
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Bacteriostatic Water — lot 2026070201
+
+- Certificate: https://dchemi.com/coa/bacteriostatic-water-2026070201-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/bacteriostatic-water
+- Short code: WA · CAS 100-51-6(Benzyl alcohol)
+- Formula: Mixture (0.9% C7H8O in H2O) · M.W. 18.02 Da (water) / 108.14 Da (benzyl alcohol)
+- Analysis date: 2026/07/03
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Bacteriostatic Water — lot 2026050601
+
+- Certificate: https://dchemi.com/coa/bacteriostatic-water-bw-2026050601-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/bacteriostatic-water-bw
+- Short code: BW · CAS 100-51-6
+- Formula: C7H8O · M.W. 108.14
+- Analysis date: 2026/05/07
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Bacteriostatic Water 0.9% Benzyl Alcohol — lot 2026082501
+
+- Certificate: https://dchemi.com/coa/bacteriostatic-water-0-9-percent-benzyl-alcohol-2026082501-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/bacteriostatic-water-0-9-percent-benzyl-alcohol
+- Short code: BA · CAS 100-51-6
+- Formula: C7H8O · M.W. 108.14
+- Analysis date: 2026/08/26
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Benzyl Alcohol 0.9% — lot 2026101001
+
+- Certificate: https://dchemi.com/coa/benzyl-alcohol-0-9-percent-2026101001-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/benzyl-alcohol-0-9-percent
+- Short code: BZA · CAS 100-51-6
+- Formula: C7H8O · M.W. 108.14
+- Analysis date: 2026/10/11
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Botulinum Toxin Type A — lot 2026071801
+
+- Certificate: https://dchemi.com/coa/botulinum-toxin-type-a-2026071801-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/botulinum-toxin-type-a
+- Short code: XT
+- Analysis date: 2026/07/19
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## BPC-157 — lot 2026051601
+
+- Certificate: https://dchemi.com/coa/bpc-157-2026051601-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/bpc-157
+- Short code: BC · CAS 137525-51-0
+- Formula: C62H98N16O22 · M.W. 1419.5
+- Analysis date: 2026/05/17
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## BPC-157 + TB-500 Blend — lot 2026082801
+
+- Certificate: https://dchemi.com/coa/bpc-157-tb-500-blend-2026082801-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/bpc-157-tb-500-blend
+- Short code: BB · CAS 137525-51-0 + 885340-08-9
+- Formula: C62H98N16O22 + C38H68N10O14 · M.W. 1419.5 Da + 889 Da
+- Analysis date: 2026/08/29
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Bremelanotide (PT-141) — lot 2026090501
+
+- Certificate: https://dchemi.com/coa/bremelanotide-pt-141-2026090501-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/bremelanotide-pt-141
+- Short code: PT · CAS 189691-06-3
+- Formula: C50H68N14O10 · M.W. 1025.2
+- Analysis date: 2026/09/06
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Bronchogen — lot 2026101201
+
+- Certificate: https://dchemi.com/coa/bronchogen-2026101201-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/bronchogen
+- Short code: AEDL · CAS 857267-12-0
+- Formula: C18H30N4O9 · M.W. 446.5
+- Analysis date: 2026/10/13
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Cagrilintide — lot 2026072201
+
+- Certificate: https://dchemi.com/coa/cagrilintide-2026072201-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/cagrilintide
+- Short code: CGL · CAS 1415456-99-3
+- Formula: C194H312N54O59S2 · M.W. 4409
+- Analysis date: 2026/07/23
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## CagriSema (Cagrilintide + Semaglutide) — lot 2026100901
+
+- Certificate: https://dchemi.com/coa/cagrisema-cagrilintide-semaglutide-2026100901-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/cagrisema-cagrilintide-semaglutide
+- Short code: CS · CAS 1415456-99-3 + 910463-68-2
+- Formula: C194H312N54O59S2 + C187H291N45O59 · M.W. 4409 Da + 4114 Da
+- Analysis date: 2026/10/10
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Cardiogen — lot 2026101101
+
+- Certificate: https://dchemi.com/coa/cardiogen-2026101101-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/cardiogen
+- Short code: AEDR · CAS 857267-11-9
+- Formula: C18H31N7O9 · M.W. 489.48
+- Analysis date: 2026/10/12
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Cartalax — lot 2026060801
+
+- Certificate: https://dchemi.com/coa/cartalax-2026060801-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/cartalax
+- Short code: AED · CAS 85806-95-7
+- Formula: C12H19N3O8 · M.W. 333.29
+- Analysis date: 2026/06/09
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Cerebrolysin — lot 2026110301
+
+- Certificate: https://dchemi.com/coa/cerebrolysin-2026110301-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/cerebrolysin
+- Short code: CBL · CAS 12656-61-0
+- Formula: Mixture (Peptides & free amino acids) · M.W. Mixture (<10 kDa peptide fraction)
+- Analysis date: 2026/11/04
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Cibinetide (ARA-290) — lot 2026081201
+
+- Certificate: https://dchemi.com/coa/cibinetide-ara-290-2026081201-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/cibinetide-ara-290
+- Short code: ARA · CAS 1208243-50-8
+- Formula: C51H84N16O21 · M.W. 1257.31
+- Analysis date: 2026/08/13
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## CJC-1295 (No DAC) + Ipamorelin Blend — lot 2026103101
+
+- Certificate: https://dchemi.com/coa/cjc-1295-no-dac-ipamorelin-blend-2026103101-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/cjc-1295-no-dac-ipamorelin-blend
+- Short code: CP · CAS 863288-34-0 + 170851-70-4
+- Formula: C152H252N44O42 + C38H49N9O5 · M.W. 3367.90 Da + 711.9 Da
+- Analysis date: 2026/11/01
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## CJC-1295 (With DAC) — lot 2026090701
+
+- Certificate: https://dchemi.com/coa/cjc-1295-with-dac-2026090701-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/cjc-1295-with-dac
+- Short code: CD · CAS 446262-90-4
+- Formula: C165H269N47O46 · M.W. 3647.2
+- Analysis date: 2026/09/08
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## CJC-1295 (Without DAC) — lot 2026103001
+
+- Certificate: https://dchemi.com/coa/cjc-1295-without-dac-2026103001-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/cjc-1295-without-dac
+- Short code: CND · CAS 863288-34-0
+- Formula: C152H252N44O42 · M.W. 3367.90
+- Analysis date: 2026/10/31
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Cortagen — lot 2026102301
+
+- Certificate: https://dchemi.com/coa/cortagen-2026102301-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/cortagen
+- Short code: AEDP · CAS 335591-03-2
+- Formula: C17H26N4O9 · M.W. 430.4
+- Analysis date: 2026/10/24
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Crystagen — lot 2026071901
+
+- Certificate: https://dchemi.com/coa/crystagen-2026071901-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/crystagen
+- Short code: CRY
+- Formula: C14H21N3O8 · M.W. 359.33
+- Analysis date: 2026/07/20
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Dermorphin — lot 2026081001
+
+- Certificate: https://dchemi.com/coa/dermorphin-2026081001-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/dermorphin
+- Short code: DP · CAS 77614-16-5
+- Formula: C40H50N8O10 · M.W. 802.9
+- Analysis date: 2026/08/11
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## DSIP (Delta Sleep-Inducing Peptide) — lot 2026062201
+
+- Certificate: https://dchemi.com/coa/dsip-delta-sleep-inducing-peptide-2026062201-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/dsip-delta-sleep-inducing-peptide
+- Short code: DS · CAS 62568-57-4
+- Formula: C35H48N10O15 · M.W. 848.8
+- Analysis date: 2026/06/23
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Dulaglutide — lot 2026110701
+
+- Certificate: https://dchemi.com/coa/dulaglutide-2026110701-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/dulaglutide
+- Short code: DL · CAS 923950-08-7
+- Analysis date: 2026/11/08
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Epitalon (Epithalon) — lot 2026061201
+
+- Certificate: https://dchemi.com/coa/epitalon-epithalon-2026061201-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/epitalon-epithalon
+- Short code: ET · CAS 307297-39-8
+- Formula: C14H22N4O9 · M.W. 390.35
+- Analysis date: 2026/06/13
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Erythropoietin (EPO) — lot 2026052001
+
+- Certificate: https://dchemi.com/coa/erythropoietin-epo-2026052001-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/erythropoietin-epo
+- Short code: EPO
+- Analysis date: 2026/05/21
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Follistatin (FST-344) — lot 2026102501
+
+- Certificate: https://dchemi.com/coa/follistatin-fst-344-2026102501-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/follistatin-fst-344
+- Short code: FST
+- Analysis date: 2026/10/26
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## FOXO4-DRI — lot 2026070801
+
+- Certificate: https://dchemi.com/coa/foxo4-dri-2026070801-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/foxo4-dri
+- Short code: F410 · CAS 2460055-10-9
+- Formula: C228H388N86O64 · M.W. 5358
+- Analysis date: 2026/07/09
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## FTPP (Adipotide) — lot 2026060401
+
+- Certificate: https://dchemi.com/coa/ftpp-adipotide-2026060401-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/ftpp-adipotide
+- Short code: FTPP · CAS 859216-15-2
+- Formula: C111H206N36O28S2 · M.W. 2557.2
+- Analysis date: 2026/06/05
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## GDF-8 (Myostatin) — lot 2026112201
+
+- Certificate: https://dchemi.com/coa/gdf-8-myostatin-2026112201-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/gdf-8-myostatin
+- Short code: GDF8
+- Analysis date: 2026/11/23
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## GGH — lot 2026102001
+
+- Certificate: https://dchemi.com/coa/ggh-2026102001-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/ggh
+- Short code: GGH · CAS 7451-76-5
+- Formula: C10H15N5O4 · M.W. 269.26
+- Analysis date: 2026/10/21
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## GHK-Cu — lot 2026112601
+
+- Certificate: https://dchemi.com/coa/ghk-cu-2026112601-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/ghk-cu
+- Short code: CU · CAS 89030-95-5
+- Formula: C14H24CuN6O4 · M.W. 403.93
+- Analysis date: 2026/11/27
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## GHRP-2 — lot 2026073001
+
+- Certificate: https://dchemi.com/coa/ghrp-2-2026073001-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/ghrp-2
+- Short code: GR2 · CAS 158861-67-7
+- Formula: C45H55N9O6 · M.W. 818.0
+- Analysis date: 2026/07/31
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## GHRP-6 — lot 2026091201
+
+- Certificate: https://dchemi.com/coa/ghrp-6-2026091201-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/ghrp-6
+- Short code: GR6 · CAS 145177-42-0
+- Formula: C46H56N12O6 · M.W. 873.0
+- Analysis date: 2026/09/13
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## GLOW Blend (BPC-157 + GHK-Cu + TB-500) — lot 2026050101
+
+- Certificate: https://dchemi.com/coa/glow-blend-bpc-157-ghk-cu-tb-500-2026050101-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/glow-blend-bpc-157-ghk-cu-tb-500
+- Short code: BBG · CAS 137525-51-0 + 89030-95-5 + 885340-08-9
+- Formula: C62H98N16O22 + C14H24CuN6O4 + C38H68N10O14 · M.W. 1419.5 Da + 403.93 Da + 889 Da
+- Analysis date: 2026/05/02
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Glutathione — lot 2026090101
+
+- Certificate: https://dchemi.com/coa/glutathione-2026090101-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/glutathione
+- Short code: GTT · CAS 70-18-8
+- Formula: C10H17N3O6S · M.W. 307.33
+- Analysis date: 2026/09/02
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Gonadorelin — lot 2026111901
+
+- Certificate: https://dchemi.com/coa/gonadorelin-2026111901-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/gonadorelin
+- Short code: GND · CAS 33515-09-2
+- Formula: C55H75N17O13 · M.W. 1182.3
+- Analysis date: 2026/11/20
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Gonadorelin Acetate — lot 2026110901
+
+- Certificate: https://dchemi.com/coa/gonadorelin-acetate-2026110901-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/gonadorelin-acetate
+- Short code: GN · CAS 52699-48-6
+- Formula: C57H79N17O15 · M.W. 1242.3
+- Analysis date: 2026/11/10
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## HCG (Human Chorionic Gonadotropin) — lot 2026062801
+
+- Certificate: https://dchemi.com/coa/hcg-human-chorionic-gonadotropin-2026062801-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/hcg-human-chorionic-gonadotropin
+- Short code: CG
+- Analysis date: 2026/06/29
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Healthy Hair, Skin & Nails Blend — lot 2026061701
+
+- Certificate: https://dchemi.com/coa/healthy-hair-skin-and-nails-blend-2026061701-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/healthy-hair-skin-and-nails-blend
+- Short code: HHB · CAS 89030-95-5 (GHK-Cu) + 137525-51-0 (BPC-157) + 77591-33-4 (TB-500)
+- Formula: Mixture (Multi-component peptide blend) · M.W. Mixture (Component-specific; see COA)
+- Analysis date: 2026/06/18
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Hexarelin Acetate — lot 2026092801
+
+- Certificate: https://dchemi.com/coa/hexarelin-acetate-2026092801-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/hexarelin-acetate
+- Short code: HX · CAS 208251-52-9
+- Formula: C49H62N12O8 · M.W. 947.1
+- Analysis date: 2026/09/29
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## HGH (Somatropin 191AA) — lot 2026102601
+
+- Certificate: https://dchemi.com/coa/hgh-somatropin-191aa-2026102601-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/hgh-somatropin-191aa
+- Short code: HGH
+- Analysis date: 2026/10/27
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## HGH Fragment 17-23 — lot 2026090901
+
+- Certificate: https://dchemi.com/coa/hgh-fragment-17-23-2026090901-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/hgh-fragment-17-23
+- Short code: F17 · CAS 221231-10-3
+- Formula: C78H125N23O23S2 · M.W. 1817.10
+- Analysis date: 2026/09/10
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## HGH Fragment 176-191 — lot 2026111701
+
+- Certificate: https://dchemi.com/coa/hgh-fragment-176-191-2026111701-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/hgh-fragment-176-191
+- Short code: FR · CAS 221231-10-3
+- Formula: C80H127N23O24S2 · M.W. 1859.1
+- Analysis date: 2026/11/18
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## HMG (Human Menopausal Gonadotropin) — lot 2026112801
+
+- Certificate: https://dchemi.com/coa/hmg-human-menopausal-gonadotropin-2026112801-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/hmg-human-menopausal-gonadotropin
+- Short code: GT
+- Analysis date: 2026/11/29
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Humanin — lot 2026112401
+
+- Certificate: https://dchemi.com/coa/humanin-2026112401-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/humanin
+- Short code: HMN · CAS 330936-69-1
+- Formula: C119H204N34O32S2 · M.W. 2687.2
+- Analysis date: 2026/11/25
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## IGF-1 LR3 — lot 2026062001
+
+- Certificate: https://dchemi.com/coa/igf-1-lr3-2026062001-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/igf-1-lr3
+- Short code: IG · CAS 946870-92-4
+- Analysis date: 2026/06/21
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Ipamorelin — lot 2026071501
+
+- Certificate: https://dchemi.com/coa/ipamorelin-2026071501-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/ipamorelin
+- Short code: IP · CAS 170851-70-4
+- Formula: C38H49N9O5 · M.W. 711.9
+- Analysis date: 2026/07/16
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Kisspeptin-10 — lot 2026101901
+
+- Certificate: https://dchemi.com/coa/kisspeptin-10-2026101901-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/kisspeptin-10
+- Short code: KS · CAS 374675-21-5
+- Formula: C63H83N17O14 · M.W. 1302.4
+- Analysis date: 2026/10/20
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## KLOW Blend (BPC-157 + GHK-Cu + TB-500 + KPV) — lot 2026051901
+
+- Certificate: https://dchemi.com/coa/klow-blend-bpc-157-ghk-cu-tb-500-kpv-2026051901-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/klow-blend-bpc-157-ghk-cu-tb-500-kpv
+- Short code: KLOW · CAS 137525-51-0 + 89030-95-5 + 885340-08-9 + 67727-97-3
+- Formula: C62H98N16O22 + C14H24CuN6O4 + C38H68N10O14 + C16H30N4O4 · M.W. 1419.5 Da + 403.93 Da + 889 Da + 342.43 Da
+- Analysis date: 2026/05/20
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## KPV — lot 2026100601
+
+- Certificate: https://dchemi.com/coa/kpv-2026100601-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/kpv
+- Short code: KPV · CAS 67727-97-3
+- Formula: C16H30N4O4 · M.W. 342.43
+- Analysis date: 2026/10/07
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## L-Carnitine — lot 2026083101
+
+- Certificate: https://dchemi.com/coa/l-carnitine-2026083101-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/l-carnitine
+- Short code: LC · CAS 541-15-1
+- Formula: C7H15NO3 · M.W. 161.20
+- Analysis date: 2026/09/01
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Lemon Bottle — lot 2026112901
+
+- Certificate: https://dchemi.com/coa/lemon-bottle-2026112901-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/lemon-bottle
+- Short code: LB · CAS 302-95-4
+- Formula: C24H39NaO4 · M.W. 414.6
+- Analysis date: 2026/11/30
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Lipo-C — lot 2026091801
+
+- Certificate: https://dchemi.com/coa/lipo-c-2026091801-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/lipo-c
+- Short code: LIPO
+- Formula: Mixture (Multi-component formulation) · M.W. Mixture (Component-specific; see COA)
+- Analysis date: 2026/09/19
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Liraglutide — lot 2026052401
+
+- Certificate: https://dchemi.com/coa/liraglutide-2026052401-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/liraglutide
+- Short code: LIRA · CAS 204656-20-2
+- Formula: C172H265N43O51 · M.W. 3751
+- Analysis date: 2026/05/25
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Livagen — lot 2026053101
+
+- Certificate: https://dchemi.com/coa/livagen-2026053101-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/livagen
+- Short code: AEDK · CAS 433257-50-2
+- Formula: C18H31N5O9 · M.W. 461.5
+- Analysis date: 2026/06/01
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## LL-37 — lot 2026081801
+
+- Certificate: https://dchemi.com/coa/ll-37-2026081801-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/ll-37
+- Short code: LL · CAS 154947-66-7
+- Formula: C205H340N60O53 · M.W. 4493
+- Analysis date: 2026/08/19
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Matrixyl — lot 2026052701
+
+- Certificate: https://dchemi.com/coa/matrixyl-2026052701-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/matrixyl
+- Short code: MX · CAS 214047-00-4
+- Formula: C39H75N7O10 · M.W. 802.1
+- Analysis date: 2026/05/28
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Mazdutide — lot 2026071601
+
+- Certificate: https://dchemi.com/coa/mazdutide-2026071601-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/mazdutide
+- Short code: MZ · CAS 2259884-03-0
+- Formula: C207H317N45O65 · M.W. 4476
+- Analysis date: 2026/07/17
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Melanotan I — lot 2026082901
+
+- Certificate: https://dchemi.com/coa/melanotan-i-2026082901-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/melanotan-i
+- Short code: MT1 · CAS 75921-69-6
+- Formula: C78H111N21O19 · M.W. 1646.8
+- Analysis date: 2026/08/30
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Melanotan II (MT-2) — lot 2026081101
+
+- Certificate: https://dchemi.com/coa/melanotan-ii-mt-2-2026081101-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/melanotan-ii-mt-2
+- Short code: MT2 · CAS 121062-08-6
+- Formula: C50H69N15O9 · M.W. 1024.2
+- Analysis date: 2026/08/12
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Melatonin — lot 2026082201
+
+- Certificate: https://dchemi.com/coa/melatonin-2026082201-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/melatonin
+- Short code: MTN · CAS 73-31-4
+- Formula: C13H16N2O2 · M.W. 232.28
+- Analysis date: 2026/08/23
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## MGF (Mechano Growth Factor) — lot 2026080601
+
+- Certificate: https://dchemi.com/coa/mgf-mechano-growth-factor-2026080601-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/mgf-mechano-growth-factor
+- Short code: FM
+- Formula: C121H199N41O40 · M.W. 2868.20
+- Analysis date: 2026/08/07
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## MIC (Lipo-C with B12) — lot 2026061401
+
+- Certificate: https://dchemi.com/coa/mic-lipo-c-with-b12-2026061401-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/mic-lipo-c-with-b12
+- Short code: MIC
+- Formula: Mixture (Multi-component formulation) · M.W. Mixture (Component-specific)
+- Analysis date: 2026/06/15
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## MK-677 (Ibutamoren) — lot 2026050501
+
+- Certificate: https://dchemi.com/coa/mk-677-ibutamoren-2026050501-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/mk-677-ibutamoren
+- Short code: MK · CAS 159634-47-6
+- Formula: C27H36N4O5S · M.W. 528.7
+- Analysis date: 2026/05/06
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## MOTS-c — lot 2026050801
+
+- Certificate: https://dchemi.com/coa/mots-c-2026050801-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/mots-c
+- Short code: MS · CAS 1627580-64-6
+- Formula: C101H152N28O22S2 · M.W. 2174.6
+- Analysis date: 2026/05/09
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## NAD+ — lot 2026110801
+
+- Certificate: https://dchemi.com/coa/nad-plus-2026110801-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/nad-plus
+- Short code: NJ · CAS 53-84-9
+- Formula: C21H27N7O14P2 · M.W. 663.4
+- Analysis date: 2026/11/09
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Orexin A — lot 2026050701
+
+- Certificate: https://dchemi.com/coa/orexin-a-2026050701-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/orexin-a
+- Short code: OXA · CAS 205599-75-3
+- Formula: C152H243N47O44S4 · M.W. 3561.1
+- Analysis date: 2026/05/08
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Orexin B — lot 2026051401
+
+- Certificate: https://dchemi.com/coa/orexin-b-2026051401-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/orexin-b
+- Short code: OXB · CAS 205599-76-4
+- Formula: C123H212N44O35S · M.W. 2899.3
+- Analysis date: 2026/05/15
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Oxytocin Acetate — lot 2026071001
+
+- Certificate: https://dchemi.com/coa/oxytocin-acetate-2026071001-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/oxytocin-acetate
+- Short code: OT · CAS 6233-83-6
+- Formula: C45H70N12O14S2 · M.W. 1067.2
+- Analysis date: 2026/07/11
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## P21 (P021) — lot 2026062101
+
+- Certificate: https://dchemi.com/coa/p21-p021-2026062101-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/p21-p021
+- Short code: P21 · CAS 1246751-68-7
+- Formula: C27H42N6O8 · M.W. 578.67
+- Analysis date: 2026/06/22
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Pancragen — lot 2026092701
+
+- Certificate: https://dchemi.com/coa/pancragen-2026092701-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/pancragen
+- Short code: KEDW
+- Formula: C26H36N6O9 · M.W. 576.60
+- Analysis date: 2026/09/28
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## PE-22-28 — lot 2026083001
+
+- Certificate: https://dchemi.com/coa/pe-22-28-2026083001-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/pe-22-28
+- Short code: PE · CAS 1801959-12-5
+- Formula: C35H55N11O9 · M.W. 773.9
+- Analysis date: 2026/08/31
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## PEG-MGF — lot 2026072301
+
+- Certificate: https://dchemi.com/coa/peg-mgf-2026072301-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/peg-mgf
+- Short code: FMP
+- Analysis date: 2026/07/24
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Pinealon — lot 2026111401
+
+- Certificate: https://dchemi.com/coa/pinealon-2026111401-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/pinealon
+- Short code: PIN · CAS 175175-23-2
+- Formula: C15H26N6O8 · M.W. 418.40
+- Analysis date: 2026/11/15
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## PNC-27 — lot 2026052601
+
+- Certificate: https://dchemi.com/coa/pnc-27-2026052601-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/pnc-27
+- Short code: PNC · CAS 1159861-00-3
+- Formula: C188H293N53O44S · M.W. 4032
+- Analysis date: 2026/05/27
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Prostamax — lot 2026073101
+
+- Certificate: https://dchemi.com/coa/prostamax-2026073101-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/prostamax
+- Short code: KEDP · CAS 473578-47-1
+- Formula: C20H33N5O9 · M.W. 487.5
+- Analysis date: 2026/08/01
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## PTD-DBM — lot 2026053001
+
+- Certificate: https://dchemi.com/coa/ptd-dbm-2026053001-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/ptd-dbm
+- Short code: PTD · CAS 1609454-11-6
+- Formula: C124H225N61O28S2 · M.W. 3082.6
+- Analysis date: 2026/05/31
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Relaxation PM — lot 2026080201
+
+- Certificate: https://dchemi.com/coa/relaxation-pm-2026080201-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/relaxation-pm
+- Short code: RP
+- Formula: Mixture · M.W. Mixture
+- Analysis date: 2026/08/03
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Retatrutide — lot 2026100701
+
+- Certificate: https://dchemi.com/coa/retatrutide-2026100701-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/retatrutide
+- Short code: RT · CAS 2381089-83-2
+- Formula: C221H342N46O68 · M.W. 4731
+- Analysis date: 2026/10/08
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Retatrutide + Cagrilintide Blend (20 mg + 5 mg) — lot 2026090801
+
+- Certificate: https://dchemi.com/coa/retatrutide-cagrilintide-blend-20-mg-5-mg-2026090801-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/retatrutide-cagrilintide-blend-20-mg-5-mg
+- Short code: RC · CAS 2381089-83-2 + 1415456-99-3
+- Formula: C221H342N46O68 + C194H312N54O59S2 · M.W. 4731 Da + 4409 Da
+- Analysis date: 2026/09/09
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Retatrutide + Tirzepatide Blend (20 mg + 40 mg) — lot 2026092101
+
+- Certificate: https://dchemi.com/coa/retatrutide-tirzepatide-blend-20-mg-40-mg-2026092101-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/retatrutide-tirzepatide-blend-20-mg-40-mg
+- Short code: RTTR · CAS 2381089-83-2 + 2023788-19-2
+- Formula: C221H342N46O68 + C225H348N48O68 · M.W. 4731 Da + 4813 Da
+- Analysis date: 2026/09/22
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Selank — lot 2026090201
+
+- Certificate: https://dchemi.com/coa/selank-2026090201-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/selank
+- Short code: SK · CAS 129954-34-3
+- Formula: C33H57N11O9 · M.W. 751.9
+- Analysis date: 2026/09/03
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Semaglutide — lot 2026081301
+
+- Certificate: https://dchemi.com/coa/semaglutide-2026081301-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/semaglutide
+- Short code: SM · CAS 910463-68-2
+- Formula: C187H291N45O59 · M.W. 4114
+- Analysis date: 2026/08/14
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Semax — lot 2026100301
+
+- Certificate: https://dchemi.com/coa/semax-2026100301-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/semax
+- Short code: SX · CAS 80714-61-0
+- Formula: C37H51N9O10S · M.W. 813.9
+- Analysis date: 2026/10/04
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Sermorelin Acetate — lot 2026072501
+
+- Certificate: https://dchemi.com/coa/sermorelin-acetate-2026072501-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/sermorelin-acetate
+- Short code: SMO · CAS 86168-78-7
+- Formula: C149H246N44O42S · M.W. 3357.9
+- Analysis date: 2026/07/26
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## SLU-PP-332 — lot 2026091501
+
+- Certificate: https://dchemi.com/coa/slu-pp-332-2026091501-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/slu-pp-332
+- Short code: SLU332 · CAS 303760-60-3
+- Formula: C18H14N2O2 · M.W. 290.3
+- Analysis date: 2026/09/16
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## SNAP-8 — lot 2026111801
+
+- Certificate: https://dchemi.com/coa/snap-8-2026111801-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/snap-8
+- Short code: NP · CAS 868844-74-0
+- Formula: C41H70N16O16S · M.W. 1075.2
+- Analysis date: 2026/11/19
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## SS-31 (Elamipretide) — lot 2026081401
+
+- Certificate: https://dchemi.com/coa/ss-31-elamipretide-2026081401-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/ss-31-elamipretide
+- Short code: 2S · CAS 736992-21-5
+- Formula: C32H49N9O5 · M.W. 639.8
+- Analysis date: 2026/08/15
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Super Human Blend — lot 2026091401
+
+- Certificate: https://dchemi.com/coa/super-human-blend-2026091401-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/super-human-blend
+- Short code: SHB
+- Analysis date: 2026/09/15
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Survodutide — lot 2026092401
+
+- Certificate: https://dchemi.com/coa/survodutide-2026092401-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/survodutide
+- Short code: SUR · CAS 2805997-46-8
+- Formula: C192H289N47O61 · M.W. 4232
+- Analysis date: 2026/09/25
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## TB-500 (Thymosin Beta-4 Fragment) — lot 2026120101
+
+- Certificate: https://dchemi.com/coa/tb-500-thymosin-beta-4-fragment-2026120101-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/tb-500-thymosin-beta-4-fragment
+- Short code: TB · CAS 885340-08-9
+- Formula: C38H68N10O14 · M.W. 889
+- Analysis date: 2026/12/02
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## TB-500 Fragment — lot 2026050201
+
+- Certificate: https://dchemi.com/coa/tb-500-fragment-2026050201-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/tb-500-fragment
+- Short code: TBFRAG · CAS 885340-08-9
+- Formula: C38H68N10O14 · M.W. 889.02
+- Analysis date: 2026/05/03
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Teriparatide — lot 2026062601
+
+- Certificate: https://dchemi.com/coa/teriparatide-2026062601-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/teriparatide
+- Short code: TER · CAS 52232-67-4
+- Formula: C181H291N55O51S2 · M.W. 4118
+- Analysis date: 2026/06/27
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Tesamorelin — lot 2026082001
+
+- Certificate: https://dchemi.com/coa/tesamorelin-2026082001-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/tesamorelin
+- Short code: TSM · CAS 218949-48-5
+- Formula: C221H366N72O67S · M.W. 5136
+- Analysis date: 2026/08/21
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Tesamorelin + Ipamorelin Blend — lot 2026072001
+
+- Certificate: https://dchemi.com/coa/tesamorelin-ipamorelin-blend-2026072001-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/tesamorelin-ipamorelin-blend
+- Short code: TP · CAS 218949-48-5 + 170851-70-4
+- Formula: C221H366N72O67S + C38H49N9O5 · M.W. 5136 Da + 711.9 Da
+- Analysis date: 2026/07/21
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Testagen — lot 2026092001
+
+- Certificate: https://dchemi.com/coa/testagen-2026092001-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/testagen
+- Short code: AEDV · CAS 1026993-38-3
+- Formula: C17H29N5O9 · M.W. 447.44
+- Analysis date: 2026/09/21
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Thymalin (Thymulin) — lot 2026111301
+
+- Certificate: https://dchemi.com/coa/thymalin-thymulin-2026111301-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/thymalin-thymulin
+- Short code: TY · CAS 78922-62-0
+- Formula: C33H54N12O15 · M.W. 858.9
+- Analysis date: 2026/11/14
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Thymosin Alpha-1 — lot 2026092301
+
+- Certificate: https://dchemi.com/coa/thymosin-alpha-1-2026092301-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/thymosin-alpha-1
+- Short code: TA · CAS 62304-98-7
+- Formula: C129H215N33O55 · M.W. 3108.3
+- Analysis date: 2026/09/24
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Tirzepatide — lot 2026102901
+
+- Certificate: https://dchemi.com/coa/tirzepatide-2026102901-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/tirzepatide
+- Short code: TR · CAS 2023788-19-2
+- Formula: C225H348N48O68 · M.W. 4813
+- Analysis date: 2026/10/30
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Triptorelin Acetate — lot 2026091101
+
+- Certificate: https://dchemi.com/coa/triptorelin-acetate-2026091101-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/triptorelin-acetate
+- Short code: TRIP · CAS 140194-24-7
+- Formula: C66H86N18O15 · M.W. 1371.5
+- Analysis date: 2026/09/12
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Vesugen — lot 2026061901
+
+- Certificate: https://dchemi.com/coa/vesugen-2026061901-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/vesugen
+- Short code: VES · CAS 204271-66-9
+- Formula: C15H26N4O8 · M.W. 390.39
+- Analysis date: 2026/06/20
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## VIP (Vasoactive Intestinal Peptide) — lot 2026080501
+
+- Certificate: https://dchemi.com/coa/vip-vasoactive-intestinal-peptide-2026080501-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/vip-vasoactive-intestinal-peptide
+- Short code: VP · CAS 37221-79-7
+- Formula: C147H237N43O43S · M.W. 3326.8
+- Analysis date: 2026/08/06
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Vitamin B Complex Injection — lot 2026110101
+
+- Certificate: https://dchemi.com/coa/vitamin-b-complex-injection-2026110101-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/vitamin-b-complex-injection
+- Short code: VB
+- Analysis date: 2026/11/02
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Vitamin B12 — lot 2026061301
+
+- Certificate: https://dchemi.com/coa/vitamin-b12-2026061301-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/vitamin-b12
+- Short code: B12 · CAS 68-19-9
+- Formula: C63H88CoN14O14P · M.W. 1355.4
+- Analysis date: 2026/06/14
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Vitamin B12 Injection — lot 2026112001
+
+- Certificate: https://dchemi.com/coa/vitamin-b12-injection-2026112001-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/vitamin-b12-injection
+- Short code: VB12 · CAS 68-19-9
+- Formula: C63H88CoN14O14P · M.W. 1355.4
+- Analysis date: 2026/11/21
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Vitamin B6 Injection — lot 2026051501
+
+- Certificate: https://dchemi.com/coa/vitamin-b6-injection-2026051501-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/vitamin-b6-injection
+- Short code: VB6 · CAS 58-56-0
+- Formula: C8H12ClNO3 · M.W. 205.64
+- Analysis date: 2026/05/16
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Vitamin C Injection — lot 2026111201
+
+- Certificate: https://dchemi.com/coa/vitamin-c-injection-2026111201-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/vitamin-c-injection
+- Short code: VC · CAS 50-81-7
+- Formula: C6H8O6 · M.W. 176.12
+- Analysis date: 2026/11/13
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
+
+## Vitamin D2 Injection — lot 2026070301
+
+- Certificate: https://dchemi.com/coa/vitamin-d2-injection-2026070301-certificate-of-analysis.pdf
+- Product page: https://dchemi.com/peptides/vitamin-d2-injection
+- Short code: VD2 · CAS 50-14-6
+- Formula: C28H44O · M.W. 396.6
+- Analysis date: 2026/07/04
+- Tests: RP-HPLC (214 nm) purity, ESI-MS identity, Karl Fischer water, peptide content, counter-ion, TFA, solubility, pH, endotoxin, bioburden, net fill
