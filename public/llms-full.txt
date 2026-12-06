@@ -4466,10 +4466,20 @@ A: Vitamin D2 Injection is stocked in 1 pack size (1 mL), 6 vials per kit, MOQ 1
   Bulk lyophilised peptide powder vs filled vials: MOQ, custom fill, labelling and RUO obligations.
 - Custom Peptide Synthesis: Modifications and Feasibility — https://dchemi.com/peppedia/custom-peptide-synthesis-modifications
   Custom peptide synthesis: how acetylation, lipidation, PEGylation and cyclisation change cost and QC.
+- Reading a Lyophilised Cake as a Quality Signal — https://dchemi.com/peppedia/lyophilised-cake-appearance-quality
+  What a lyophilised peptide cake tells you: shrinkage, collapse, cracks and colour as QC evidence.
 - Multi-Agonist Metabolic Peptides: Structure and Sourcing — https://dchemi.com/peppedia/multi-agonist-metabolic-peptides-sourcing
   GLP-1, GIP and glucagon multi-agonist research peptides: receptor profile, stability and supplier benchmarks.
+- Peptide Endotoxin and Bioburden Limits for Research Use — https://dchemi.com/peppedia/peptide-endotoxin-bioburden-testing
+  Endotoxin and bioburden testing for research peptides: LAL methods, USP <71> filtration and how to read the limits.
+- Choosing a Solvent for Peptide Dissolution — https://dchemi.com/peppedia/peptide-solubility-solvent-selection
+  How to pick a solvent for a research peptide: water, dilute acetic acid, DMSO or ethanol, and the order to try.
 - Retest Date vs Expiry Date on a Peptide Certificate — https://dchemi.com/peppedia/peptide-stability-retest-date
   Retest vs expiry date on peptide certificates: what stability data supports each and what to ask a supplier.
+- Measuring Peptide Content: Assay Methods Compared — https://dchemi.com/peppedia/quantifying-peptide-content-assays
+  Peptide content assays compared: elemental nitrogen, A280 and gravimetric, and where each one misleads.
+- Vetting a Peptide Supplier: an Audit Checklist — https://dchemi.com/peppedia/supplier-qualification-peptide-cdmo
+  A supplier audit checklist for research peptides: documentation, lot traceability and change control.
 - TFA vs Acetate Peptide Salts: Choosing the Counter-Ion — https://dchemi.com/peppedia/tfa-vs-acetate-salt-forms
   TFA vs acetate peptide salts: how the counter-ion changes mass balance, solubility and assay fit on a PO.
 - Normalising Peptide Quotes: Price per Milligram — https://dchemi.com/peppedia/peptide-price-per-mg
