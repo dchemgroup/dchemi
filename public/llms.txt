@@ -20,7 +20,7 @@
 - Quality: RP-HPLC purity ≥99.0%, ESI-MS identity, lot-specific COA per batch
 - Storage: lyophilized powder at -20 °C; solutions at 2–8 °C
 - Ordering: email info@dchemi.com or WhatsApp +86 15725127839 (RFQ, no checkout)
-- Generated: 2026-12-05 · every dataset page carries its own `Last reviewed` date
+- Generated: 2026-12-06 · every dataset page carries its own `Last reviewed` date
 
 ## Category datasets
 
@@ -176,6 +176,11 @@
 
 ## PepPedia — research notes & analytics
 
+- [Bulk Peptide Powder vs Pre-Filled Vials: MOQ and Labelling](https://dchemi.com/peppedia/bulk-powder-vs-vials-moq): Bulk lyophilised peptide powder vs filled vials: MOQ, custom fill, labelling and RUO obligations.
+- [Custom Peptide Synthesis: Modifications and Feasibility](https://dchemi.com/peppedia/custom-peptide-synthesis-modifications): Custom peptide synthesis: how acetylation, lipidation, PEGylation and cyclisation change cost and QC.
+- [Multi-Agonist Metabolic Peptides: Structure and Sourcing](https://dchemi.com/peppedia/multi-agonist-metabolic-peptides-sourcing): GLP-1, GIP and glucagon multi-agonist research peptides: receptor profile, stability and supplier benchmarks.
+- [Retest Date vs Expiry Date on a Peptide Certificate](https://dchemi.com/peppedia/peptide-stability-retest-date): Retest vs expiry date on peptide certificates: what stability data supports each and what to ask a supplier.
+- [TFA vs Acetate Peptide Salts: Choosing the Counter-Ion](https://dchemi.com/peppedia/tfa-vs-acetate-salt-forms): TFA vs acetate peptide salts: how the counter-ion changes mass balance, solubility and assay fit on a PO.
 - [Normalising Peptide Quotes: Price per Milligram](https://dchemi.com/peppedia/peptide-price-per-mg): Two suppliers quoting the same peptide rarely mean the same thing. The only comparable figure is cost per milligram of net peptide, after strength, salt form, water content and freight are aligned.
 - [NAD+ as a Research Material](https://dchemi.com/peppedia/nad-plus-handling-assay): NAD+ is a hygroscopic dinucleotide bought alongside peptides but specified very differently: identity is not a sequence, purity is read at a different wavelength, and moisture drives the failure.
 - [GH Secretagogues: DAC, Salt Form and Assay](https://dchemi.com/peppedia/gh-secretagogue-variants): Quotes for GH secretagogues are only comparable once three things are fixed: whether the sequence carries a DAC, which salt form it is supplied as, and the HPLC method behind the purity figure.

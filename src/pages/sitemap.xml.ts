@@ -90,7 +90,7 @@ ${image}  </url>`;
     <loc>${SITE}/peppedia/${post.id}</loc>
     <lastmod>${(post.data.updatedAt ?? post.data.publishedAt).toISOString().slice(0, 10)}</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>`
     ),
   ];
