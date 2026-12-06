@@ -5,7 +5,9 @@
 export const SITE = {
   url: 'https://dchemi.com',
   origin: 'https://dchemi.com',
-  name: 'Dchemi',
+  name: 'DCHEMI',
+  /** Spellings Google may see in the wild; the site name it shows comes from `name`. */
+  alternateName: ['Dchemi', 'Dchemi Peptides', 'Dchemi Research Peptides'],
   tagline: 'Research-Grade Peptides, Supplied by the Kit',
   legalName: 'Shandong Vicory Biotechnology Co., Ltd.',
   email: 'info@dchemi.com',

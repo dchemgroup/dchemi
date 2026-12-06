@@ -48,7 +48,7 @@ const organization = {
   '@type': 'Organization',
   '@id': `${SITE.url}/#organization`,
   name: SITE.legalName,
-  alternateName: [SITE.name],
+  alternateName: [SITE.name, ...SITE.alternateName],
   url: SITE.url,
   logo: {
     '@type': 'ImageObject',
@@ -98,6 +98,7 @@ const website = {
   '@id': `${SITE.url}/#website`,
   url: SITE.url,
   name: SITE.name,
+  alternateName: SITE.alternateName,
   publisher: { '@id': `${SITE.url}/#organization` },
   inLanguage: 'en',
   potentialAction: {
