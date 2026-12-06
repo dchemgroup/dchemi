@@ -4472,16 +4472,26 @@ A: Vitamin D2 Injection is stocked in 1 pack size (1 mL), 6 vials per kit, MOQ 1
   GLP-1, GIP and glucagon multi-agonist research peptides: receptor profile, stability and supplier benchmarks.
 - Peptide Endotoxin and Bioburden Limits for Research Use — https://dchemi.com/peppedia/peptide-endotoxin-bioburden-testing
   Endotoxin and bioburden testing for research peptides: LAL methods, USP <71> filtration and how to read the limits.
+- The Import Documentation Pack for Research Peptides — https://dchemi.com/peppedia/peptide-import-documentation
+  Import documentation for research peptides: invoice, packing list, SDS, RUO statement and HS classification.
+- When a Peptide Lot Fails: Deviation and Claim Process — https://dchemi.com/peppedia/peptide-lot-deviation-claims
+  A failed peptide lot: how to document a deviation, what evidence suppliers need, and how to run a claim.
+- How Many Vials Should You Test From a Lot? — https://dchemi.com/peppedia/peptide-lot-sampling-plans
+  How many vials to test from a peptide lot: square-root sampling and how to document an incoming check.
 - Choosing a Solvent for Peptide Dissolution — https://dchemi.com/peppedia/peptide-solubility-solvent-selection
   How to pick a solvent for a research peptide: water, dilute acetic acid, DMSO or ethanol, and the order to try.
 - Retest Date vs Expiry Date on a Peptide Certificate — https://dchemi.com/peppedia/peptide-stability-retest-date
   Retest vs expiry date on peptide certificates: what stability data supports each and what to ask a supplier.
+- Stock Solution Math: From Milligrams to Molarity — https://dchemi.com/peppedia/peptide-stock-solution-math
+  Peptide stock solution math: mg to molarity, dilution series that hold, and the arithmetic that breaks an assay.
 - Measuring Peptide Content: Assay Methods Compared — https://dchemi.com/peppedia/quantifying-peptide-content-assays
   Peptide content assays compared: elemental nitrogen, A280 and gravimetric, and where each one misleads.
 - Vetting a Peptide Supplier: an Audit Checklist — https://dchemi.com/peppedia/supplier-qualification-peptide-cdmo
   A supplier audit checklist for research peptides: documentation, lot traceability and change control.
 - TFA vs Acetate Peptide Salts: Choosing the Counter-Ion — https://dchemi.com/peppedia/tfa-vs-acetate-salt-forms
   TFA vs acetate peptide salts: how the counter-ion changes mass balance, solubility and assay fit on a PO.
+- Third-Party Testing vs an In-House Peptide COA — https://dchemi.com/peppedia/third-party-peptide-testing
+  Third-party peptide testing versus an in-house COA: what independent labs add and how verification codes work.
 - Normalising Peptide Quotes: Price per Milligram — https://dchemi.com/peppedia/peptide-price-per-mg
   Two suppliers quoting the same peptide rarely mean the same thing. The only comparable figure is cost per milligram of net peptide, after strength, salt form, water content and freight are aligned.
 - NAD+ as a Research Material — https://dchemi.com/peppedia/nad-plus-handling-assay
