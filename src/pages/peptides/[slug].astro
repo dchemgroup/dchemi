@@ -38,6 +38,23 @@ const sameClass = products.filter(
 const related = [...sameCat, ...sameClass].slice(0, 6);
 
 const defaultSpec = p.specs[0];
+
+/* One photograph per pack size: the spec is reprinted on the product's own photo. */
+const tokenOf = (label: string) =>
+  label
+    .toLowerCase()
+    .trim()
+    .replace(/\(/g, '-')
+    .replace(/\)/g, '')
+    .replace(/\+/g, '-')
+    .replace(/\./g, '-')
+    .replace(/\s+/g, '');
+const specImage = (label: string) => {
+  const name = `${p.slug}-${tokenOf(label)}-vial.webp`;
+  const exists = existsSync(join(process.cwd(), 'public', 'img', 'products', name));
+  return exists ? `/img/products/${name}` : null;
+};
+
 const specJson = JSON.stringify(
   p.specs.map((s) => ({
     spec: s.spec,
@@ -46,6 +63,7 @@ const specJson = JSON.stringify(
     perKit: s.perKit,
     perVial: s.perVial,
     tiers: s.tiers,
+    image: specImage(s.label),
   }))
 );
 
@@ -275,7 +293,7 @@ const summaryRows = [
             spec={defaultSpec.label}
             purity={p.purity}
             category={p.category}
-            imageUrl={imageUrl}
+            imageUrl={specImage(defaultSpec.label) ?? imageUrl}
             vials={defaultSpec.vials}
             form={p.form}
             name={p.name}
@@ -285,9 +303,7 @@ const summaryRows = [
         </div>
         {imageUrl ? (
           <p class="mt-2 px-1 text-center text-[10.5px] leading-4 text-slate-400">
-            Representative photograph — the strength printed on the vial may differ from the pack
-            size selected.
-          </p>
+            Photograph of the selected pack size.</p>
         ) : null}
 
         <div class="mt-4 grid grid-cols-3 gap-3">
@@ -758,6 +774,13 @@ const summaryRows = [
         if (!specs[i]) return;
         current = i;
         var s = specs[i];
+
+        // each pack size has its own photograph
+        var vial = document.getElementById('product-vial-image');
+        if (vial && s.image) {
+          vial.src = s.image;
+          vial.alt = productName + ' ' + s.label + ' vial';
+        }
 
         buttons.forEach(function (b, idx) {
           var on = idx === i;
