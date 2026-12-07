@@ -20,7 +20,7 @@
 - Quality: RP-HPLC purity ≥99.0%, ESI-MS identity, lot-specific COA per batch
 - Storage: lyophilized powder at -20 °C; solutions at 2–8 °C
 - Ordering: email info@dchemi.com or WhatsApp +86 15725127839 (RFQ, no checkout)
-- Generated: 2026-12-06 · every dataset page carries its own `Last reviewed` date
+- Generated: 2026-12-07 · every dataset page carries its own `Last reviewed` date
 
 ## Category datasets
 
@@ -176,6 +176,11 @@
 
 ## PepPedia — research notes & analytics
 
+- [Peptides in Cell Culture: Media, Filtration, Losses](https://dchemi.com/peppedia/peptide-cell-culture-handling): Peptides in cell culture: serum binding, plate adsorption, and the controls that keep results reproducible.
+- [Dual Sourcing a Peptide: Second-Source Strategy](https://dchemi.com/peppedia/peptide-dual-sourcing): Dual sourcing peptides: when to qualify a second supplier, how to split volume, and how to bridge lots.
+- [Incoterms and Payment Terms for Peptide Orders](https://dchemi.com/peppedia/peptide-incoterms-payment-terms): Incoterms and payment terms for peptide orders: FOB, CIF and DDP risk transfer, plus landed cost.
+- [Labelling a Peptide for an Assay: Biotin and Dye](https://dchemi.com/peppedia/peptide-labelling-biotin-dye): Labelling a peptide: biotin and fluorescent tags, conjugation chemistry, and what the COA must state.
+- [Bridging a New Peptide Lot to an Existing Assay](https://dchemi.com/peppedia/peptide-lot-bridging-assays): Bridging a new peptide lot to an existing assay: the sample pair, the acceptance window and the record.
 - [Bulk Peptide Powder vs Pre-Filled Vials: MOQ and Labelling](https://dchemi.com/peppedia/bulk-powder-vs-vials-moq): Bulk lyophilised peptide powder vs filled vials: MOQ, custom fill, labelling and RUO obligations.
 - [Custom Peptide Synthesis: Modifications and Feasibility](https://dchemi.com/peppedia/custom-peptide-synthesis-modifications): Custom peptide synthesis: how acetylation, lipidation, PEGylation and cyclisation change cost and QC.
 - [Reading a Lyophilised Cake as a Quality Signal](https://dchemi.com/peppedia/lyophilised-cake-appearance-quality): What a lyophilised peptide cake tells you: shrinkage, collapse, cracks and colour as QC evidence.
