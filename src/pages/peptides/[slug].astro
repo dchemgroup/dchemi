@@ -128,13 +128,16 @@ const mwText = rawMw
 
 /* ------------------------------ JSON-LD ------------------------------ */
 const KIT_UNIT = `kit of ${p.kitVials} vials`;
+// Prices are shown and structured per vial. The product is sold in kits, so each
+// offer states the kit composition and the minimum order of one kit.
+const perVial = (kitPrice: number) => Number(kitPrice) / Number(p.kitVials);
 const offers = p.specs.flatMap((s) =>
   s.tiers.map((t) => ({
     '@type': 'Offer',
     sku: `${p.shortCode}-${s.spec}`.replace(/\s+/g, ''),
-    name: `${p.name} — ${s.label} × ${p.kitVials} vials/kit · ${t.label}`,
-    description: `USD ${Number(t.price).toFixed(2)} per ${KIT_UNIT} (${t.label})`,
-    price: Number(t.price).toFixed(2),
+    name: `${p.name} — ${s.label} vial (${KIT_UNIT}, ${t.label})`,
+    description: `USD ${perVial(t.price).toFixed(2)} per vial; sold in ${KIT_UNIT} at USD ${Number(t.price).toFixed(2)} (${t.label}), minimum 1 kit.`,
+    price: perVial(t.price).toFixed(2),
     priceCurrency: 'USD',
     availability: 'https://schema.org/InStock',
     itemCondition: 'https://schema.org/NewCondition',
@@ -142,23 +145,23 @@ const offers = p.specs.flatMap((s) =>
     seller: { '@id': `${SITE.url}/#organization` },
     priceSpecification: {
       '@type': 'UnitPriceSpecification',
-      price: Number(t.price).toFixed(2),
+      price: perVial(t.price).toFixed(2),
       priceCurrency: 'USD',
-      unitText: KIT_UNIT,
-      referenceQuantity: { '@type': 'QuantitativeValue', value: 1, unitText: KIT_UNIT },
+      unitText: 'vial',
+      referenceQuantity: { '@type': 'QuantitativeValue', value: 1, unitText: 'vial' },
     },
     eligibleQuantity: {
       '@type': 'QuantitativeValue',
-      minValue: t.min,
-      ...(t.max != null ? { maxValue: t.max } : {}),
-      unitText: 'Kit',
+      minValue: t.min * Number(p.kitVials),
+      ...(t.max != null ? { maxValue: t.max * Number(p.kitVials) } : {}),
+      unitText: 'vial',
     },
   }))
 );
 
 const offerPrices = offers.map((o) => Number(o.price)).filter((n) => Number.isFinite(n));
-const lowPrice = p.priceFrom ?? (offerPrices.length ? Math.min(...offerPrices) : null);
-const highPrice = p.priceTo ?? (offerPrices.length ? Math.max(...offerPrices) : null);
+const lowPrice = offerPrices.length ? Math.min(...offerPrices) : null;
+const highPrice = offerPrices.length ? Math.max(...offerPrices) : null;
 
 const productLd = {
   '@context': 'https://schema.org',
@@ -189,7 +192,7 @@ const productLd = {
     { '@type': 'PropertyValue', name: 'Purity', value: p.purity || 'Not applicable' },
     { '@type': 'PropertyValue', name: 'Appearance', value: p.appearance },
     { '@type': 'PropertyValue', name: 'Pack size', value: `${p.kitVials} vials per kit` },
-    { '@type': 'PropertyValue', name: 'Price unit', value: `USD per ${KIT_UNIT}` },
+    { '@type': 'PropertyValue', name: 'Price unit', value: 'USD per vial, sold in kits of ' + p.kitVials },
     { '@type': 'PropertyValue', name: 'Storage', value: p.storage.summary },
     { '@type': 'PropertyValue', name: 'Research area', value: p.categoryLabel },
   ],
@@ -342,19 +345,19 @@ const summaryRows = [
 
         <div class="mt-6 rounded-2xl border border-slate-200 bg-slate-50/70 p-5" id="spec-box">
           <h2 class="sr-only">Price &amp; pack sizes</h2>
-          <p class="text-lg font-bold text-slateink">Indicative price per kit ({p.kitVials} vials)</p>
+          <p class="text-lg font-bold text-slateink">Indicative price per vial</p>
           <div class="mt-2 flex flex-wrap items-end justify-between gap-3">
             <div>
               <p class="font-mono text-3xl font-extrabold text-slateink">
-                <span id="sel-price" aria-live="polite">{defaultSpec.perKit ? `$${Number(defaultSpec.perKit).toFixed(2)}` : 'RFQ'}</span>
-                <span class="text-xs font-medium text-slate-500"> / kit</span>
+                <span id="sel-price" aria-live="polite">{defaultSpec.perVial ? `$${Number(defaultSpec.perVial).toFixed(2)}` : 'RFQ'}</span>
+                <span class="text-xs font-medium text-slate-500"> / vial</span>
               </p>
               <p class="mt-0.5 font-mono text-[11px] text-slate-500" id="sel-pervial">
-                {defaultSpec.perVial ? `≈ $${Number(defaultSpec.perVial).toFixed(2)} / vial` : ''} · {defaultSpec.vials} vials/kit
+                {defaultSpec.perKit ? `$${Number(defaultSpec.perKit).toFixed(2)} per kit` : ''} · {defaultSpec.vials} vials per kit · 1 kit minimum
               </p>
             </div>
             <p class="text-right text-[11px] leading-4 text-slate-500">
-              USD per kit · DDP delivered price quoted on the proforma invoice.
+              USD per vial · sold in kits of {p.kitVials} · DDP delivered price quoted on the proforma invoice.
             </p>
           </div>
 
@@ -480,7 +483,8 @@ const summaryRows = [
           <h2 class="text-xl font-bold text-slateink">Pack sizes &amp; tier pricing</h2>
           <h3 class="mt-4 text-base font-semibold text-slateink">Volume tiers per pack size</h3>
           <p class="mt-2 text-sm text-slate-500">
-            All prices are USD per kit of {p.kitVials} vials. For the {defaultSpec.label} size the 50+ kit tier is
+            The headline price is per vial; kits contain {p.kitVials} vials and the minimum order is one kit. All tier
+            prices below are USD per kit of {p.kitVials} vials. For the {defaultSpec.label} size the 50+ kit tier is
             {defaultSpec.tiers?.[2] ? ` $${defaultSpec.tiers[2].price.toFixed(2)}` : ' quoted on request'} per kit.
           </p>
           <div class="mt-4 space-y-4">
@@ -642,6 +646,13 @@ const summaryRows = [
         return v == null ? 'RFQ' : '$' + Number(v).toFixed(2);
       }
 
+      // The headline figure is per vial; the kit is what is actually ordered.
+      function perVialOf(s) {
+        if (s.perVial != null) return s.perVial;
+        if (s.perKit != null) return s.perKit / (s.vials || 10);
+        return null;
+      }
+
       function currentQty() {
         return Math.max(1, Math.min(9999, Number(qtyEl && qtyEl.value) || 1));
       }
@@ -756,11 +767,11 @@ const summaryRows = [
           b.classList.toggle('border-slate-200', !on);
         });
 
-        if (priceEl) priceEl.textContent = money(s.perKit);
+        if (priceEl) priceEl.textContent = money(perVialOf(s));
         if (perVialEl) {
-          var perVial = s.perVial != null ? s.perVial : s.perKit != null ? s.perKit / (s.vials || 10) : null;
           perVialEl.textContent =
-            (perVial != null ? '≈ ' + money(perVial) + ' / vial' : '') + ' · ' + (s.vials || 10) + ' vials/kit';
+            (s.perKit != null ? money(s.perKit) + ' per kit' : '') +
+            ' · ' + (s.vials || 10) + ' vials per kit · 1 kit minimum';
         }
         if (tiersEl) tiersEl.innerHTML = tiersHtml(s);
         refreshContactLinks(s, currentQty());
