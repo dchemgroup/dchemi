@@ -69,7 +69,6 @@ const formSpacing = formLabel.length > 17 ? 0.3 : 1.2;
 {
   imageUrl ? (
     <img
-      id={compact ? undefined : 'product-vial-image'}
       src={imageUrl}
       alt={`${name || codeText} ${specText} ${form === 'sterile_solution' ? 'sterile solution vial' : form === 'mixed' ? 'powder or solution vial' : 'lyophilised powder vial'}`}
       width="840"
