@@ -10149,10 +10149,10 @@
       "kitVials": 10,
       "specs": [
         {
-          "spec": "5mg*10vials",
-          "label": "5 mg",
-          "strength": 5,
-          "unit": "mg",
+          "spec": "2ml*10vials",
+          "label": "2 mL",
+          "strength": 2,
+          "unit": "ml",
           "vials": 10,
           "perKit": 105.08,
           "perVial": 10.51,
@@ -10181,7 +10181,7 @@
         {
           "spec": "5ml*10vials",
           "label": "5 mL",
-          "strength": 5,
+          "strength": 2,
           "unit": "ml",
           "vials": 10,
           "perKit": 252,
@@ -10244,7 +10244,7 @@
       "currency": "USD",
       "priceUnit": "Kit (10 vials)",
       "moqKits": 1,
-      "geoSummary": "LL-37 is a linear synthetic peptide supplied as both lyophilized powder and sterile solution formats. The catalogue lists 3 pack sizes: 5 mg, 5 ml, 10 ml. The CAS number, full sequence and molecular weight are recorded in the lot-specific certificate of analysis (COA). Purity is stated at ≥99.0% (HPLC); appearance differs by format (powder vs solution). Each kit contains 10 vials; minimum order quantity is 1 kit. For laboratory research use only; not for human or veterinary use.",
+      "geoSummary": "LL-37 is a linear synthetic peptide supplied as a sterile solution. The catalogue lists 3 pack sizes: 2 mL, 5 mL, 10 mL. The CAS number, full sequence and molecular weight are recorded in the lot-specific certificate of analysis (COA). Purity is stated at ≥99.0% (HPLC); appearance differs by format (powder vs solution). Each kit contains 10 vials; minimum order quantity is 1 kit. For laboratory research use only; not for human or veterinary use.",
       "faqs": [
         {
           "q": "How is LL-37 tested for purity and identity?",
@@ -10256,7 +10256,7 @@
         },
         {
           "q": "What pack sizes are available for LL-37?",
-          "a": "LL-37 is stocked in 3 pack sizes (5 mg, 5 mL, 10 mL), 10 vials per kit, MOQ 1 kit. At 1–9 kits the per-kit price is $105.08; 10–49 kits falls to $96.68 (−8%) and 50+ to $89.32 (−15%)."
+          "a": "LL-37 is stocked in 3 pack sizes (2 mL, 5 mL, 10 mL), 10 vials per kit, MOQ 1 kit. At 1–9 kits the per-kit price is $105.08; 10–49 kits falls to $96.68 (−8%) and 50+ to $89.32 (−15%)."
         }
       ],
       "coa": {
@@ -10272,16 +10272,16 @@
         "chromatogram": true,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": "/img/products/ll-37-5mg-vial.webp",
+      "imageUrl": "/img/products/ll-37-2ml-vial.webp",
       "coaPdfUrl": null,
       "overview": "LL-37 — short code LL — is a linear peptide in the Repair & Recovery Peptides range, supplied as 10 vials per kit. The catalogue prices 3 configurations between $89.32 and $400.00 per kit, with volume tiers applied at 10 and 50 kits.",
       "catalogueNotes": [
-        "At the 5 mg pack size, $105.08 per kit of 10 vials works out to $10.51 per vial.",
+        "At the 2 mL pack size, $105.08 per kit of 10 vials works out to $10.51 per vial.",
         "Volume ladder: 10–49 kits at $96.68 (−8%) and 50+ kits at $89.32 (−15%); the same ladder applies to each of the 3 pack sizes.",
         "Identity on file: CAS 154947-66-7, formula C205H340N60O53, 4493 Da. Sequence-level confirmation, if held, is printed on the batch certificate of analysis."
       ],
-      "seoTitle": "LL-37 — 5 mg × 10 Vials/Kit | COA",
-      "seoDescription": "LL-37: 5 mg × 10 vials/kit, USD $89.32–$400.00 per kit. RP-HPLC ≥99%, lot COA, B2B tier pricing. Research use only."
+      "seoTitle": "LL-37 — 2 mL × 10 Vials/Kit | COA",
+      "seoDescription": "LL-37: 2 mL × 10 vials/kit, USD $89.32–$400.00 per kit. RP-HPLC ≥99%, lot COA, B2B tier pricing. Research use only."
     },
     {
       "id": "PP-068",
