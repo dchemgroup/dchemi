@@ -9399,10 +9399,10 @@
           "tierFrom": 36.22
         },
         {
-          "spec": "10ml*10vials",
-          "label": "10 mL",
+          "spec": "10mg*10vials",
+          "label": "10 mg",
           "strength": 10,
-          "unit": "ml",
+          "unit": "mg",
           "vials": 10,
           "perKit": 25.76,
           "perVial": 2.58,
@@ -9566,7 +9566,7 @@
         },
         {
           "q": "What pack sizes are available for L-Carnitine?",
-          "a": "L-Carnitine is stocked in 6 pack sizes (2 mg, 10 mL, 200 mg, 400 mg, 600 mg, 1200 mg), 10 vials per kit, MOQ 1 kit. At 1–9 kits the per-kit price is $36.22; 10–49 kits falls to $33.32 (−8%) and 50+ to $30.78 (−15%)."
+          "a": "L-Carnitine is stocked in 6 pack sizes (2 mg, 10 mg, 200 mg, 400 mg, 600 mg, 1200 mg), 10 vials per kit, MOQ 1 kit. At 1–9 kits the per-kit price is $36.22; 10–49 kits falls to $33.32 (−8%) and 50+ to $30.78 (−15%)."
         }
       ],
       "coa": {
@@ -9584,7 +9584,7 @@
       },
       "imageUrl": "/img/products/l-carnitine-2mg-vial.webp",
       "coaPdfUrl": null,
-      "overview": "Catalogued under Solvents & Ancillary Reagents, L-Carnitine is a non peptide presented as a lyophilized powder. Each kit carries 10 vials; the pack sizes are 2 mg, 10 mL, 200 mg, 400 mg, 600 mg, 1200 mg, and the 50+ kit tier settles at $30.78 per kit.",
+      "overview": "Catalogued under Solvents & Ancillary Reagents, L-Carnitine is a non peptide presented as a lyophilized powder. Each kit carries 10 vials; the pack sizes are 2 mg, 10 mg, 200 mg, 400 mg, 600 mg, 1200 mg, and the 50+ kit tier settles at $30.78 per kit.",
       "catalogueNotes": [
         "At the 2 mg pack size, $36.22 per kit of 10 vials works out to $3.62 per vial.",
         "Volume ladder: 10–49 kits at $33.32 (−8%) and 50+ kits at $30.78 (−15%); the same ladder applies to each of the 6 pack sizes.",
