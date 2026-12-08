@@ -2,7 +2,7 @@
 
 > For Research, Laboratory, and Analytical Use Only. Not for Human or Veterinary Use.
 
-Source: https://dchemi.com · generated 2026-12-07 · currency USD · unit Kit (10 vials)
+Source: https://dchemi.com · generated 2026-12-08 · currency USD · unit Kit (10 vials)
 Products in this category: 16
 Index: https://dchemi.com/llms.txt · Full dataset: https://dchemi.com/llms-full.txt
 
@@ -25,7 +25,7 @@ Index: https://dchemi.com/llms.txt · Full dataset: https://dchemi.com/llms-full
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $20.18 – $143.88 per kit (USD)
-- Last reviewed: 2026-12-07
+- Last reviewed: 2026-12-08
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -63,7 +63,7 @@ A: 5-Amino-1MQ is stocked in 3 pack sizes (5 mg, 10 mg, 50 mg), 10 vials per kit
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $60.14 – $223.66 per kit (USD)
-- Last reviewed: 2026-12-07
+- Last reviewed: 2026-12-08
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -101,7 +101,7 @@ A: Adipotide (FTPP) is stocked in 3 pack sizes (2 mg, 5 mg, 10 mg), 10 vials per
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $42.62 – $86.36 per kit (USD)
-- Last reviewed: 2026-12-07
+- Last reviewed: 2026-12-08
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -139,7 +139,7 @@ A: AICAR is stocked in 2 pack sizes (50 mg, 100 mg), 10 vials per kit, MOQ 1 kit
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $39.06 – $172.70 per kit (USD)
-- Last reviewed: 2026-12-07
+- Last reviewed: 2026-12-08
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -177,7 +177,7 @@ A: AOD-9604 is stocked in 3 pack sizes (2 mg, 5 mg, 10 mg), 10 vials per kit, MO
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $52.08 – $225.62 per kit (USD)
-- Last reviewed: 2026-12-07
+- Last reviewed: 2026-12-08
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -215,7 +215,7 @@ A: Cagrilintide is stocked in 3 pack sizes (2 mg, 5 mg, 10 mg), 10 vials per kit
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $130.22 – $282.72 per kit (USD)
-- Last reviewed: 2026-12-07
+- Last reviewed: 2026-12-08
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -252,7 +252,7 @@ A: Dulaglutide is stocked in 2 pack sizes (5 mg, 10 mg), 10 vials per kit, MOQ 1
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $106.54 – $125.34 per kit (USD)
-- Last reviewed: 2026-12-07
+- Last reviewed: 2026-12-08
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -288,7 +288,7 @@ A: FTPP (Adipotide) is stocked in 1 pack size (5 mg), 10 vials per kit, MOQ 1 ki
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $30.20 – $225.62 per kit (USD)
-- Last reviewed: 2026-12-07
+- Last reviewed: 2026-12-08
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -329,7 +329,7 @@ A: HGH Fragment 176-191 is stocked in 6 pack sizes (1 mg, 2 mg, 5 mg, 10 mg, 12 
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $74.58 – $467.96 per kit (USD)
-- Last reviewed: 2026-12-07
+- Last reviewed: 2026-12-08
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -367,7 +367,7 @@ A: Liraglutide is stocked in 3 pack sizes (5 mg, 10 mg, 30 mg), 10 vials per kit
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $61.56 – $238.16 per kit (USD)
-- Last reviewed: 2026-12-07
+- Last reviewed: 2026-12-08
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -405,7 +405,7 @@ A: Mazdutide is stocked in 2 pack sizes (5 mg, 10 mg), 10 vials per kit, MOQ 1 k
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $63.34 – $262.54 per kit (USD)
-- Last reviewed: 2026-12-07
+- Last reviewed: 2026-12-08
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -444,7 +444,7 @@ A: MOTS-c is stocked in 4 pack sizes (10 mg, 15 mg, 20 mg, 40 mg), 10 vials per 
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $53.88 – $479.66 per kit (USD)
-- Last reviewed: 2026-12-07
+- Last reviewed: 2026-12-08
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -489,7 +489,7 @@ A: Retatrutide is stocked in 10 pack sizes (5 mg, 10 mg, 15 mg, 20 mg, 30 mg, 40
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $21.30 – $128.14 per kit (USD)
-- Last reviewed: 2026-12-07
+- Last reviewed: 2026-12-08
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -531,7 +531,7 @@ A: Semaglutide is stocked in 7 pack sizes (2 mg, 5 mg, 10 mg, 15 mg, 20 mg, 30 m
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $77.34 – $166.24 per kit (USD)
-- Last reviewed: 2026-12-07
+- Last reviewed: 2026-12-08
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -568,7 +568,7 @@ A: SLU-PP-332 is stocked in 2 pack sizes (5 mg, 10 mg), 10 vials per kit, MOQ 1 
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $188.22 – $221.44 per kit (USD)
-- Last reviewed: 2026-12-07
+- Last reviewed: 2026-12-08
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -604,7 +604,7 @@ A: Survodutide is stocked in 1 pack size (10 mg), 10 vials per kit, MOQ 1 kit. A
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $30.78 – $460.00 per kit (USD)
-- Last reviewed: 2026-12-07
+- Last reviewed: 2026-12-08
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |

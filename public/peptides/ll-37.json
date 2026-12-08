@@ -1,7 +1,7 @@
 {
   "schema": "dchemi.product/1",
   "url": "https://dchemi.com/peptides/ll-37",
-  "lastReviewed": "2026-12-07",
+  "lastReviewed": "2026-12-08",
   "name": "LL-37",
   "slug": "ll-37",
   "shortCode": "LL",
@@ -21,15 +21,15 @@
     "molecularFormula": "C205H340N60O53",
     "molecularWeight": "4493",
     "purity": "≥99.0% (HPLC)",
-    "appearance": "White Lyophilized Powder",
-    "form": "mixed",
+    "appearance": "Clear, colorless solution",
+    "form": "sterile_solution",
     "moleculeClass": "linear_peptide",
     "sequenceType": "linear_peptide"
   },
   "packSizes": [
     {
-      "spec": "5mg*10vials",
-      "label": "5 mg",
+      "spec": "2ml*10vials",
+      "label": "2 mL",
       "vials": 10,
       "perKit": 105.08,
       "perVial": 10.51,
@@ -98,8 +98,8 @@
     "to": 400,
     "moqKits": 1
   },
-  "storage": "Store at -20 °C, protected from light and moisture.",
-  "definition": "LL-37 is a linear synthetic peptide supplied as both lyophilized powder and sterile solution formats. The catalogue lists 3 pack sizes: 5 mg, 5 ml, 10 ml. The CAS number, full sequence and molecular weight are recorded in the lot-specific certificate of analysis (COA). Purity is stated at ≥99.0% (HPLC); appearance differs by format (powder vs solution). Each kit contains 10 vials; minimum order quantity is 1 kit. For laboratory research use only; not for human or veterinary use.",
+  "storage": "Store at 2-8 °C, protected from light; do not freeze.",
+  "definition": "LL-37 is a linear synthetic peptide supplied as a sterile solution. The catalogue lists 3 pack sizes: 2 mL, 5 mL, 10 mL. The CAS number, full sequence and molecular weight are recorded in the lot-specific certificate of analysis (COA). Purity is stated at ≥99.0% (HPLC); appearance differs by format (powder vs solution). Each kit contains 10 vials; minimum order quantity is 1 kit. For laboratory research use only; not for human or veterinary use.",
   "faq": [
     {
       "question": "How is LL-37 tested for purity and identity?",
@@ -111,7 +111,7 @@
     },
     {
       "question": "What pack sizes are available for LL-37?",
-      "answer": "LL-37 is stocked in 3 pack sizes (5 mg, 5 mL, 10 mL), 10 vials per kit, MOQ 1 kit. At 1–9 kits the per-kit price is $105.08; 10–49 kits falls to $96.68 (−8%) and 50+ to $89.32 (−15%)."
+      "answer": "LL-37 is stocked in 3 pack sizes (2 mL, 5 mL, 10 mL), 10 vials per kit, MOQ 1 kit. At 1–9 kits the per-kit price is $105.08; 10–49 kits falls to $96.68 (−8%) and 50+ to $89.32 (−15%)."
     }
   ],
   "compliance": "For Research, Laboratory, and Analytical Use Only. Not for Human or Veterinary Use."

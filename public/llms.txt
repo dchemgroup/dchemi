@@ -20,7 +20,7 @@
 - Quality: RP-HPLC purity ≥99.0%, ESI-MS identity, lot-specific COA per batch
 - Storage: lyophilized powder at -20 °C; solutions at 2–8 °C
 - Ordering: email info@dchemi.com or WhatsApp +86 15725127839 (RFQ, no checkout)
-- Generated: 2026-12-07 · every dataset page carries its own `Last reviewed` date
+- Generated: 2026-12-08 · every dataset page carries its own `Last reviewed` date
 
 ## Category datasets
 
@@ -176,6 +176,11 @@
 
 ## PepPedia — research notes & analytics
 
+- [Bioregulator Peptides: A Technical Guide to the Khavinson Short-Peptide Class](https://dchemi.com/peppedia/bioregulator-peptides-khavinson-class): A technical guide to bioregulator peptides — AEDG, EDR and related short sequences: structures, synthesis, HPLC and MS characterisation, stability and sourcing.
+- [Cosmetic Research Peptides Beyond Copper: Matrixyl, SNAP-8, PTD-DBM and PNC-27](https://dchemi.com/peppedia/cosmetic-research-peptides-matrixyl-snap8): A technical guide to cosmetic research peptides beyond copper — Matrixyl, SNAP-8, PTD-DBM and PNC-27: mechanisms, penetration limits and HPLC analysis.
+- [Melanocortin Receptor Research Peptides: MT-I, MT-II, Bremelanotide and the α-MSH Pharmacophore](https://dchemi.com/peppedia/melanocortin-receptor-peptides-mt1-mt2-bremelanotide): A technical comparison of melanocortin research peptides — Melanotan I, MT-II, bremelanotide and KPV — covering receptor selectivity, structure and LC-MS.
+- [Mitochondria-Targeted Research Peptides: SS-31, MOTS-c, Humanin and FOXO4-DRI](https://dchemi.com/peppedia/mitochondria-targeted-peptides-ss31-mots-c): How four mitochondria-directed peptides work — SS-31 cardiolipin binding, MOTS-c, humanin and FOXO4-DRI — plus the analytical methods each demands.
+- [The Myostatin–Activin Axis in Research: GDF-8, Follistatin-344 and ACE-031](https://dchemi.com/peppedia/myostatin-activin-axis-gdf8-follistatin): How the myostatin–activin pathway is studied: GDF-8 structure, follistatin-344 isoforms, ACE-031 and the analytical methods each material requires.
 - [Peptides in Cell Culture: Media, Filtration, Losses](https://dchemi.com/peppedia/peptide-cell-culture-handling): Peptides in cell culture: serum binding, plate adsorption, and the controls that keep results reproducible.
 - [Dual Sourcing a Peptide: Second-Source Strategy](https://dchemi.com/peppedia/peptide-dual-sourcing): Dual sourcing peptides: when to qualify a second supplier, how to split volume, and how to bridge lots.
 - [Incoterms and Payment Terms for Peptide Orders](https://dchemi.com/peppedia/peptide-incoterms-payment-terms): Incoterms and payment terms for peptide orders: FOB, CIF and DDP risk transfer, plus landed cost.
