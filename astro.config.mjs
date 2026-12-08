@@ -1,5 +1,6 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
+import externalNofollow from './src/lib/rehype-external-nofollow.mjs';
 
 // https://astro.build/config
 export default defineConfig({
@@ -10,6 +11,10 @@ export default defineConfig({
   build: {
     format: 'directory',
     inlineStylesheets: 'auto',
+  },
+  markdown: {
+    // Outbound citations get rel="nofollow"; internal links and anchor text are untouched.
+    rehypePlugins: [[externalNofollow, { allow: [] }]],
   },
   // 全站 119 个产品页 + 静态页，构建时全部预渲染
   compressHTML: true,
