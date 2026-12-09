@@ -59,7 +59,7 @@ const related = relatedPeptides
 
 const articleLd = {
   '@context': 'https://schema.org',
-  '@type': 'BlogPosting',
+  '@type': ['TechArticle', 'Article'],
   '@id': `${SITE.url}/peppedia/${entry.id}#article`,
   headline: title,
   description,
@@ -88,7 +88,17 @@ const faqLd = faqs.length
     }
   : null;
 
-const structured = faqLd ? [articleLd, faqLd] : [articleLd];
+const breadcrumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: SITE.url },
+    { '@type': 'ListItem', position: 2, name: 'PepPedia', item: `${SITE.url}/peppedia` },
+    { '@type': 'ListItem', position: 3, name: title, item: `${SITE.url}/peppedia/${entry.id}` },
+  ],
+};
+
+const structured = faqLd ? [articleLd, faqLd, breadcrumbLd] : [articleLd, breadcrumbLd];
 ---
 
 <Layout

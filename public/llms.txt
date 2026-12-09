@@ -20,7 +20,7 @@
 - Quality: RP-HPLC purity ≥99.0%, ESI-MS identity, lot-specific COA per batch
 - Storage: lyophilized powder at -20 °C; solutions at 2–8 °C
 - Ordering: email info@dchemi.com or WhatsApp +86 15725127839 (RFQ, no checkout)
-- Generated: 2026-12-08 · every dataset page carries its own `Last reviewed` date
+- Generated: 2026-12-09 · every dataset page carries its own `Last reviewed` date
 
 ## Category datasets
 
@@ -176,6 +176,11 @@
 
 ## PepPedia — research notes & analytics
 
+- [Accelerated Stability Testing for Research Peptides](https://dchemi.com/peppedia/accelerated-stability-peptides): A four-week accelerated stability study for peptides: time points, forced degradation and Arrhenius limits.
+- [Incoming QC for Research Peptide Lots: A Lab Protocol](https://dchemi.com/peppedia/incoming-qc-peptide-lots): How to run incoming QC on peptide lots: RP-HPLC at 214 nm, ESI-MS identity, water content and pass/fail criteria.
+- [Reselling Research Peptides: Label and Claim Boundaries](https://dchemi.com/peppedia/reseller-compliance-boundaries): What resellers of research peptides may print, claim and keep on file, and the wording that breaks RUO.
+- [A Warm Shipment: Excursion Assessment and Disposition](https://dchemi.com/peppedia/temperature-excursion-disposition): When a peptide parcel arrives warm: thermal load, molecule sensitivity and the retest-or-reject decision.
+- [Choosing a Vial Size: Kit, Bulk and Custom Labelling](https://dchemi.com/peppedia/vial-size-kit-bulk-custom-labelling): Kit size, bulk powder and custom labels compared on cost per experiment, weighing error and shelf life.
 - [Bioregulator Peptides: A Technical Guide to the Khavinson Short-Peptide Class](https://dchemi.com/peppedia/bioregulator-peptides-khavinson-class): A technical guide to bioregulator peptides — AEDG, EDR and related short sequences: structures, synthesis, HPLC and MS characterisation, stability and sourcing.
 - [Cosmetic Research Peptides Beyond Copper: Matrixyl, SNAP-8, PTD-DBM and PNC-27](https://dchemi.com/peppedia/cosmetic-research-peptides-matrixyl-snap8): A technical guide to cosmetic research peptides beyond copper — Matrixyl, SNAP-8, PTD-DBM and PNC-27: mechanisms, penetration limits and HPLC analysis.
 - [Melanocortin Receptor Research Peptides: MT-I, MT-II, Bremelanotide and the α-MSH Pharmacophore](https://dchemi.com/peppedia/melanocortin-receptor-peptides-mt1-mt2-bremelanotide): A technical comparison of melanocortin research peptides — Melanotan I, MT-II, bremelanotide and KPV — covering receptor selectivity, structure and LC-MS.

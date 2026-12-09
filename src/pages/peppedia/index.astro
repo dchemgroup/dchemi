@@ -31,7 +31,7 @@ const collectionLd = {
   isPartOf: { '@id': `${SITE.url}/#website` },
   publisher: { '@id': `${SITE.url}/#organization` },
   hasPart: posts.map((p) => ({
-    '@type': 'BlogPosting',
+    '@type': 'TechArticle',
     headline: p.data.title,
     description: p.data.description,
     url: `${SITE.url}/peppedia/${p.id}`,
