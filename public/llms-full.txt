@@ -4550,103 +4550,103 @@ A: Vitamin D2 Injection is stocked in 1 pack size (1 mL), 6 vials per kit, MOQ 1
 
 ## PepPedia — research notes
 
-- Accelerated Stability Testing for Research Peptides — https://dchemi.com/peppedia/accelerated-stability-peptides
+- Accelerated Stability Testing for Research Peptides — https://dchemi.com/peppedia/acceleratedstabilitypeptides
   A four-week accelerated stability study for peptides: time points, forced degradation and Arrhenius limits.
-- Incoming QC for Research Peptide Lots: A Lab Protocol — https://dchemi.com/peppedia/incoming-qc-peptide-lots
+- Incoming QC for Research Peptide Lots: A Lab Protocol — https://dchemi.com/peppedia/incomingqcpeptidelots
   How to run incoming QC on peptide lots: RP-HPLC at 214 nm, ESI-MS identity, water content and pass/fail criteria.
-- Aggregation in Peptide Solutions: Detect It Before It Ruins a Run — https://dchemi.com/peppedia/peptide-aggregation-detection
+- Aggregation in Peptide Solutions: Detect It Before It Ruins a Run — https://dchemi.com/peppedia/peptideaggregationdetection
   Why peptide solutions aggregate, how to detect it with SEC, DLS and dye binding, and the handling that prevents it.
-- Vial, Stopper and Headspace: Container Closure for Peptides — https://dchemi.com/peppedia/peptide-container-closure
+- Vial, Stopper and Headspace: Container Closure for Peptides — https://dchemi.com/peppedia/peptidecontainerclosure
   How vial glass, stopper elastomer and headspace affect a lyophilised peptide, and what to specify when buying kits.
-- The Cost of Quality: Budgeting Peptide Testing Per Lot — https://dchemi.com/peppedia/peptide-qc-budget-cost-of-quality
+- The Cost of Quality: Budgeting Peptide Testing Per Lot — https://dchemi.com/peppedia/peptideqcbudgetcostofquality
   What each peptide test costs, which to run on every lot, and how to split a QC budget without wasting it.
-- Reference Standards for Peptide QC: Buying and Qualifying — https://dchemi.com/peppedia/peptide-reference-standards
+- Reference Standards for Peptide QC: Buying and Qualifying — https://dchemi.com/peppedia/peptidereferencestandards
   How to buy, qualify and use a peptide reference standard for in-house HPLC and content assays, without overpaying.
-- Supplier Change Control: What a Peptide Buyer Must Be Told — https://dchemi.com/peppedia/peptide-supplier-change-control
+- Supplier Change Control: What a Peptide Buyer Must Be Told — https://dchemi.com/peppedia/peptidesupplierchangecontrol
   Which supplier changes need notice before shipment, which do not, and how to make change control enforceable.
-- Reselling Research Peptides: Label and Claim Boundaries — https://dchemi.com/peppedia/reseller-compliance-boundaries
+- Reselling Research Peptides: Label and Claim Boundaries — https://dchemi.com/peppedia/resellercomplianceboundaries
   What resellers of research peptides may print, claim and keep on file, and the wording that breaks RUO.
-- A Warm Shipment: Excursion Assessment and Disposition — https://dchemi.com/peppedia/temperature-excursion-disposition
+- A Warm Shipment: Excursion Assessment and Disposition — https://dchemi.com/peppedia/temperatureexcursiondisposition
   When a peptide parcel arrives warm: thermal load, molecule sensitivity and the retest-or-reject decision.
-- Choosing a Vial Size: Kit, Bulk and Custom Labelling — https://dchemi.com/peppedia/vial-size-kit-bulk-custom-labelling
+- Choosing a Vial Size: Kit, Bulk and Custom Labelling — https://dchemi.com/peppedia/vialsizekitbulkcustomlabelling
   Kit size, bulk powder and custom labels compared on cost per experiment, weighing error and shelf life.
-- Bioregulator Peptides: A Technical Guide to the Khavinson Short-Peptide Class — https://dchemi.com/peppedia/bioregulator-peptides-khavinson-class
+- Bioregulator Peptides: A Technical Guide to the Khavinson Short-Peptide Class — https://dchemi.com/peppedia/bioregulatorpeptideskhavinsonclass
   A technical guide to bioregulator peptides — AEDG, EDR and related short sequences: structures, synthesis, HPLC and MS characterisation, stability and sourcing.
-- Cosmetic Research Peptides Beyond Copper: Matrixyl, SNAP-8, PTD-DBM and PNC-27 — https://dchemi.com/peppedia/cosmetic-research-peptides-matrixyl-snap8
+- Cosmetic Research Peptides Beyond Copper: Matrixyl, SNAP-8, PTD-DBM and PNC-27 — https://dchemi.com/peppedia/cosmeticresearchpeptidesmatrixylsnap8
   A technical guide to cosmetic research peptides beyond copper — Matrixyl, SNAP-8, PTD-DBM and PNC-27: mechanisms, penetration limits and HPLC analysis.
-- Melanocortin Receptor Research Peptides: MT-I, MT-II, Bremelanotide and the α-MSH Pharmacophore — https://dchemi.com/peppedia/melanocortin-receptor-peptides-mt1-mt2-bremelanotide
+- Melanocortin Receptor Research Peptides: MT-I, MT-II, Bremelanotide and the α-MSH Pharmacophore — https://dchemi.com/peppedia/melanocortinreceptorpeptidesmt1mt2bremelanotide
   A technical comparison of melanocortin research peptides — Melanotan I, MT-II, bremelanotide and KPV — covering receptor selectivity, structure and LC-MS.
-- Mitochondria-Targeted Research Peptides: SS-31, MOTS-c, Humanin and FOXO4-DRI — https://dchemi.com/peppedia/mitochondria-targeted-peptides-ss31-mots-c
+- Mitochondria-Targeted Research Peptides: SS-31, MOTS-c, Humanin and FOXO4-DRI — https://dchemi.com/peppedia/mitochondriatargetedpeptidesss31motsc
   How four mitochondria-directed peptides work — SS-31 cardiolipin binding, MOTS-c, humanin and FOXO4-DRI — plus the analytical methods each demands.
-- The Myostatin–Activin Axis in Research: GDF-8, Follistatin-344 and ACE-031 — https://dchemi.com/peppedia/myostatin-activin-axis-gdf8-follistatin
+- The Myostatin–Activin Axis in Research: GDF-8, Follistatin-344 and ACE-031 — https://dchemi.com/peppedia/myostatinactivinaxisgdf8follistatin
   How the myostatin–activin pathway is studied: GDF-8 structure, follistatin-344 isoforms, ACE-031 and the analytical methods each material requires.
-- Peptides in Cell Culture: Media, Filtration, Losses — https://dchemi.com/peppedia/peptide-cell-culture-handling
+- Peptides in Cell Culture: Media, Filtration, Losses — https://dchemi.com/peppedia/peptidecellculturehandling
   Peptides in cell culture: serum binding, plate adsorption, and the controls that keep results reproducible.
-- Dual Sourcing a Peptide: Second-Source Strategy — https://dchemi.com/peppedia/peptide-dual-sourcing
+- Dual Sourcing a Peptide: Second-Source Strategy — https://dchemi.com/peppedia/peptidedualsourcing
   Dual sourcing peptides: when to qualify a second supplier, how to split volume, and how to bridge lots.
-- Incoterms and Payment Terms for Peptide Orders — https://dchemi.com/peppedia/peptide-incoterms-payment-terms
+- Incoterms and Payment Terms for Peptide Orders — https://dchemi.com/peppedia/peptideincotermspaymentterms
   Incoterms and payment terms for peptide orders: FOB, CIF and DDP risk transfer, plus landed cost.
-- Labelling a Peptide for an Assay: Biotin and Dye — https://dchemi.com/peppedia/peptide-labelling-biotin-dye
+- Labelling a Peptide for an Assay: Biotin and Dye — https://dchemi.com/peppedia/peptidelabellingbiotindye
   Labelling a peptide: biotin and fluorescent tags, conjugation chemistry, and what the COA must state.
-- Bridging a New Peptide Lot to an Existing Assay — https://dchemi.com/peppedia/peptide-lot-bridging-assays
+- Bridging a New Peptide Lot to an Existing Assay — https://dchemi.com/peppedia/peptidelotbridgingassays
   Bridging a new peptide lot to an existing assay: the sample pair, the acceptance window and the record.
-- Bulk Peptide Powder vs Pre-Filled Vials: MOQ and Labelling — https://dchemi.com/peppedia/bulk-powder-vs-vials-moq
+- Bulk Peptide Powder vs Pre-Filled Vials: MOQ and Labelling — https://dchemi.com/peppedia/bulkpowdervsvialsmoq
   Bulk lyophilised peptide powder vs filled vials: MOQ, custom fill, labelling and RUO obligations.
-- Custom Peptide Synthesis: Modifications and Feasibility — https://dchemi.com/peppedia/custom-peptide-synthesis-modifications
+- Custom Peptide Synthesis: Modifications and Feasibility — https://dchemi.com/peppedia/custompeptidesynthesismodifications
   Custom peptide synthesis: how acetylation, lipidation, PEGylation and cyclisation change cost and QC.
-- Reading a Lyophilised Cake as a Quality Signal — https://dchemi.com/peppedia/lyophilised-cake-appearance-quality
+- Reading a Lyophilised Cake as a Quality Signal — https://dchemi.com/peppedia/lyophilisedcakeappearancequality
   What a lyophilised peptide cake tells you: shrinkage, collapse, cracks and colour as QC evidence.
-- Multi-Agonist Metabolic Peptides: Structure and Sourcing — https://dchemi.com/peppedia/multi-agonist-metabolic-peptides-sourcing
+- Multi-Agonist Metabolic Peptides: Structure and Sourcing — https://dchemi.com/peppedia/multiagonistmetabolicpeptidessourcing
   GLP-1, GIP and glucagon multi-agonist research peptides: receptor profile, stability and supplier benchmarks.
-- Peptide Endotoxin and Bioburden Limits for Research Use — https://dchemi.com/peppedia/peptide-endotoxin-bioburden-testing
+- Peptide Endotoxin and Bioburden Limits for Research Use — https://dchemi.com/peppedia/peptideendotoxinbioburdentesting
   Endotoxin and bioburden testing for research peptides: LAL methods, USP <71> filtration and how to read the limits.
-- The Import Documentation Pack for Research Peptides — https://dchemi.com/peppedia/peptide-import-documentation
+- The Import Documentation Pack for Research Peptides — https://dchemi.com/peppedia/peptideimportdocumentation
   Import documentation for research peptides: invoice, packing list, SDS, RUO statement and HS classification.
-- When a Peptide Lot Fails: Deviation and Claim Process — https://dchemi.com/peppedia/peptide-lot-deviation-claims
+- When a Peptide Lot Fails: Deviation and Claim Process — https://dchemi.com/peppedia/peptidelotdeviationclaims
   A failed peptide lot: how to document a deviation, what evidence suppliers need, and how to run a claim.
-- How Many Vials Should You Test From a Lot? — https://dchemi.com/peppedia/peptide-lot-sampling-plans
+- How Many Vials Should You Test From a Lot? — https://dchemi.com/peppedia/peptidelotsamplingplans
   How many vials to test from a peptide lot: square-root sampling and how to document an incoming check.
-- Choosing a Solvent for Peptide Dissolution — https://dchemi.com/peppedia/peptide-solubility-solvent-selection
+- Choosing a Solvent for Peptide Dissolution — https://dchemi.com/peppedia/peptidesolubilitysolventselection
   How to pick a solvent for a research peptide: water, dilute acetic acid, DMSO or ethanol, and the order to try.
-- Retest Date vs Expiry Date on a Peptide Certificate — https://dchemi.com/peppedia/peptide-stability-retest-date
+- Retest Date vs Expiry Date on a Peptide Certificate — https://dchemi.com/peppedia/peptidestabilityretestdate
   Retest vs expiry date on peptide certificates: what stability data supports each and what to ask a supplier.
-- Stock Solution Math: From Milligrams to Molarity — https://dchemi.com/peppedia/peptide-stock-solution-math
+- Stock Solution Math: From Milligrams to Molarity — https://dchemi.com/peppedia/peptidestocksolutionmath
   Peptide stock solution math: mg to molarity, dilution series that hold, and the arithmetic that breaks an assay.
-- Measuring Peptide Content: Assay Methods Compared — https://dchemi.com/peppedia/quantifying-peptide-content-assays
+- Measuring Peptide Content: Assay Methods Compared — https://dchemi.com/peppedia/quantifyingpeptidecontentassays
   Peptide content assays compared: elemental nitrogen, A280 and gravimetric, and where each one misleads.
-- Vetting a Peptide Supplier: an Audit Checklist — https://dchemi.com/peppedia/supplier-qualification-peptide-cdmo
+- Vetting a Peptide Supplier: an Audit Checklist — https://dchemi.com/peppedia/supplierqualificationpeptidecdmo
   A supplier audit checklist for research peptides: documentation, lot traceability and change control.
-- TFA vs Acetate Peptide Salts: Choosing the Counter-Ion — https://dchemi.com/peppedia/tfa-vs-acetate-salt-forms
+- TFA vs Acetate Peptide Salts: Choosing the Counter-Ion — https://dchemi.com/peppedia/tfavsacetatesaltforms
   TFA vs acetate peptide salts: how the counter-ion changes mass balance, solubility and assay fit on a PO.
-- Third-Party Testing vs an In-House Peptide COA — https://dchemi.com/peppedia/third-party-peptide-testing
+- Third-Party Testing vs an In-House Peptide COA — https://dchemi.com/peppedia/thirdpartypeptidetesting
   Third-party peptide testing versus an in-house COA: what independent labs add and how verification codes work.
-- Normalising Peptide Quotes: Price per Milligram — https://dchemi.com/peppedia/peptide-price-per-mg
+- Normalising Peptide Quotes: Price per Milligram — https://dchemi.com/peppedia/peptidepricepermg
   Two suppliers quoting the same peptide rarely mean the same thing. The only comparable figure is cost per milligram of net peptide, after strength, salt form, water content and freight are aligned.
-- NAD+ as a Research Material — https://dchemi.com/peppedia/nad-plus-handling-assay
+- NAD+ as a Research Material — https://dchemi.com/peppedia/nadplushandlingassay
   NAD+ is a hygroscopic dinucleotide bought alongside peptides but specified very differently: identity is not a sequence, purity is read at a different wavelength, and moisture drives the failure.
-- GH Secretagogues: DAC, Salt Form and Assay — https://dchemi.com/peppedia/gh-secretagogue-variants
+- GH Secretagogues: DAC, Salt Form and Assay — https://dchemi.com/peppedia/ghsecretagoguevariants
   Quotes for GH secretagogues are only comparable once three things are fixed: whether the sequence carries a DAC, which salt form it is supplied as, and the HPLC method behind the purity figure.
-- Bacteriostatic Water and Reconstitution Solvents — https://dchemi.com/peppedia/bacteriostatic-water-specification
+- Bacteriostatic Water and Reconstitution Solvents — https://dchemi.com/peppedia/bacteriostaticwaterspecification
   Three solvent questions decide whether a peptide dissolves cleanly: which preserved water you ordered, how the diluent interacts with the salt form, and which release tests the vial carries.
-- Shipping and Receiving Research Peptides — https://dchemi.com/peppedia/peptide-shipping-cold-chain
+- Shipping and Receiving Research Peptides — https://dchemi.com/peppedia/peptideshippingcoldchain
   Three decisions decide whether a peptide shipment arrives usable: the form it ships in, the Incoterm that fixes who clears customs, and what you check before signing for the carton.
-- What Are Research Peptides? A Buyer''s Primer — https://dchemi.com/peppedia/what-are-research-peptides
+- What Are Research Peptides? A Buyer''s Primer — https://dchemi.com/peppedia/whatareresearchpeptides
   A practical introduction to research-grade peptides: how they are synthesised, why they ship as 10-vial kits, what purity figures actually mean, and how to evaluate a supplier.
-- How to Read a Peptide Certificate of Analysis (COA) — https://dchemi.com/peppedia/reading-a-peptide-coa
+- How to Read a Peptide Certificate of Analysis (COA) — https://dchemi.com/peppedia/readingapeptidecoa
   Field-by-field walkthrough of a peptide COA: lot identification, RP-HPLC purity, ESI-MS identity, Karl Fischer water, endotoxin, and the red flags that mean “ask again”.
-- Purity vs. Content: The Two Numbers Buyers Confuse — https://dchemi.com/peppedia/purity-vs-content
+- Purity vs. Content: The Two Numbers Buyers Confuse — https://dchemi.com/peppedia/purityvscontent
   HPLC purity and peptide content are not the same measurement. Why a 99% pure vial can contain far less than 99% peptide, and how salt form and moisture change your calculations.
-- Handling and Storing Lyophilised Peptides in the Lab — https://dchemi.com/peppedia/lyophilized-peptide-handling
+- Handling and Storing Lyophilised Peptides in the Lab — https://dchemi.com/peppedia/lyophilizedpeptidehandling
   Cold-chain reality for lyophilised peptides: equilibration, desiccant, reconstitution solvents, freeze–thaw, adsorption losses and solution stability factors.
-- Analytical Testing of GLP-1, GIP and Amylin-Class Peptides — https://dchemi.com/peppedia/glp1-peptide-analytics
+- Analytical Testing of GLP-1, GIP and Amylin-Class Peptides — https://dchemi.com/peppedia/glp1peptideanalytics
   Why lipidated and modified metabolic peptides are harder to analyse than they look: aggregation, deamidation, carryover and the chromatography choices that separate a real 99% from a flattering one.
-- Copper Peptides (GHK-Cu, AHK-Cu) in Cosmetic Raw-Material Research — https://dchemi.com/peppedia/copper-peptides-cosmetic-research
+- Copper Peptides (GHK-Cu, AHK-Cu) in Cosmetic Raw-Material Research — https://dchemi.com/peppedia/copperpeptidescosmeticresearch
   The chemistry behind copper peptide raw materials: Cu(II) coordination, the blue colour, formulation compatibility, and how to verify copper content analytically.
-- Reading Peptide Sequences: One-Letter Codes, Salts and Aliases — https://dchemi.com/peppedia/peptide-sequence-notation
+- Reading Peptide Sequences: One-Letter Codes, Salts and Aliases — https://dchemi.com/peppedia/peptidesequencenotation
   How to decode a peptide sequence line — one-letter vs three-letter codes, acetylation, amidation, D-amino acids, disulfides and the acronyms that make two products look identical.
-- The B2B Peptide RFQ Checklist: 12 Questions Before You Order — https://dchemi.com/peppedia/rfq-checklist
+- The B2B Peptide RFQ Checklist: 12 Questions Before You Order — https://dchemi.com/peppedia/rfqchecklist
   A procurement checklist for laboratory buyers: what to ask about purity method, lot traceability, salt form, water content, end-use documentation, lead time and private label.
-- Multi-Peptide Blends: Specification, Testing and Sourcing — https://dchemi.com/peppedia/peptide-blends-fixed-composition
+- Multi-Peptide Blends: Specification, Testing and Sourcing — https://dchemi.com/peppedia/peptideblendsfixedcomposition
   What “fixed composition” means for peptide blends, why a single purity figure is not enough, and how to specify and verify a blend before you buy it.
 
 ## Compliance notice

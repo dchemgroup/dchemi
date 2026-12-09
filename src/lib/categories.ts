@@ -18,7 +18,7 @@ export interface CategoryPage {
 export const CATEGORY_PAGES: CategoryPage[] = [
   {
     key: 'glp1_metabolic',
-    slug: 'glp1-metabolic',
+    slug: 'glp1metabolic',
     navLabel: 'Metabolic',
     h1: 'GLP-1, GIP and Metabolic Research Peptides',
     title: 'GLP-1 & Metabolic Peptides — Kits & COA | Dchemi',
@@ -60,7 +60,7 @@ export const CATEGORY_PAGES: CategoryPage[] = [
 
   {
     key: 'repair_recovery',
-    slug: 'repair-recovery',
+    slug: 'repairrecovery',
     navLabel: 'Repair',
     h1: 'Repair & Recovery Research Peptides',
     title: 'Repair & Recovery Peptides — Kits & COA | Dchemi',
@@ -102,7 +102,7 @@ export const CATEGORY_PAGES: CategoryPage[] = [
 
   {
     key: 'cosmetic_antiaging',
-    slug: 'cosmetic-antiaging',
+    slug: 'cosmeticantiaging',
     navLabel: 'Cosmetic',
     h1: 'Cosmetic & Dermal Research Peptides',
     title: 'Cosmetic Peptides — GHK-Cu, Matrixyl, SNAP-8 | Dchemi',
@@ -144,7 +144,7 @@ export const CATEGORY_PAGES: CategoryPage[] = [
 
   {
     key: 'gh_secretagogue',
-    slug: 'gh-secretagogues',
+    slug: 'ghsecretagogues',
     navLabel: 'GH Secretagogues',
     h1: 'Growth Hormone Secretagogue Research Peptides',
     title: 'GH Secretagogues — Ipamorelin, GHRP-6, CJC-1295 | Dchemi',

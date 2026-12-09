@@ -52,11 +52,11 @@ export const SITE = {
 
 export const NAV = [
   { href: '/products', label: 'Catalogue' },
-  { href: '/peptides/glp1-metabolic', label: 'Metabolic' },
-  { href: '/peptides/repair-recovery', label: 'Repair' },
+  { href: '/peptides/glp1metabolic', label: 'Metabolic' },
+  { href: '/peptides/repairrecovery', label: 'Repair' },
   { href: '/compare', label: 'Compare' },
   { href: '/peppedia', label: 'PepPedia' },
-  { href: '/about-compliance', label: 'About' },
+  { href: '/aboutcompliance', label: 'About' },
 ] as const;
 
 export function money(value: number | null | undefined, currency = 'USD'): string {

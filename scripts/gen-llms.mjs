@@ -27,10 +27,10 @@ const money = (v) => (v == null ? 'RFQ' : `$${Number(v).toFixed(2)}`);
 
 /* Category to filename (same slugs as the /peptides/{slug} landing pages) */
 const CAT_SLUG = {
-  glp1_metabolic: 'glp1-metabolic',
-  repair_recovery: 'repair-recovery',
-  cosmetic_antiaging: 'cosmetic-antiaging',
-  gh_secretagogue: 'gh-secretagogues',
+  glp1_metabolic: 'glp1metabolic',
+  repair_recovery: 'repairrecovery',
+  cosmetic_antiaging: 'cosmeticantiaging',
+  gh_secretagogue: 'ghsecretagogues',
   bioregulator: 'bioregulators',
   blend: 'blends',
   solvent_ancillary: 'ancillary',
@@ -296,8 +296,8 @@ idx.push('');
 idx.push('## Reference pages');
 idx.push('');
 idx.push(`- [PepPedia library](${SITE}/peppedia): analytical, handling and sourcing articles`);
-idx.push(`- [Quality & COA Centre](${SITE}/quality-coa): batch testing, RP-HPLC/ESI-MS, COA request`);
-idx.push(`- [About & Compliance](${SITE}/about-compliance): company, supply chain, US research-use statement`);
+idx.push(`- [Quality & COA Centre](${SITE}/qualitycoa): batch testing, RP-HPLC/ESI-MS, COA request`);
+idx.push(`- [About & Compliance](${SITE}/aboutcompliance): company, supply chain, US research-use statement`);
 idx.push(`- [Request a Quote](${SITE}/rfq): B2B RFQ form for clinics, laboratories and distributors`);
 idx.push('');
 idx.push('## Compliance');
