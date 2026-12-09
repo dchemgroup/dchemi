@@ -4554,6 +4554,16 @@ A: Vitamin D2 Injection is stocked in 1 pack size (1 mL), 6 vials per kit, MOQ 1
   A four-week accelerated stability study for peptides: time points, forced degradation and Arrhenius limits.
 - Incoming QC for Research Peptide Lots: A Lab Protocol — https://dchemi.com/peppedia/incoming-qc-peptide-lots
   How to run incoming QC on peptide lots: RP-HPLC at 214 nm, ESI-MS identity, water content and pass/fail criteria.
+- Aggregation in Peptide Solutions: Detect It Before It Ruins a Run — https://dchemi.com/peppedia/peptide-aggregation-detection
+  Why peptide solutions aggregate, how to detect it with SEC, DLS and dye binding, and the handling that prevents it.
+- Vial, Stopper and Headspace: Container Closure for Peptides — https://dchemi.com/peppedia/peptide-container-closure
+  How vial glass, stopper elastomer and headspace affect a lyophilised peptide, and what to specify when buying kits.
+- The Cost of Quality: Budgeting Peptide Testing Per Lot — https://dchemi.com/peppedia/peptide-qc-budget-cost-of-quality
+  What each peptide test costs, which to run on every lot, and how to split a QC budget without wasting it.
+- Reference Standards for Peptide QC: Buying and Qualifying — https://dchemi.com/peppedia/peptide-reference-standards
+  How to buy, qualify and use a peptide reference standard for in-house HPLC and content assays, without overpaying.
+- Supplier Change Control: What a Peptide Buyer Must Be Told — https://dchemi.com/peppedia/peptide-supplier-change-control
+  Which supplier changes need notice before shipment, which do not, and how to make change control enforceable.
 - Reselling Research Peptides: Label and Claim Boundaries — https://dchemi.com/peppedia/reseller-compliance-boundaries
   What resellers of research peptides may print, claim and keep on file, and the wording that breaks RUO.
 - A Warm Shipment: Excursion Assessment and Disposition — https://dchemi.com/peppedia/temperature-excursion-disposition
