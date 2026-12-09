@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-05T09:12:25.366Z",
+  "generatedAt": "2026-12-09T09:27:48.419Z",
   "sourceVersion": "1.0.0",
   "currency": "USD",
   "priceUnit": "Kit (10 vials)",
-  "productCount": 119,
+  "productCount": 121,
   "categories": [
     {
       "key": "glp1_metabolic",
@@ -48,7 +48,7 @@
       "blurb": "Short bioregulatory peptides, neuropeptides and mitochondrial-derived peptides.",
       "accent": "ocean",
       "icon": "dna",
-      "count": 42
+      "count": 44
     },
     {
       "key": "blend",
@@ -4857,6 +4857,304 @@
       "seoDescription": "Dermorphin: 2 mg × 10 vials/kit, USD $24.62–$94.70 per kit. RP-HPLC ≥99%, lot COA, B2B tier pricing. Research use only."
     },
     {
+      "id": "PP-120",
+      "slug": "dihexa",
+      "name": "Dihexa",
+      "shortCode": "DHX",
+      "aliases": [
+        "DHX",
+        "PNB-0408",
+        "N-Hexanoyl-Tyr-Ile-Ahx-NH2"
+      ],
+      "searchTerms": "dihexa dhx dhx pnb-0408 n-hexanoyl-tyr-ile-ahx-nh2 dhx pnb-0408 n-hexanoyl-tyr-ile-ahx-nh2 bioregulators",
+      "category": "bioregulator",
+      "categoryLabel": "Bioregulators & Longevity Peptides",
+      "categoryShort": "Bioregulators",
+      "tags": [
+        "neuro_peptide"
+      ],
+      "sequenceType": "modified_peptide",
+      "moleculeClass": "modified_peptide",
+      "form": "lyophilized_powder",
+      "appearance": "White Lyophilized Powder",
+      "purity": "≥98.0% (HPLC)",
+      "purityVerified": false,
+      "storage": {
+        "lyophilized": "Store at -20 °C, protected from light and moisture.",
+        "solution": null,
+        "reconstituted": "2-8 °C, use within the period stated in the COA.",
+        "summary": "Store at -20 °C, protected from light and moisture."
+      },
+      "cas": "1401708-83-5",
+      "sequence": "Hexanoyl-Tyr-Ile-Ahx-NH2",
+      "molecularFormula": "C27H44N4O5",
+      "formula": "C27H44N4O5",
+      "molecularWeight": "504.66",
+      "chemistryStatus": "documented",
+      "chemOmit": [],
+      "composition": [],
+      "kitVials": 10,
+      "specs": [
+        {
+          "spec": "1mg*10vials",
+          "label": "1 mg",
+          "strength": 1,
+          "unit": "mg",
+          "vials": 10,
+          "perKit": 165,
+          "perVial": 16.5,
+          "tiers": [
+            {
+              "min": 1,
+              "max": 9,
+              "price": 165,
+              "label": "1–9 Kits"
+            },
+            {
+              "min": 10,
+              "max": 49,
+              "price": 151.8,
+              "label": "10–49 Kits"
+            },
+            {
+              "min": 50,
+              "max": null,
+              "price": 140.24,
+              "label": "50+ Kits"
+            }
+          ],
+          "tierFrom": 165
+        },
+        {
+          "spec": "2mg*10vials",
+          "label": "2 mg",
+          "strength": 2,
+          "unit": "mg",
+          "vials": 10,
+          "perKit": 300,
+          "perVial": 30,
+          "tiers": [
+            {
+              "min": 1,
+              "max": 9,
+              "price": 300,
+              "label": "1–9 Kits"
+            },
+            {
+              "min": 10,
+              "max": 49,
+              "price": 276,
+              "label": "10–49 Kits"
+            },
+            {
+              "min": 50,
+              "max": null,
+              "price": 255,
+              "label": "50+ Kits"
+            }
+          ],
+          "tierFrom": 300
+        },
+        {
+          "spec": "5mg*10vials",
+          "label": "5 mg",
+          "strength": 5,
+          "unit": "mg",
+          "vials": 10,
+          "perKit": 390,
+          "perVial": 39,
+          "tiers": [
+            {
+              "min": 1,
+              "max": 9,
+              "price": 390,
+              "label": "1–9 Kits"
+            },
+            {
+              "min": 10,
+              "max": 49,
+              "price": 358.8,
+              "label": "10–49 Kits"
+            },
+            {
+              "min": 50,
+              "max": null,
+              "price": 331.5,
+              "label": "50+ Kits"
+            }
+          ],
+          "tierFrom": 390
+        },
+        {
+          "spec": "10mg*10vials",
+          "label": "10 mg",
+          "strength": 10,
+          "unit": "mg",
+          "vials": 10,
+          "perKit": 660,
+          "perVial": 66,
+          "tiers": [
+            {
+              "min": 1,
+              "max": 9,
+              "price": 660,
+              "label": "1–9 Kits"
+            },
+            {
+              "min": 10,
+              "max": 49,
+              "price": 607.2,
+              "label": "10–49 Kits"
+            },
+            {
+              "min": 50,
+              "max": null,
+              "price": 561,
+              "label": "50+ Kits"
+            }
+          ],
+          "tierFrom": 660
+        },
+        {
+          "spec": "25mg*10vials",
+          "label": "25 mg",
+          "strength": 25,
+          "unit": "mg",
+          "vials": 10,
+          "perKit": 1170,
+          "perVial": 117,
+          "tiers": [
+            {
+              "min": 1,
+              "max": 9,
+              "price": 1170,
+              "label": "1–9 Kits"
+            },
+            {
+              "min": 10,
+              "max": 49,
+              "price": 1076.4,
+              "label": "10–49 Kits"
+            },
+            {
+              "min": 50,
+              "max": null,
+              "price": 994.5,
+              "label": "50+ Kits"
+            }
+          ],
+          "tierFrom": 1170
+        },
+        {
+          "spec": "50mg*10vials",
+          "label": "50 mg",
+          "strength": 50,
+          "unit": "mg",
+          "vials": 10,
+          "perKit": 1710,
+          "perVial": 171,
+          "tiers": [
+            {
+              "min": 1,
+              "max": 9,
+              "price": 1710,
+              "label": "1–9 Kits"
+            },
+            {
+              "min": 10,
+              "max": 49,
+              "price": 1573.2,
+              "label": "10–49 Kits"
+            },
+            {
+              "min": 50,
+              "max": null,
+              "price": 1453.5,
+              "label": "50+ Kits"
+            }
+          ],
+          "tierFrom": 1710
+        },
+        {
+          "spec": "100mg*10vials",
+          "label": "100 mg",
+          "strength": 100,
+          "unit": "mg",
+          "vials": 10,
+          "perKit": 2430,
+          "perVial": 243,
+          "tiers": [
+            {
+              "min": 1,
+              "max": 9,
+              "price": 2430,
+              "label": "1–9 Kits"
+            },
+            {
+              "min": 10,
+              "max": 49,
+              "price": 2235.6,
+              "label": "10–49 Kits"
+            },
+            {
+              "min": 50,
+              "max": null,
+              "price": 2065.5,
+              "label": "50+ Kits"
+            }
+          ],
+          "tierFrom": 2430
+        }
+      ],
+      "priceFrom": 140.24,
+      "priceTo": 2430,
+      "currency": "USD",
+      "priceUnit": "Kit (10 vials)",
+      "moqKits": 1,
+      "geoSummary": "Dihexa is a synthetic angiotensin IV analogue supplied as white lyophilized powder. The catalogue lists 7 pack sizes from 1 mg to 100 mg. Identity is recorded as CAS 1401708-83-5, formula C27H44N4O5, 504.66 Da. Purity is stated at ≥98.0% (HPLC). Each kit contains 10 vials; minimum order quantity is 1 kit. Store at -20 °C, protected from light and moisture. For laboratory research use only; not for human or veterinary use.",
+      "faqs": [
+        {
+          "q": "What is Dihexa and what is it studied for?",
+          "a": "Dihexa is a synthetic angiotensin IV analogue studied in preclinical models of synaptogenesis and HGF/c-Met signalling. It is supplied for laboratory research only; human use is outside the scope of this catalogue."
+        },
+        {
+          "q": "How is Dihexa tested for purity and identity?",
+          "a": "Dihexa is released lot by lot — HPLC for purity (≥98.0% (HPLC)) plus MS for mass — and the DHX certificate lists the measured values alongside the identity entry (CAS 1401708-83-5, formula C27H44N4O5, 504.66 Da)."
+        },
+        {
+          "q": "How should Dihexa be stored and handled?",
+          "a": "Dihexa ships lyophilized and should stay at −20 °C until reconstitution; after that keep it at 2–8 °C and avoid freeze–thaw cycles."
+        },
+        {
+          "q": "What pack sizes are available for Dihexa?",
+          "a": "Dihexa is stocked in 7 pack sizes (1 mg, 2 mg, 5 mg, 10 mg, 25 mg, 50 mg, 100 mg), 10 vials per kit, MOQ 1 kit. At 1–9 kits the per-kit price is $165.00; 10–49 kits falls to $151.80 (−8%) and 50+ to $140.24 (−15%)."
+        }
+      ],
+      "coa": {
+        "isSpecimen": true,
+        "lotFormat": "VC-2026-DHX-01",
+        "lotExample": "VC-2026-DHX-0X",
+        "method": "RP-HPLC (purity) · ESI-MS (identity)",
+        "appearance": "White Lyophilized Powder",
+        "puritySpec": "≥98.0% (HPLC)",
+        "moistureSpec": "≤ 5.0 % (Karl Fischer)",
+        "endotoxinSpec": "≤ 5 EU/mg (LAL, where applicable)",
+        "storage": "Store at -20 °C, protected from light and moisture.",
+        "chromatogram": true,
+        "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
+      },
+      "imageUrl": null,
+      "coaPdfUrl": null,
+      "overview": "Dihexa (DHX) sits in the Bioregulators & Longevity Peptides group and ships as lyophilized powder in 10-vial kits. 7 pack sizes are listed (1 mg, 2 mg, 5 mg, 10 mg, 25 mg, 50 mg, 100 mg), with per-kit pricing from $140.24 to $2430.00 depending on the tier.",
+      "catalogueNotes": [
+        "At the 1 mg pack size, $165.00 per kit of 10 vials works out to $16.50 per vial.",
+        "Volume ladder: 10–49 kits at $151.80 (−8%) and 50+ kits at $140.24 (−15%); the same ladder applies to each of the 7 pack sizes.",
+        "Identity on file: CAS 1401708-83-5, formula C27H44N4O5, 504.66 Da. Sequence-level confirmation, if held, is printed on the batch certificate of analysis."
+      ],
+      "seoTitle": "Dihexa — 1 mg × 10 Vials/Kit | COA",
+      "seoDescription": "Dihexa: 1 mg × 10 vials/kit, USD $140.24–$2430.00 per kit. RP-HPLC ≥99%, lot COA, B2B tier pricing. Research use only."
+    },
+    {
       "id": "PP-033",
       "slug": "dsip-delta-sleep-inducing-peptide",
       "name": "DSIP (Delta Sleep-Inducing Peptide)",
@@ -9319,7 +9617,7 @@
         "chromatogram": true,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": "/img/products/kpv-10mg-vial.webp",
+      "imageUrl": "/img/products/kpv-5mg-vial.webp",
       "coaPdfUrl": null,
       "overview": "KPV — short code KPV — is a linear peptide in the Repair & Recovery Peptides range, supplied as 10 vials per kit. The catalogue prices 3 configurations between $32.56 and $190.00 per kit, with volume tiers applied at 10 and 50 kits.",
       "catalogueNotes": [
@@ -9348,7 +9646,7 @@
       ],
       "sequenceType": "non_peptide",
       "moleculeClass": "non_peptide",
-      "form": "lyophilized_powder",
+      "form": "mixed",
       "appearance": "White Lyophilized Powder",
       "purity": null,
       "purityVerified": false,
@@ -9399,10 +9697,10 @@
           "tierFrom": 36.22
         },
         {
-          "spec": "10mg*10vials",
-          "label": "10 mg",
+          "spec": "10ml*10vials",
+          "label": "10 mL",
           "strength": 10,
-          "unit": "mg",
+          "unit": "ml",
           "vials": 10,
           "perKit": 25.76,
           "perVial": 2.58,
@@ -9566,7 +9864,7 @@
         },
         {
           "q": "What pack sizes are available for L-Carnitine?",
-          "a": "L-Carnitine is stocked in 6 pack sizes (2 mg, 10 mg, 200 mg, 400 mg, 600 mg, 1200 mg), 10 vials per kit, MOQ 1 kit. At 1–9 kits the per-kit price is $36.22; 10–49 kits falls to $33.32 (−8%) and 50+ to $30.78 (−15%)."
+          "a": "L-Carnitine is stocked in 6 pack sizes (2 mg, 10 mL, 200 mg, 400 mg, 600 mg, 1200 mg), 10 vials per kit, MOQ 1 kit. At 1–9 kits the per-kit price is $36.22; 10–49 kits falls to $33.32 (−8%) and 50+ to $30.78 (−15%)."
         }
       ],
       "coa": {
@@ -9584,7 +9882,7 @@
       },
       "imageUrl": "/img/products/l-carnitine-2mg-vial.webp",
       "coaPdfUrl": null,
-      "overview": "Catalogued under Solvents & Ancillary Reagents, L-Carnitine is a non peptide presented as a lyophilized powder. Each kit carries 10 vials; the pack sizes are 2 mg, 10 mg, 200 mg, 400 mg, 600 mg, 1200 mg, and the 50+ kit tier settles at $30.78 per kit.",
+      "overview": "Catalogued under Solvents & Ancillary Reagents, L-Carnitine is a non peptide presented as a lyophilized powder. Each kit carries 10 vials; the pack sizes are 2 mg, 10 mL, 200 mg, 400 mg, 600 mg, 1200 mg, and the 50+ kit tier settles at $30.78 per kit.",
       "catalogueNotes": [
         "At the 2 mg pack size, $36.22 per kit of 10 vials works out to $3.62 per vial.",
         "Volume ladder: 10–49 kits at $33.32 (−8%) and 50+ kits at $30.78 (−15%); the same ladder applies to each of the 6 pack sizes.",
@@ -10128,15 +10426,15 @@
       ],
       "sequenceType": "linear_peptide",
       "moleculeClass": "linear_peptide",
-      "form": "sterile_solution",
-      "appearance": "Clear, colorless solution",
+      "form": "mixed",
+      "appearance": "White Lyophilized Powder",
       "purity": "≥99.0% (HPLC)",
       "purityVerified": false,
       "storage": {
-        "lyophilized": "Supplied as a solution; store at 2-8 °C, protected from light.",
+        "lyophilized": "Store at -20 °C, protected from light and moisture.",
         "solution": "Store at 2-8 °C, protected from light; do not freeze.",
         "reconstituted": "2-8 °C, use within the period stated in the COA.",
-        "summary": "Store at 2-8 °C, protected from light; do not freeze."
+        "summary": "Store at -20 °C, protected from light and moisture."
       },
       "cas": "154947-66-7",
       "sequence": "LLGDFFRKSKEKIGKEFKRIVQRIKDFLRNLVPRTES",
@@ -10149,10 +10447,10 @@
       "kitVials": 10,
       "specs": [
         {
-          "spec": "2ml*10vials",
-          "label": "2 mL",
-          "strength": 2,
-          "unit": "ml",
+          "spec": "5mg*10vials",
+          "label": "5 mg",
+          "strength": 5,
+          "unit": "mg",
           "vials": 10,
           "perKit": 105.08,
           "perVial": 10.51,
@@ -10181,7 +10479,7 @@
         {
           "spec": "5ml*10vials",
           "label": "5 mL",
-          "strength": 2,
+          "strength": 5,
           "unit": "ml",
           "vials": 10,
           "perKit": 252,
@@ -10244,7 +10542,7 @@
       "currency": "USD",
       "priceUnit": "Kit (10 vials)",
       "moqKits": 1,
-      "geoSummary": "LL-37 is a linear synthetic peptide supplied as a sterile solution. The catalogue lists 3 pack sizes: 2 mL, 5 mL, 10 mL. The CAS number, full sequence and molecular weight are recorded in the lot-specific certificate of analysis (COA). Purity is stated at ≥99.0% (HPLC); appearance differs by format (powder vs solution). Each kit contains 10 vials; minimum order quantity is 1 kit. For laboratory research use only; not for human or veterinary use.",
+      "geoSummary": "LL-37 is a linear synthetic peptide supplied as both lyophilized powder and sterile solution formats. The catalogue lists 3 pack sizes: 5 mg, 5 ml, 10 ml. The CAS number, full sequence and molecular weight are recorded in the lot-specific certificate of analysis (COA). Purity is stated at ≥99.0% (HPLC); appearance differs by format (powder vs solution). Each kit contains 10 vials; minimum order quantity is 1 kit. For laboratory research use only; not for human or veterinary use.",
       "faqs": [
         {
           "q": "How is LL-37 tested for purity and identity?",
@@ -10256,7 +10554,7 @@
         },
         {
           "q": "What pack sizes are available for LL-37?",
-          "a": "LL-37 is stocked in 3 pack sizes (2 mL, 5 mL, 10 mL), 10 vials per kit, MOQ 1 kit. At 1–9 kits the per-kit price is $105.08; 10–49 kits falls to $96.68 (−8%) and 50+ to $89.32 (−15%)."
+          "a": "LL-37 is stocked in 3 pack sizes (5 mg, 5 mL, 10 mL), 10 vials per kit, MOQ 1 kit. At 1–9 kits the per-kit price is $105.08; 10–49 kits falls to $96.68 (−8%) and 50+ to $89.32 (−15%)."
         }
       ],
       "coa": {
@@ -10264,7 +10562,7 @@
         "lotFormat": "VC-2026-LL-01",
         "lotExample": "VC-2026-LL-0X",
         "method": "RP-HPLC (purity) · ESI-MS (identity)",
-        "appearance": "Clear, colorless solution",
+        "appearance": "White Lyophilized Powder",
         "puritySpec": "≥99.0% (HPLC)",
         "moistureSpec": "≤ 5.0 % (Karl Fischer)",
         "endotoxinSpec": "≤ 5 EU/mg (LAL, where applicable)",
@@ -10272,16 +10570,16 @@
         "chromatogram": true,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": "/img/products/ll-37-2ml-vial.webp",
+      "imageUrl": "/img/products/ll-37-5mg-vial.webp",
       "coaPdfUrl": null,
       "overview": "LL-37 — short code LL — is a linear peptide in the Repair & Recovery Peptides range, supplied as 10 vials per kit. The catalogue prices 3 configurations between $89.32 and $400.00 per kit, with volume tiers applied at 10 and 50 kits.",
       "catalogueNotes": [
-        "At the 2 mL pack size, $105.08 per kit of 10 vials works out to $10.51 per vial.",
+        "At the 5 mg pack size, $105.08 per kit of 10 vials works out to $10.51 per vial.",
         "Volume ladder: 10–49 kits at $96.68 (−8%) and 50+ kits at $89.32 (−15%); the same ladder applies to each of the 3 pack sizes.",
         "Identity on file: CAS 154947-66-7, formula C205H340N60O53, 4493 Da. Sequence-level confirmation, if held, is printed on the batch certificate of analysis."
       ],
-      "seoTitle": "LL-37 — 2 mL × 10 Vials/Kit | COA",
-      "seoDescription": "LL-37: 2 mL × 10 vials/kit, USD $89.32–$400.00 per kit. RP-HPLC ≥99%, lot COA, B2B tier pricing. Research use only."
+      "seoTitle": "LL-37 — 5 mg × 10 Vials/Kit | COA",
+      "seoDescription": "LL-37: 5 mg × 10 vials/kit, USD $89.32–$400.00 per kit. RP-HPLC ≥99%, lot COA, B2B tier pricing. Research use only."
     },
     {
       "id": "PP-068",
@@ -11639,7 +11937,7 @@
         "chromatogram": true,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": "/img/products/nad-plus-500mg-vial.webp",
+      "imageUrl": "/img/products/nad-plus-100mg-vial.webp",
       "coaPdfUrl": null,
       "overview": "Catalogued under Bioregulators & Longevity Peptides, NAD+ is a small molecule presented as a lyophilized powder. Each kit carries 10 vials; the pack sizes are 100 mg, 500 mg, 1000 mg, and the 50+ kit tier settles at $24.28 per kit.",
       "catalogueNotes": [
@@ -13657,7 +13955,7 @@
         "chromatogram": true,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": "/img/products/retatrutide-10mg-vial.webp",
+      "imageUrl": "/img/products/retatrutide-5mg-vial.webp",
       "coaPdfUrl": null,
       "overview": "Retatrutide (RT) sits in the Metabolic & Weight-Management Peptides group and ships as lyophilized powder in 10-vial kits. 10 pack sizes are listed (5 mg, 10 mg, 15 mg, 20 mg, 30 mg, 40 mg, 50 mg, 60 mg, 80 mg, 100 mg), with per-kit pricing from $53.88 to $479.66 depending on the tier.",
       "catalogueNotes": [
@@ -13915,6 +14213,214 @@
       ],
       "seoTitle": "Retatrutide + Tirzepatide Blend — 60 mg × 10 Vials/Kit | COA",
       "seoDescription": "Retatrutide + Tirzepatide Blend: 60 mg × 10 vials/kit, USD $205.98–$242.34 per kit. RP-HPLC ≥99%, lot COA, B2B tier pricing. Research use only."
+    },
+    {
+      "id": "PP-121",
+      "slug": "rg3",
+      "name": "RG3 (Ginsenoside Rg3)",
+      "shortCode": "RG3",
+      "aliases": [
+        "RG3",
+        "20(S)-Ginsenoside Rg3",
+        "Ginsenoside Rg3"
+      ],
+      "searchTerms": "rg3 (ginsenoside rg3) rg3 rg3 20(s)-ginsenoside rg3 ginsenoside rg3 rg3 20(s)-ginsenoside rg3 ginsenoside rg3 bioregulators",
+      "category": "bioregulator",
+      "categoryLabel": "Bioregulators & Longevity Peptides",
+      "categoryShort": "Bioregulators",
+      "tags": [
+        "non_peptide"
+      ],
+      "sequenceType": "small_molecule",
+      "moleculeClass": "small_molecule",
+      "form": "lyophilized_powder",
+      "appearance": "White Lyophilized Powder",
+      "purity": "≥95.0% (HPLC)",
+      "purityVerified": false,
+      "storage": {
+        "lyophilized": "Store at -20 °C, protected from light and moisture.",
+        "solution": null,
+        "reconstituted": "2-8 °C, use within the period stated in the COA.",
+        "summary": "Store at -20 °C, protected from light and moisture."
+      },
+      "cas": "14197-60-5",
+      "sequence": null,
+      "molecularFormula": "C42H72O13",
+      "formula": "C42H72O13",
+      "molecularWeight": "785.01",
+      "chemistryStatus": "documented",
+      "chemOmit": [],
+      "composition": [],
+      "kitVials": 10,
+      "specs": [
+        {
+          "spec": "5mg*10vials",
+          "label": "5 mg",
+          "strength": 5,
+          "unit": "mg",
+          "vials": 10,
+          "perKit": 153,
+          "perVial": 15.3,
+          "tiers": [
+            {
+              "min": 1,
+              "max": 9,
+              "price": 153,
+              "label": "1–9 Kits"
+            },
+            {
+              "min": 10,
+              "max": 49,
+              "price": 140.76,
+              "label": "10–49 Kits"
+            },
+            {
+              "min": 50,
+              "max": null,
+              "price": 130.04,
+              "label": "50+ Kits"
+            }
+          ],
+          "tierFrom": 153
+        },
+        {
+          "spec": "10mg*10vials",
+          "label": "10 mg",
+          "strength": 10,
+          "unit": "mg",
+          "vials": 10,
+          "perKit": 259.2,
+          "perVial": 25.92,
+          "tiers": [
+            {
+              "min": 1,
+              "max": 9,
+              "price": 259.2,
+              "label": "1–9 Kits"
+            },
+            {
+              "min": 10,
+              "max": 49,
+              "price": 238.46,
+              "label": "10–49 Kits"
+            },
+            {
+              "min": 50,
+              "max": null,
+              "price": 220.32,
+              "label": "50+ Kits"
+            }
+          ],
+          "tierFrom": 259.2
+        },
+        {
+          "spec": "25mg*10vials",
+          "label": "25 mg",
+          "strength": 25,
+          "unit": "mg",
+          "vials": 10,
+          "perKit": 549,
+          "perVial": 54.9,
+          "tiers": [
+            {
+              "min": 1,
+              "max": 9,
+              "price": 549,
+              "label": "1–9 Kits"
+            },
+            {
+              "min": 10,
+              "max": 49,
+              "price": 505.08,
+              "label": "10–49 Kits"
+            },
+            {
+              "min": 50,
+              "max": null,
+              "price": 466.64,
+              "label": "50+ Kits"
+            }
+          ],
+          "tierFrom": 549
+        },
+        {
+          "spec": "100mg*10vials",
+          "label": "100 mg",
+          "strength": 100,
+          "unit": "mg",
+          "vials": 10,
+          "perKit": 1620,
+          "perVial": 162,
+          "tiers": [
+            {
+              "min": 1,
+              "max": 9,
+              "price": 1620,
+              "label": "1–9 Kits"
+            },
+            {
+              "min": 10,
+              "max": 49,
+              "price": 1490.4,
+              "label": "10–49 Kits"
+            },
+            {
+              "min": 50,
+              "max": null,
+              "price": 1377,
+              "label": "50+ Kits"
+            }
+          ],
+          "tierFrom": 1620
+        }
+      ],
+      "priceFrom": 130.04,
+      "priceTo": 1620,
+      "currency": "USD",
+      "priceUnit": "Kit (10 vials)",
+      "moqKits": 1,
+      "geoSummary": "RG3 is the ginsenoside Rg3, a non-peptide saponin supplied as white lyophilized powder for analytical work. The catalogue lists 4 pack sizes from 5 mg to 100 mg. Identity is recorded as CAS 14197-60-5 (20S form), formula C42H72O13, 785.01 Da. Purity is stated at ≥95.0% (HPLC). Each kit contains 10 vials; minimum order quantity is 1 kit. Store at -20 °C, protected from light and moisture. For laboratory research use only; not for human or veterinary use.",
+      "faqs": [
+        {
+          "q": "Is RG3 a peptide?",
+          "a": "No. RG3 is a ginsenoside saponin, catalogued alongside bioregulator peptides because it is used in the same research settings. It is not an amino-acid sequence and is not analysed by peptide-mapping methods."
+        },
+        {
+          "q": "Which stereoisomer is supplied?",
+          "a": "The catalogue entry refers to the 20(S) form, CAS 14197-60-5. The 20(R) isomer carries CAS 38243-03-7 and is a different product; confirm the isomer on the lot certificate before use."
+        },
+        {
+          "q": "How is RG3 analysed?",
+          "a": "By RP-HPLC with UV detection in the 203-210 nm region, where the saponin chromophore absorbs weakly; identity is confirmed by mass spectrometry against 785.01 Da. Purity is stated at ≥95.0% (HPLC)."
+        },
+        {
+          "q": "What pack sizes are available for RG3?",
+          "a": "RG3 (Ginsenoside Rg3) is stocked in 4 pack sizes (5 mg, 10 mg, 25 mg, 100 mg), 10 vials per kit, MOQ 1 kit. At 1–9 kits the per-kit price is $153.00; 10–49 kits falls to $140.76 (−8%) and 50+ to $130.04 (−15%)."
+        }
+      ],
+      "coa": {
+        "isSpecimen": true,
+        "lotFormat": "VC-2026-RG3-01",
+        "lotExample": "VC-2026-RG3-0X",
+        "method": "RP-HPLC (purity) · ESI-MS (identity)",
+        "appearance": "White Lyophilized Powder",
+        "puritySpec": "≥95.0% (HPLC)",
+        "moistureSpec": "≤ 5.0 % (Karl Fischer)",
+        "endotoxinSpec": "≤ 5 EU/mg (LAL, where applicable)",
+        "storage": "Store at -20 °C, protected from light and moisture.",
+        "chromatogram": true,
+        "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
+      },
+      "imageUrl": null,
+      "coaPdfUrl": null,
+      "overview": "RG3 (Ginsenoside Rg3) — short code RG3 — is a small molecule in the Bioregulators & Longevity Peptides range, supplied as 10 vials per kit. The catalogue prices 4 configurations between $130.04 and $1620.00 per kit, with volume tiers applied at 10 and 50 kits.",
+      "catalogueNotes": [
+        "At the 5 mg pack size, $153.00 per kit of 10 vials works out to $15.30 per vial.",
+        "Volume ladder: 10–49 kits at $140.76 (−8%) and 50+ kits at $130.04 (−15%); the same ladder applies to each of the 4 pack sizes.",
+        "Identity on file: CAS 14197-60-5, formula C42H72O13, 785.01 Da. Sequence-level confirmation, if held, is printed on the batch certificate of analysis."
+      ],
+      "seoTitle": "RG3 (Ginsenoside Rg3) — 5 mg × 10 Vials/Kit | COA",
+      "seoDescription": "RG3: 5 mg × 10 vials/kit, USD $130.04–$1620.00 per kit. RP-HPLC ≥99%, lot COA, B2B tier pricing. Research use only."
     },
     {
       "id": "PP-093",
@@ -14344,7 +14850,7 @@
         "chromatogram": true,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": "/img/products/semaglutide-5mg-vial.webp",
+      "imageUrl": "/img/products/semaglutide-2mg-vial.webp",
       "coaPdfUrl": null,
       "overview": "Catalogued under Metabolic & Weight-Management Peptides, Semaglutide is a modified peptide presented as a lyophilized powder. Each kit carries 10 vials; the pack sizes are 2 mg, 5 mg, 10 mg, 15 mg, 20 mg, 30 mg, 50 mg, and the 50+ kit tier settles at $21.30 per kit.",
       "catalogueNotes": [
@@ -15123,7 +15629,7 @@
         "chromatogram": true,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": "/img/products/ss-31-elamipretide-10mg-vial.webp",
+      "imageUrl": "/img/products/ss-31-elamipretide-5mg-vial.webp",
       "coaPdfUrl": null,
       "overview": "SS-31 (Elamipretide) (2S) sits in the Bioregulators & Longevity Peptides group and ships as lyophilized powder in 10-vial kits. 3 pack sizes are listed (5 mg, 10 mg, 50 mg), with per-kit pricing from $40.50 to $330.08 depending on the tier.",
       "catalogueNotes": [
@@ -15699,7 +16205,7 @@
         "chromatogram": true,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": "/img/products/tb-500-fragment-10mg-vial.webp",
+      "imageUrl": "/img/products/tb-500-fragment-2mg-vial.webp",
       "coaPdfUrl": null,
       "overview": "TB-500 Fragment — short code TBFRAG — is a linear peptide in the Repair & Recovery Peptides range, supplied as 10 vials per kit. The catalogue prices 3 configurations between $29.84 and $73.96 per kit, with volume tiers applied at 10 and 50 kits.",
       "catalogueNotes": [
@@ -17103,7 +17609,7 @@
         "chromatogram": true,
         "disclaimer": "Illustrative specimen only. The official lot-specific COA with measured values is issued per batch and available by email."
       },
-      "imageUrl": "/img/products/tirzepatide-10mg-vial.webp",
+      "imageUrl": "/img/products/tirzepatide-2mg-vial.webp",
       "coaPdfUrl": null,
       "overview": "Tirzepatide — short code TR — is a modified peptide in the Metabolic & Weight-Management Peptides range, supplied as 10 vials per kit. The catalogue prices 12 configurations between $30.78 and $460.00 per kit, with volume tiers applied at 10 and 50 kits.",
       "catalogueNotes": [

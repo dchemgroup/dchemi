@@ -20,7 +20,7 @@
     "molecularWeight": "161.20",
     "purity": null,
     "appearance": "White Lyophilized Powder",
-    "form": "lyophilized_powder",
+    "form": "mixed",
     "moleculeClass": "non_peptide",
     "sequenceType": "non_peptide"
   },
@@ -47,8 +47,8 @@
       ]
     },
     {
-      "spec": "10mg*10vials",
-      "label": "10 mg",
+      "spec": "10ml*10vials",
+      "label": "10 mL",
       "vials": 10,
       "perKit": 25.76,
       "perVial": 2.58,
@@ -172,7 +172,7 @@
     },
     {
       "question": "What pack sizes are available for L-Carnitine?",
-      "answer": "L-Carnitine is stocked in 6 pack sizes (2 mg, 10 mg, 200 mg, 400 mg, 600 mg, 1200 mg), 10 vials per kit, MOQ 1 kit. At 1–9 kits the per-kit price is $36.22; 10–49 kits falls to $33.32 (−8%) and 50+ to $30.78 (−15%)."
+      "answer": "L-Carnitine is stocked in 6 pack sizes (2 mg, 10 mL, 200 mg, 400 mg, 600 mg, 1200 mg), 10 vials per kit, MOQ 1 kit. At 1–9 kits the per-kit price is $36.22; 10–49 kits falls to $33.32 (−8%) and 50+ to $30.78 (−15%)."
     }
   ],
   "compliance": "For Research, Laboratory, and Analytical Use Only. Not for Human or Veterinary Use."

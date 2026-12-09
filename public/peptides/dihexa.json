@@ -1,0 +1,205 @@
+{
+  "schema": "dchemi.product/1",
+  "url": "https://dchemi.com/peptides/dihexa",
+  "lastReviewed": "2026-12-09",
+  "name": "Dihexa",
+  "slug": "dihexa",
+  "shortCode": "DHX",
+  "aliases": [
+    "DHX",
+    "PNB-0408",
+    "N-Hexanoyl-Tyr-Ile-Ahx-NH2"
+  ],
+  "category": {
+    "key": "bioregulator",
+    "label": "Bioregulators & Longevity Peptides"
+  },
+  "chemistry": {
+    "cas": "1401708-83-5",
+    "sequence": "Hexanoyl-Tyr-Ile-Ahx-NH2",
+    "molecularFormula": "C27H44N4O5",
+    "molecularWeight": "504.66",
+    "purity": "≥98.0% (HPLC)",
+    "appearance": "White Lyophilized Powder",
+    "form": "lyophilized_powder",
+    "moleculeClass": "modified_peptide",
+    "sequenceType": "modified_peptide"
+  },
+  "packSizes": [
+    {
+      "spec": "1mg*10vials",
+      "label": "1 mg",
+      "vials": 10,
+      "perKit": 165,
+      "perVial": 16.5,
+      "tiers": [
+        {
+          "label": "1–9 Kits",
+          "price": 165
+        },
+        {
+          "label": "10–49 Kits",
+          "price": 151.8
+        },
+        {
+          "label": "50+ Kits",
+          "price": 140.24
+        }
+      ]
+    },
+    {
+      "spec": "2mg*10vials",
+      "label": "2 mg",
+      "vials": 10,
+      "perKit": 300,
+      "perVial": 30,
+      "tiers": [
+        {
+          "label": "1–9 Kits",
+          "price": 300
+        },
+        {
+          "label": "10–49 Kits",
+          "price": 276
+        },
+        {
+          "label": "50+ Kits",
+          "price": 255
+        }
+      ]
+    },
+    {
+      "spec": "5mg*10vials",
+      "label": "5 mg",
+      "vials": 10,
+      "perKit": 390,
+      "perVial": 39,
+      "tiers": [
+        {
+          "label": "1–9 Kits",
+          "price": 390
+        },
+        {
+          "label": "10–49 Kits",
+          "price": 358.8
+        },
+        {
+          "label": "50+ Kits",
+          "price": 331.5
+        }
+      ]
+    },
+    {
+      "spec": "10mg*10vials",
+      "label": "10 mg",
+      "vials": 10,
+      "perKit": 660,
+      "perVial": 66,
+      "tiers": [
+        {
+          "label": "1–9 Kits",
+          "price": 660
+        },
+        {
+          "label": "10–49 Kits",
+          "price": 607.2
+        },
+        {
+          "label": "50+ Kits",
+          "price": 561
+        }
+      ]
+    },
+    {
+      "spec": "25mg*10vials",
+      "label": "25 mg",
+      "vials": 10,
+      "perKit": 1170,
+      "perVial": 117,
+      "tiers": [
+        {
+          "label": "1–9 Kits",
+          "price": 1170
+        },
+        {
+          "label": "10–49 Kits",
+          "price": 1076.4
+        },
+        {
+          "label": "50+ Kits",
+          "price": 994.5
+        }
+      ]
+    },
+    {
+      "spec": "50mg*10vials",
+      "label": "50 mg",
+      "vials": 10,
+      "perKit": 1710,
+      "perVial": 171,
+      "tiers": [
+        {
+          "label": "1–9 Kits",
+          "price": 1710
+        },
+        {
+          "label": "10–49 Kits",
+          "price": 1573.2
+        },
+        {
+          "label": "50+ Kits",
+          "price": 1453.5
+        }
+      ]
+    },
+    {
+      "spec": "100mg*10vials",
+      "label": "100 mg",
+      "vials": 10,
+      "perKit": 2430,
+      "perVial": 243,
+      "tiers": [
+        {
+          "label": "1–9 Kits",
+          "price": 2430
+        },
+        {
+          "label": "10–49 Kits",
+          "price": 2235.6
+        },
+        {
+          "label": "50+ Kits",
+          "price": 2065.5
+        }
+      ]
+    }
+  ],
+  "pricing": {
+    "currency": "USD",
+    "unit": "per kit of 10 vials",
+    "from": 140.24,
+    "to": 2430,
+    "moqKits": 1
+  },
+  "storage": "Store at -20 °C, protected from light and moisture.",
+  "definition": "Dihexa is a synthetic angiotensin IV analogue supplied as white lyophilized powder. The catalogue lists 7 pack sizes from 1 mg to 100 mg. Identity is recorded as CAS 1401708-83-5, formula C27H44N4O5, 504.66 Da. Purity is stated at ≥98.0% (HPLC). Each kit contains 10 vials; minimum order quantity is 1 kit. Store at -20 °C, protected from light and moisture. For laboratory research use only; not for human or veterinary use.",
+  "faq": [
+    {
+      "question": "What is Dihexa and what is it studied for?",
+      "answer": "Dihexa is a synthetic angiotensin IV analogue studied in preclinical models of synaptogenesis and HGF/c-Met signalling. It is supplied for laboratory research only; human use is outside the scope of this catalogue."
+    },
+    {
+      "question": "How is Dihexa tested for purity and identity?",
+      "answer": "Dihexa is released lot by lot — HPLC for purity (≥98.0% (HPLC)) plus MS for mass — and the DHX certificate lists the measured values alongside the identity entry (CAS 1401708-83-5, formula C27H44N4O5, 504.66 Da)."
+    },
+    {
+      "question": "How should Dihexa be stored and handled?",
+      "answer": "Dihexa ships lyophilized and should stay at −20 °C until reconstitution; after that keep it at 2–8 °C and avoid freeze–thaw cycles."
+    },
+    {
+      "question": "What pack sizes are available for Dihexa?",
+      "answer": "Dihexa is stocked in 7 pack sizes (1 mg, 2 mg, 5 mg, 10 mg, 25 mg, 50 mg, 100 mg), 10 vials per kit, MOQ 1 kit. At 1–9 kits the per-kit price is $165.00; 10–49 kits falls to $151.80 (−8%) and 50+ to $140.24 (−15%)."
+    }
+  ],
+  "compliance": "For Research, Laboratory, and Analytical Use Only. Not for Human or Veterinary Use."
+}

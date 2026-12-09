@@ -3,7 +3,7 @@
 > For Research, Laboratory, and Analytical Use Only. Not for Human or Veterinary Use.
 
 Source: https://dchemi.com · generated 2026-12-09 · currency USD · unit Kit (10 vials)
-Products in this category: 42
+Products in this category: 44
 Index: https://dchemi.com/llms.txt · Full dataset: https://dchemi.com/llms-full.txt
 
 ---
@@ -337,6 +337,52 @@ A: Dry powder for Dermorphin: store at −20 °C. Working solution: 2–8 °C, u
 
 Q: What pack sizes are available for Dermorphin?
 A: Dermorphin is stocked in 3 pack sizes (2 mg, 5 mg, 10 mg), 10 vials per kit, MOQ 1 kit. At 1–9 kits the per-kit price is $28.96; 10–49 kits falls to $26.64 (−8%) and 50+ to $24.62 (−15%).
+
+---
+
+## Dihexa
+
+- Canonical URL: https://dchemi.com/peptides/dihexa
+- Machine-readable JSON: https://dchemi.com/peptides/dihexa.json
+- Short code: DHX
+- Aliases: DHX, PNB-0408, N-Hexanoyl-Tyr-Ile-Ahx-NH2
+- Category: Bioregulators & Longevity Peptides
+- Molecule class: modified_peptide (modified_peptide)
+- Appearance: White Lyophilized Powder
+- Purity: ≥98.0% (HPLC)
+- CAS: 1401708-83-5
+- Sequence: Hexanoyl-Tyr-Ile-Ahx-NH2
+- Molecular formula: C27H44N4O5
+- Molecular weight: 504.66 Da
+- Storage: Store at -20 °C, protected from light and moisture.
+- Pack size: 10 vials per kit
+- Price unit: USD per kit of 10 vials
+- Price range: $140.24 – $2430.00 per kit (USD)
+- Last reviewed: 2026-12-09
+
+| Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
+| --- | --- | --- | --- | --- |
+| 1 mg × 10 vials | $165.00 | $165.00 | $151.80 | $140.24 |
+| 2 mg × 10 vials | $300.00 | $300.00 | $276.00 | $255.00 |
+| 5 mg × 10 vials | $390.00 | $390.00 | $358.80 | $331.50 |
+| 10 mg × 10 vials | $660.00 | $660.00 | $607.20 | $561.00 |
+| 25 mg × 10 vials | $1170.00 | $1170.00 | $1076.40 | $994.50 |
+| 50 mg × 10 vials | $1710.00 | $1710.00 | $1573.20 | $1453.50 |
+| 100 mg × 10 vials | $2430.00 | $2430.00 | $2235.60 | $2065.50 |
+
+Summary: Dihexa is a synthetic angiotensin IV analogue supplied as white lyophilized powder. The catalogue lists 7 pack sizes from 1 mg to 100 mg. Identity is recorded as CAS 1401708-83-5, formula C27H44N4O5, 504.66 Da. Purity is stated at ≥98.0% (HPLC). Each kit contains 10 vials; minimum order quantity is 1 kit. Store at -20 °C, protected from light and moisture. For laboratory research use only; not for human or veterinary use.
+
+Q: What is Dihexa and what is it studied for?
+A: Dihexa is a synthetic angiotensin IV analogue studied in preclinical models of synaptogenesis and HGF/c-Met signalling. It is supplied for laboratory research only; human use is outside the scope of this catalogue.
+
+Q: How is Dihexa tested for purity and identity?
+A: Dihexa is released lot by lot — HPLC for purity (≥98.0% (HPLC)) plus MS for mass — and the DHX certificate lists the measured values alongside the identity entry (CAS 1401708-83-5, formula C27H44N4O5, 504.66 Da).
+
+Q: How should Dihexa be stored and handled?
+A: Dihexa ships lyophilized and should stay at −20 °C until reconstitution; after that keep it at 2–8 °C and avoid freeze–thaw cycles.
+
+Q: What pack sizes are available for Dihexa?
+A: Dihexa is stocked in 7 pack sizes (1 mg, 2 mg, 5 mg, 10 mg, 25 mg, 50 mg, 100 mg), 10 vials per kit, MOQ 1 kit. At 1–9 kits the per-kit price is $165.00; 10–49 kits falls to $151.80 (−8%) and 50+ to $140.24 (−15%).
 
 ---
 
@@ -1190,6 +1236,48 @@ A: Store the RP solution at 2–8 °C, protected from light, and do not freeze. 
 
 Q: What pack sizes are available for Relaxation PM?
 A: Relaxation PM is stocked in 1 pack size (10 mL), 10 vials per kit, MOQ 1 kit. At 1–9 kits the per-kit price is $104.00; 10–49 kits falls to $95.68 (−8%) and 50+ to $88.40 (−15%).
+
+---
+
+## RG3 (Ginsenoside Rg3)
+
+- Canonical URL: https://dchemi.com/peptides/rg3
+- Machine-readable JSON: https://dchemi.com/peptides/rg3.json
+- Short code: RG3
+- Aliases: RG3, 20(S)-Ginsenoside Rg3, Ginsenoside Rg3
+- Category: Bioregulators & Longevity Peptides
+- Molecule class: small_molecule (small_molecule)
+- Appearance: White Lyophilized Powder
+- Purity: ≥95.0% (HPLC)
+- CAS: 14197-60-5
+- Molecular formula: C42H72O13
+- Molecular weight: 785.01 Da
+- Storage: Store at -20 °C, protected from light and moisture.
+- Pack size: 10 vials per kit
+- Price unit: USD per kit of 10 vials
+- Price range: $130.04 – $1620.00 per kit (USD)
+- Last reviewed: 2026-12-09
+
+| Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
+| --- | --- | --- | --- | --- |
+| 5 mg × 10 vials | $153.00 | $153.00 | $140.76 | $130.04 |
+| 10 mg × 10 vials | $259.20 | $259.20 | $238.46 | $220.32 |
+| 25 mg × 10 vials | $549.00 | $549.00 | $505.08 | $466.64 |
+| 100 mg × 10 vials | $1620.00 | $1620.00 | $1490.40 | $1377.00 |
+
+Summary: RG3 is the ginsenoside Rg3, a non-peptide saponin supplied as white lyophilized powder for analytical work. The catalogue lists 4 pack sizes from 5 mg to 100 mg. Identity is recorded as CAS 14197-60-5 (20S form), formula C42H72O13, 785.01 Da. Purity is stated at ≥95.0% (HPLC). Each kit contains 10 vials; minimum order quantity is 1 kit. Store at -20 °C, protected from light and moisture. For laboratory research use only; not for human or veterinary use.
+
+Q: Is RG3 a peptide?
+A: No. RG3 is a ginsenoside saponin, catalogued alongside bioregulator peptides because it is used in the same research settings. It is not an amino-acid sequence and is not analysed by peptide-mapping methods.
+
+Q: Which stereoisomer is supplied?
+A: The catalogue entry refers to the 20(S) form, CAS 14197-60-5. The 20(R) isomer carries CAS 38243-03-7 and is a different product; confirm the isomer on the lot certificate before use.
+
+Q: How is RG3 analysed?
+A: By RP-HPLC with UV detection in the 203-210 nm region, where the saponin chromophore absorbs weakly; identity is confirmed by mass spectrometry against 785.01 Da. Purity is stated at ≥95.0% (HPLC).
+
+Q: What pack sizes are available for RG3?
+A: RG3 (Ginsenoside Rg3) is stocked in 4 pack sizes (5 mg, 10 mg, 25 mg, 100 mg), 10 vials per kit, MOQ 1 kit. At 1–9 kits the per-kit price is $153.00; 10–49 kits falls to $140.76 (−8%) and 50+ to $130.04 (−15%).
 
 ---
 

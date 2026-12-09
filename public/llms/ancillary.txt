@@ -254,7 +254,7 @@ A: Benzyl Alcohol 0.9% is stocked in 3 pack sizes (3 mL, 5 mL, 10 mL), 10 vials 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
 | 2 mg × 10 vials | $36.22 | $36.22 | $33.32 | $30.78 |
-| 10 mg × 10 vials | $25.76 | $25.76 | $23.70 | $21.90 |
+| 10 mL × 10 vials | $25.76 | $25.76 | $23.70 | $21.90 |
 | 200 mg × 10 vials | $36.90 | $36.90 | $33.94 | $31.36 |
 | 400 mg × 10 vials | $48.06 | $48.06 | $44.22 | $40.86 |
 | 600 mg × 10 vials | $54.32 | $54.32 | $49.98 | $46.18 |
@@ -269,7 +269,7 @@ Q: How should L-Carnitine be stored?
 A: L-Carnitine ships lyophilized and should stay at −20 °C until reconstitution; after that keep it at 2–8 °C and avoid freeze–thaw cycles.
 
 Q: What pack sizes are available for L-Carnitine?
-A: L-Carnitine is stocked in 6 pack sizes (2 mg, 10 mg, 200 mg, 400 mg, 600 mg, 1200 mg), 10 vials per kit, MOQ 1 kit. At 1–9 kits the per-kit price is $36.22; 10–49 kits falls to $33.32 (−8%) and 50+ to $30.78 (−15%).
+A: L-Carnitine is stocked in 6 pack sizes (2 mg, 10 mL, 200 mg, 400 mg, 600 mg, 1200 mg), 10 vials per kit, MOQ 1 kit. At 1–9 kits the per-kit price is $36.22; 10–49 kits falls to $33.32 (−8%) and 50+ to $30.78 (−15%).
 
 ---
 

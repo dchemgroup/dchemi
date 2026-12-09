@@ -1,0 +1,142 @@
+{
+  "schema": "dchemi.product/1",
+  "url": "https://dchemi.com/peptides/rg3",
+  "lastReviewed": "2026-12-09",
+  "name": "RG3 (Ginsenoside Rg3)",
+  "slug": "rg3",
+  "shortCode": "RG3",
+  "aliases": [
+    "RG3",
+    "20(S)-Ginsenoside Rg3",
+    "Ginsenoside Rg3"
+  ],
+  "category": {
+    "key": "bioregulator",
+    "label": "Bioregulators & Longevity Peptides"
+  },
+  "chemistry": {
+    "cas": "14197-60-5",
+    "sequence": null,
+    "molecularFormula": "C42H72O13",
+    "molecularWeight": "785.01",
+    "purity": "≥95.0% (HPLC)",
+    "appearance": "White Lyophilized Powder",
+    "form": "lyophilized_powder",
+    "moleculeClass": "small_molecule",
+    "sequenceType": "small_molecule"
+  },
+  "packSizes": [
+    {
+      "spec": "5mg*10vials",
+      "label": "5 mg",
+      "vials": 10,
+      "perKit": 153,
+      "perVial": 15.3,
+      "tiers": [
+        {
+          "label": "1–9 Kits",
+          "price": 153
+        },
+        {
+          "label": "10–49 Kits",
+          "price": 140.76
+        },
+        {
+          "label": "50+ Kits",
+          "price": 130.04
+        }
+      ]
+    },
+    {
+      "spec": "10mg*10vials",
+      "label": "10 mg",
+      "vials": 10,
+      "perKit": 259.2,
+      "perVial": 25.92,
+      "tiers": [
+        {
+          "label": "1–9 Kits",
+          "price": 259.2
+        },
+        {
+          "label": "10–49 Kits",
+          "price": 238.46
+        },
+        {
+          "label": "50+ Kits",
+          "price": 220.32
+        }
+      ]
+    },
+    {
+      "spec": "25mg*10vials",
+      "label": "25 mg",
+      "vials": 10,
+      "perKit": 549,
+      "perVial": 54.9,
+      "tiers": [
+        {
+          "label": "1–9 Kits",
+          "price": 549
+        },
+        {
+          "label": "10–49 Kits",
+          "price": 505.08
+        },
+        {
+          "label": "50+ Kits",
+          "price": 466.64
+        }
+      ]
+    },
+    {
+      "spec": "100mg*10vials",
+      "label": "100 mg",
+      "vials": 10,
+      "perKit": 1620,
+      "perVial": 162,
+      "tiers": [
+        {
+          "label": "1–9 Kits",
+          "price": 1620
+        },
+        {
+          "label": "10–49 Kits",
+          "price": 1490.4
+        },
+        {
+          "label": "50+ Kits",
+          "price": 1377
+        }
+      ]
+    }
+  ],
+  "pricing": {
+    "currency": "USD",
+    "unit": "per kit of 10 vials",
+    "from": 130.04,
+    "to": 1620,
+    "moqKits": 1
+  },
+  "storage": "Store at -20 °C, protected from light and moisture.",
+  "definition": "RG3 is the ginsenoside Rg3, a non-peptide saponin supplied as white lyophilized powder for analytical work. The catalogue lists 4 pack sizes from 5 mg to 100 mg. Identity is recorded as CAS 14197-60-5 (20S form), formula C42H72O13, 785.01 Da. Purity is stated at ≥95.0% (HPLC). Each kit contains 10 vials; minimum order quantity is 1 kit. Store at -20 °C, protected from light and moisture. For laboratory research use only; not for human or veterinary use.",
+  "faq": [
+    {
+      "question": "Is RG3 a peptide?",
+      "answer": "No. RG3 is a ginsenoside saponin, catalogued alongside bioregulator peptides because it is used in the same research settings. It is not an amino-acid sequence and is not analysed by peptide-mapping methods."
+    },
+    {
+      "question": "Which stereoisomer is supplied?",
+      "answer": "The catalogue entry refers to the 20(S) form, CAS 14197-60-5. The 20(R) isomer carries CAS 38243-03-7 and is a different product; confirm the isomer on the lot certificate before use."
+    },
+    {
+      "question": "How is RG3 analysed?",
+      "answer": "By RP-HPLC with UV detection in the 203-210 nm region, where the saponin chromophore absorbs weakly; identity is confirmed by mass spectrometry against 785.01 Da. Purity is stated at ≥95.0% (HPLC)."
+    },
+    {
+      "question": "What pack sizes are available for RG3?",
+      "answer": "RG3 (Ginsenoside Rg3) is stocked in 4 pack sizes (5 mg, 10 mg, 25 mg, 100 mg), 10 vials per kit, MOQ 1 kit. At 1–9 kits the per-kit price is $153.00; 10–49 kits falls to $140.76 (−8%) and 50+ to $130.04 (−15%)."
+    }
+  ],
+  "compliance": "For Research, Laboratory, and Analytical Use Only. Not for Human or Veterinary Use."
+}

@@ -315,13 +315,13 @@ A: KPV is stocked in 3 pack sizes (5 mg, 10 mg, 30 mg), 10 vials per kit, MOQ 1 
 - Aliases: LL, LL-37, Cathelicidin LL-37, hCAP-18 fragment
 - Category: Repair & Recovery Peptides
 - Molecule class: linear_peptide (linear_peptide)
-- Appearance: Clear, colorless solution
+- Appearance: White Lyophilized Powder
 - Purity: ≥99.0% (HPLC)
 - CAS: 154947-66-7
 - Sequence: LLGDFFRKSKEKIGKEFKRIVQRIKDFLRNLVPRTES
 - Molecular formula: C205H340N60O53
 - Molecular weight: 4493 Da
-- Storage: Store at 2-8 °C, protected from light; do not freeze.
+- Storage: Store at -20 °C, protected from light and moisture.
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $89.32 – $400.00 per kit (USD)
@@ -329,11 +329,11 @@ A: KPV is stocked in 3 pack sizes (5 mg, 10 mg, 30 mg), 10 vials per kit, MOQ 1 
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
-| 2 mL × 10 vials | $105.08 | $105.08 | $96.68 | $89.32 |
+| 5 mg × 10 vials | $105.08 | $105.08 | $96.68 | $89.32 |
 | 5 mL × 10 vials | $252.00 | $252.00 | $231.84 | $214.20 |
 | 10 mL × 10 vials | $400.00 | $400.00 | $368.00 | $340.00 |
 
-Summary: LL-37 is a linear synthetic peptide supplied as a sterile solution. The catalogue lists 3 pack sizes: 2 mL, 5 mL, 10 mL. The CAS number, full sequence and molecular weight are recorded in the lot-specific certificate of analysis (COA). Purity is stated at ≥99.0% (HPLC); appearance differs by format (powder vs solution). Each kit contains 10 vials; minimum order quantity is 1 kit. For laboratory research use only; not for human or veterinary use.
+Summary: LL-37 is a linear synthetic peptide supplied as both lyophilized powder and sterile solution formats. The catalogue lists 3 pack sizes: 5 mg, 5 ml, 10 ml. The CAS number, full sequence and molecular weight are recorded in the lot-specific certificate of analysis (COA). Purity is stated at ≥99.0% (HPLC); appearance differs by format (powder vs solution). Each kit contains 10 vials; minimum order quantity is 1 kit. For laboratory research use only; not for human or veterinary use.
 
 Q: How is LL-37 tested for purity and identity?
 A: Each LL lot is run on RP-HPLC against a ≥99.0% (HPLC) release limit, then confirmed by MS. The batch certificate carries the measured purity, retention time and mass together with the identity string (CAS 154947-66-7, formula C205H340N60O53, 4493 Da).
@@ -342,7 +342,7 @@ Q: How should LL-37 be stored?
 A: LL-37 ships lyophilized and should stay at −20 °C until reconstitution; after that keep it at 2–8 °C and avoid freeze–thaw cycles.
 
 Q: What pack sizes are available for LL-37?
-A: LL-37 is stocked in 3 pack sizes (2 mL, 5 mL, 10 mL), 10 vials per kit, MOQ 1 kit. At 1–9 kits the per-kit price is $105.08; 10–49 kits falls to $96.68 (−8%) and 50+ to $89.32 (−15%).
+A: LL-37 is stocked in 3 pack sizes (5 mg, 5 mL, 10 mL), 10 vials per kit, MOQ 1 kit. At 1–9 kits the per-kit price is $105.08; 10–49 kits falls to $96.68 (−8%) and 50+ to $89.32 (−15%).
 
 ---
 

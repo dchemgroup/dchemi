@@ -15,7 +15,7 @@
 ## Key facts
 
 - Canonical site: https://dchemi.com
-- Catalogue size: 119 products · 266 pack-size SKUs
+- Catalogue size: 121 products · 277 pack-size SKUs
 - Currency and unit: USD per kit (10 vials per kit)
 - Quality: RP-HPLC purity ≥99.0%, ESI-MS identity, lot-specific COA per batch
 - Storage: lyophilized powder at -20 °C; solutions at 2–8 °C
@@ -32,7 +32,7 @@
   Human page: https://dchemi.com/peptides/cosmetic-antiaging
 - [Growth Hormone Secretagogues](https://dchemi.com/llms/gh-secretagogues.txt): 10 products, 22 KB — GHRH analogues and ghrelin-receptor secretagogues for endocrine research use only.
   Human page: https://dchemi.com/peptides/gh-secretagogues
-- [Bioregulators & Longevity Peptides](https://dchemi.com/llms/bioregulators.txt): 42 products, 86 KB — Short bioregulatory peptides, neuropeptides and mitochondrial-derived peptides.
+- [Bioregulators & Longevity Peptides](https://dchemi.com/llms/bioregulators.txt): 44 products, 91 KB — Short bioregulatory peptides, neuropeptides and mitochondrial-derived peptides.
   Human page: https://dchemi.com/peptides/bioregulators
 - [Multi-Component Blends](https://dchemi.com/llms/blends.txt): 9 products, 21 KB — Pre-formulated multi-peptide blends with a fixed per-vial composition.
   Human page: https://dchemi.com/peptides/blends
@@ -102,7 +102,7 @@
 - [Sermorelin Acetate](https://dchemi.com/peptides/sermorelin-acetate): SMO · from $36.70/kit · 3 pack sizes
 - [Tesamorelin](https://dchemi.com/peptides/tesamorelin): TSM · from $48.54/kit · 4 pack sizes
 
-### Bioregulators & Longevity Peptides (42)
+### Bioregulators & Longevity Peptides (44)
 - [ACTH (1-39)](https://dchemi.com/peptides/acth-1-39): ACTH · from $52.80/kit · 1 pack sizes
 - [Adamax](https://dchemi.com/peptides/adamax): ADA · from $68.02/kit · 3 pack sizes
 - [Bronchogen](https://dchemi.com/peptides/bronchogen): AEDL · from $79.14/kit · 1 pack sizes
@@ -112,6 +112,7 @@
 - [Cortagen](https://dchemi.com/peptides/cortagen): AEDP · from $89.96/kit · 1 pack sizes
 - [Crystagen](https://dchemi.com/peptides/crystagen): CRY · from $60.08/kit · 1 pack sizes
 - [Dermorphin](https://dchemi.com/peptides/dermorphin): DP · from $24.62/kit · 3 pack sizes
+- [Dihexa](https://dchemi.com/peptides/dihexa): DHX · from $140.24/kit · 7 pack sizes
 - [DSIP (Delta Sleep-Inducing Peptide)](https://dchemi.com/peptides/dsip-delta-sleep-inducing-peptide): DS · from $24.86/kit · 3 pack sizes
 - [Epitalon (Epithalon)](https://dchemi.com/peptides/epitalon-epithalon): ET · from $38.48/kit · 2 pack sizes
 - [Erythropoietin (EPO)](https://dchemi.com/peptides/erythropoietin-epo): EPO · from $54.46/kit · 1 pack sizes
@@ -135,6 +136,7 @@
 - [Pinealon](https://dchemi.com/peptides/pinealon): PIN · from $33.14/kit · 3 pack sizes
 - [Prostamax](https://dchemi.com/peptides/prostamax): KEDP · from $153.90/kit · 1 pack sizes
 - [Relaxation PM](https://dchemi.com/peptides/relaxation-pm): RP · from $88.40/kit · 1 pack sizes
+- [RG3 (Ginsenoside Rg3)](https://dchemi.com/peptides/rg3): RG3 · from $130.04/kit · 4 pack sizes
 - [Selank](https://dchemi.com/peptides/selank): SK · from $32.56/kit · 2 pack sizes
 - [Semax](https://dchemi.com/peptides/semax): SX · from $31.96/kit · 2 pack sizes
 - [SS-31 (Elamipretide)](https://dchemi.com/peptides/ss-31-elamipretide): 2S · from $40.50/kit · 3 pack sizes
