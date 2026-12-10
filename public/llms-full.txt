@@ -4550,6 +4550,16 @@ A: Vitamin D2 Injection is stocked in 1 pack size (1 mL), 6 vials per kit, MOQ 1
 
 ## PepPedia — research notes
 
+- Qualifying Cold-Chain Packaging for Peptide Shipments — https://dchemi.com/peppedia/coldchainpackagingqualification
+  How to qualify an insulated shipper: thermal profiles, phase-change panels, payload mapping, acceptance.
+- Data Integrity in a Small Peptide QC Lab: What to Record and Why — https://dchemi.com/peppedia/dataintegritypeptideqc
+  The records that make a peptide result defensible: raw data, audit trail, integration settings, attribution.
+- Out-of-Specification Results in Peptide QC: A Workable Investigation — https://dchemi.com/peppedia/oosinvestigationpeptide
+  How to investigate an OOS peptide result: phase one lab check, phase two hypothesis testing, and the report.
+- Designing a Cell-Based Potency Assay for Research Peptides — https://dchemi.com/peppedia/potencyassaydesign
+  How to build a peptide potency assay that reproduces: reference standard, curve fitting, controls and reporting.
+- Retention Samples and a Stability Programme That Fits a Small Lab — https://dchemi.com/peppedia/retentionsamplesstability
+  How many samples to retain, for how long, where to store them, and how to run a stability programme without QA.
 - Briefing a Contract Lab: Scoping Peptide Testing Properly — https://dchemi.com/peppedia/contractlabbriefpeptide
   How to write a peptide testing brief a contract lab can quote and deliver: scope, methods, criteria, reporting.
 - The Lyophilisation Cycle: What a Peptide Buyer Should Ask — https://dchemi.com/peppedia/lyophilisationcyclebuyers
