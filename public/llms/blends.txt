@@ -2,7 +2,7 @@
 
 > For Research, Laboratory, and Analytical Use Only. Not for Human or Veterinary Use.
 
-Source: https://dchemi.com · generated 2026-12-09 · currency USD · unit Kit (10 vials)
+Source: https://dchemi.com · generated 2026-12-10 · currency USD · unit Kit (10 vials)
 Products in this category: 9
 Index: https://dchemi.com/llms.txt · Full dataset: https://dchemi.com/llms-full.txt
 
@@ -25,7 +25,7 @@ Index: https://dchemi.com/llms.txt · Full dataset: https://dchemi.com/llms-full
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $84.82 – $293.32 per kit (USD)
-- Last reviewed: 2026-12-09
+- Last reviewed: 2026-12-10
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -63,7 +63,7 @@ A: BPC-157 + TB-500 Blend is stocked in 3 pack sizes (10 mg, 20 mg, 30 mg), 10 v
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $65.76 – $200.56 per kit (USD)
-- Last reviewed: 2026-12-09
+- Last reviewed: 2026-12-10
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -101,7 +101,7 @@ A: CagriSema (Cagrilintide + Semaglutide) is stocked in 3 pack sizes (5 mg, 10 m
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $78.14 – $420.00 per kit (USD)
-- Last reviewed: 2026-12-09
+- Last reviewed: 2026-12-10
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -138,7 +138,7 @@ A: CJC-1295 (No DAC) + Ipamorelin Blend is stocked in 2 pack sizes (10 mg, 20 mg
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $167.86 – $197.48 per kit (USD)
-- Last reviewed: 2026-12-09
+- Last reviewed: 2026-12-10
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -174,7 +174,7 @@ A: GLOW Blend (BPC-157 + GHK-Cu + TB-500) is stocked in 1 pack size (70 mg), 10 
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $248.60 – $292.48 per kit (USD)
-- Last reviewed: 2026-12-09
+- Last reviewed: 2026-12-10
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -210,7 +210,7 @@ A: KLOW Blend (BPC-157 + GHK-Cu + TB-500 + KPV) is stocked in 1 pack size (80 mg
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $391.00 – $460.00 per kit (USD)
-- Last reviewed: 2026-12-09
+- Last reviewed: 2026-12-10
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -246,7 +246,7 @@ A: Retatrutide + Cagrilintide Blend (20 mg + 5 mg) is stocked in 1 pack size (25
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $205.98 – $242.34 per kit (USD)
-- Last reviewed: 2026-12-09
+- Last reviewed: 2026-12-10
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -282,7 +282,7 @@ A: Retatrutide + Tirzepatide Blend (20 mg + 40 mg) is stocked in 1 pack size (60
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $88.40 – $104.00 per kit (USD)
-- Last reviewed: 2026-12-09
+- Last reviewed: 2026-12-10
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |
@@ -318,7 +318,7 @@ A: Super Human Blend is stocked in 1 pack size (10 mL), 10 vials per kit, MOQ 1 
 - Pack size: 10 vials per kit
 - Price unit: USD per kit of 10 vials
 - Price range: $63.92 – $216.86 per kit (USD)
-- Last reviewed: 2026-12-09
+- Last reviewed: 2026-12-10
 
 | Pack size | Per kit (USD) | 1–9 kits | 10–49 kits | 50+ kits |
 | --- | --- | --- | --- | --- |

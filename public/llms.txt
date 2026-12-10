@@ -20,7 +20,7 @@
 - Quality: RP-HPLC purity ≥99.0%, ESI-MS identity, lot-specific COA per batch
 - Storage: lyophilized powder at -20 °C; solutions at 2–8 °C
 - Ordering: email info@dchemi.com or WhatsApp +86 15725127839 (RFQ, no checkout)
-- Generated: 2026-12-09 · every dataset page carries its own `Last reviewed` date
+- Generated: 2026-12-10 · every dataset page carries its own `Last reviewed` date
 
 ## Category datasets
 
@@ -178,6 +178,11 @@
 
 ## PepPedia — research notes & analytics
 
+- [Briefing a Contract Lab: Scoping Peptide Testing Properly](https://dchemi.com/peppedia/contractlabbriefpeptide): How to write a peptide testing brief a contract lab can quote and deliver: scope, methods, criteria, reporting.
+- [The Lyophilisation Cycle: What a Peptide Buyer Should Ask](https://dchemi.com/peppedia/lyophilisationcyclebuyers): What a freeze-drying cycle does to a peptide, which parameters shape the cake, and what to ask before buying.
+- [Validating an In-House HPLC Method for Peptide Release](https://dchemi.com/peppedia/methodvalidationpeptidehplc): Accuracy, precision, linearity and specificity for a peptide HPLC method, and the minimum validation worth doing.
+- [Reconstituted Peptide Solutions: How Long They Really Last](https://dchemi.com/peppedia/reconstitutedsolutionholdtimes): Hold times for reconstituted peptides, the degradation routes that limit them, and when a preservative is worth it.
+- [Residual Solvents in Research Peptides: Limits and Testing](https://dchemi.com/peppedia/residualsolventspeptides): Which solvents remain after peptide synthesis and purification, what the limits are, and how to read a GC result.
 - [Accelerated Stability Testing for Research Peptides](https://dchemi.com/peppedia/acceleratedstabilitypeptides): A four-week accelerated stability study for peptides: time points, forced degradation and Arrhenius limits.
 - [Incoming QC for Research Peptide Lots: A Lab Protocol](https://dchemi.com/peppedia/incomingqcpeptidelots): How to run incoming QC on peptide lots: RP-HPLC at 214 nm, ESI-MS identity, water content and pass/fail criteria.
 - [Aggregation in Peptide Solutions: Detect It Before It Ruins a Run](https://dchemi.com/peppedia/peptideaggregationdetection): Why peptide solutions aggregate, how to detect it with SEC, DLS and dye binding, and the handling that prevents it.
