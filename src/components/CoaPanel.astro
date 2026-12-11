@@ -1,4 +1,6 @@
 ---
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
 /**
  * CoaPanel — structured certificate-of-analysis preview (specimen).
  * Illustrative only: specification limits, a sample lot format and a simulated chromatogram,
@@ -72,6 +74,10 @@ const rows = [
   { k: 'Storage', v: p.coa.storage, mono: false },
   { k: 'Retention time (illustrative)', v: `${retention} min · theoretical ${theoretical} min`, mono: true },
 ];
+
+/* Specification sheet: served for every product that has one. */
+const specSheet = `/documents/specifications/${p.slug}-specification-sheet.pdf`;
+const hasSpecSheet = existsSync(join(process.cwd(), 'public', 'documents', 'specifications', `${p.slug}-specification-sheet.pdf`));
 
 const mailSubject = `COA request — ${p.name} [${p.shortCode}]`;
 const mailBody = `Hello Abel,%0D%0A%0D%0APlease send the batch-specific COA (PDF) for:%0D%0AProduct: ${encodeURIComponent(
@@ -162,7 +168,13 @@ const waHref = `${SITE.whatsapp}?text=${encodeURIComponent(
         </a>
       ) : (
         <div class="flex flex-wrap gap-2">
-          <a href={mailHref} class="btn-primary btn-sm">Request COA</a>
+          {hasSpecSheet ? (
+            <a href={specSheet} class="btn-primary btn-sm" download title="Open the specification sheet (PDF)">
+              Request COA
+            </a>
+          ) : (
+            <a href={mailHref} class="btn-primary btn-sm">Request COA</a>
+          )}
           <a href={waHref} target="_blank" rel="noopener" class="btn-secondary btn-sm">WhatsApp</a>
         </div>
       )
