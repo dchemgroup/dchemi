@@ -1,12 +1,13 @@
 ---
 title: 'Normalising Peptide Quotes: Price per Milligram'
-description: 'Two suppliers quoting the same peptide rarely mean the same thing. The only comparable figure is cost per milligram of net peptide, after strength, salt form, water content and freight are aligned.'
+description: 'Why $/kit cannot be compared across strengths, and how salt, water and freight change cost per milligram.'
 seoTitle: 'Peptide Quotes: Price per Milligram — PepPedia'
-seoDescription: 'Why $/kit cannot be compared across strengths, how salt form and water content distort $/mg, and the tier-break arithmetic that decides a bulk order.'
+seoDescription: 'Why $/kit cannot be compared across strengths, and how salt, water and freight change cost per milligram.'
 category: sourcing
 tags: ['pricing', 'cost per mg', 'tier pricing', 'procurement', 'kit']
 publishedAt: 2026-12-04
-readingMinutes: 7
+updatedAt: 2026-12-12
+readingMinutes: 9
 relatedPeptides: ['semaglutide', 'bpc-157', 'ipamorelin', 'nad-plus', 'ghk-cu']
 faqs:
   - q: 'Why is a price per kit not comparable between suppliers?'
@@ -17,6 +18,10 @@ faqs:
     a: 'Almost always, and often by a wide margin, because packaging and handling are a fixed cost per vial. The trade-off is that a larger vial opened repeatedly carries more handling risk.'
   - q: 'When does a bulk order actually save money?'
     a: 'When the tier discount exceeds the storage and handling cost of holding the stock. The 10–49 and 50+ bands are typically worth several percent, which is easy to lose again on a lot that degrades in storage.'
+  - q: 'Is the strength ladder always monotonic?'
+    a: 'No. In this catalogue semaglutide 20 mg is $0.36 per mg while the 30 mg is $0.43, so the larger vial is worse on unit cost. Always compute per milligram rather than assuming the next size up is cheaper.'
+  - q: 'Should freight be in the per-milligram figure?'
+    a: 'Yes, if you are comparing quotes on different Incoterms. Under DDP freight is already inside the price; under EXW it is not. Adding it before dividing is what makes two quotes comparable.'
 references:
   - text: "ISO 9001:2015, Quality management systems — Requirements"
     url: "https://www.iso.org/standard/62085.html"
@@ -28,7 +33,9 @@ Two quotations for "5 mg BPC-157" can differ by 30% and still both be honest, be
 
 ## The kit is not a unit of quantity
 
-Every catalogue kit holds **ten vials**. What those vials contain depends on the strength:
+Every catalogue kit holds ten vials, and the vials are identical in size whatever the strength. What changes is the mass inside them, so a per-kit comparison measures packaging and shipping rather than peptide. The same box can hold 20 mg or 100 mg.
+
+**Direct answer.** A kit is ten vials, and the vials are the same regardless of strength. The peptide mass per kit varies by a factor of five between the smallest and largest strengths, so a per-kit comparison is a packaging comparison.
 
 | Product | Strength | Kit price (1–9 kits) | Peptide per kit | Cost per mg |
 | --- | --- | --- | --- | --- |
@@ -42,7 +49,9 @@ The 2 mg kit and the 10 mg kit are the same box, the same number of vials, the s
 
 ## Adjustment one: strength
 
-The calculation is one line:
+The calculation is one line, and it should be applied to every row of a quotation before the total is read. The ranking of quotes often flips once strength is normalised, especially when one supplier offers a larger pack and the other does not.
+
+**Direct answer.** Divide the kit price by the total peptide mass in the kit: ten vials multiplied by milligrams per vial. Do it for every line before comparing totals, because the per-kit ranking and the per-milligram ranking are frequently different.
 
 ```
 cost per mg = kit price ÷ (vials per kit × mg per vial)
@@ -52,7 +61,9 @@ Do this for every line in a quotation before reading the total. A quotation that
 
 ## Adjustment two: salt form and water
 
-The first calculation uses the **nominal** weight on the label. The peptide actually in the vial is less than that, by the counter-ion and the residual water.
+The strength calculation uses the nominal weight on the label, and the peptide actually in the vial is less than that by the counter-ion and the residual water. The correction is not a rounding error: it can exceed the tier discount.
+
+**Direct answer.** Subtract the counter-ion and the water. Acetate adds about 59 g/mol per charge and TFA about 113 g/mol, while lyophilised powder holds 2–5 % water routinely, so 10–15 % is a realistic correction for an acetate salt.
 
 - An acetate salt carries roughly 59 g/mol of counter-ion per charge; a trifluoroacetate salt roughly 113 g/mol. For a peptide with several basic residues the difference is material.
 - Lyophilised powder holds 2–5% water routinely. At 5% water, 100 mg of powder contains 95 mg of solids before the counter-ion is even considered.
@@ -62,13 +73,30 @@ If two suppliers quote the same nominal strength but different salt forms, the c
 
 ## Adjustment three: landed cost
 
-Freight, duty and clearance belong in the comparison. Under **DDP** they are already inside the invoiced price; under **EXW** they are not, and a cheap ex-works quote can become the most expensive landed one. Add freight and duty, then divide by the corrected milligram figure.
+Freight, duty and clearance belong in the comparison because they are part of what you paid per milligram. Under DDP they are inside the invoice; under EXW they are not, and a cheap ex-works quote can become the most expensive landed one.
+
+**Direct answer.** Add freight, insurance, duty and brokerage to the goods value, then divide by the corrected peptide mass. Under DDP those are already inside the price; under EXW they are not, so the same number on two quotes can mean different things.
 
 ```
 landed cost per mg = (goods + freight + duty) ÷ net peptide mass
 ```
 
 For small orders the freight term dominates: a 1 kg air shipment spread across two kits can double the effective cost per milligram, while the same shipment spread across twenty kits barely moves it. This is the real argument for consolidating an order, not the tier discount.
+
+## The strength ladder is not always monotonic
+
+Buyers assume the next size up is cheaper per milligram. Usually it is, but not always, and the exceptions are worth checking because they are pure margin if you notice them.
+
+| Semaglutide strength | Kit price | Per mg |
+| --- | ---: | ---: |
+| 2 mg | $25.06 | $1.25 |
+| 5 mg | $35.02 | $0.70 |
+| 10 mg | $47.36 | $0.47 |
+| 20 mg | $72.42 | $0.36 |
+| 30 mg | $128.14 | $0.43 |
+| 50 mg | $124.10 | $0.25 |
+
+The 30 mg kit costs $0.43 per mg while the 20 mg costs $0.36 — the larger vial is worse value. A buyer who orders "the next size up" without the arithmetic pays more per milligram for the privilege.
 
 ## The tier breaks
 
@@ -81,6 +109,22 @@ Catalogue pricing runs in three bands — **1–9, 10–49, 50+ kits** — and t
 | NAD+ 100 mg | $28.56 | $26.28 | $24.28 | ≈ 15% |
 
 Fifteen percent is real money, but it is smaller than the strength effect (2.7×) and smaller than the error from comparing an acetate salt against a TFA salt. **Order of operations: first normalise strength, then salt, then apply the tier.** Negotiating tier before normalising is negotiating the wrong number.
+
+## A worked comparison of two quotes
+
+Suppose supplier A quotes $50.14 for a 10 mg kit of acetate salt at 95 % content, and supplier B quotes $44.00 for a 10 mg kit of TFA salt at 85 % content, both EXW with $60 freight. On the invoice B looks 12 % cheaper; on peptide mass the ranking reverses.
+
+| Line | Supplier A | Supplier B |
+| --- | ---: | ---: |
+| Kit price | $50.14 | $44.00 |
+| Nominal peptide per kit | 100 mg | 100 mg |
+| Content correction | 95 % | 85 % |
+| Net peptide | 95 mg | 85 mg |
+| Freight | $60.00 | $60.00 |
+| Landed total | $110.14 | $104.00 |
+| Landed cost per mg | $1.16 | $1.22 |
+
+B is cheaper by $6 on the invoice and more expensive by $0.06 per milligram of peptide. That is the entire argument for normalising, and it is why the corrected figure belongs in the comparison sheet rather than in a follow-up email.
 
 ## What bulk actually costs
 
