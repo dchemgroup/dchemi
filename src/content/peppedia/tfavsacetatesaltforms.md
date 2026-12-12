@@ -6,7 +6,8 @@ seoDescription: 'TFA vs acetate peptide salts: how the counter-ion changes mass 
 category: chemistry
 tags: ['salt forms', 'TFA', 'acetate', 'counter-ion', 'procurement']
 publishedAt: 2026-12-06
-readingMinutes: 8
+updatedAt: 2026-12-12
+readingMinutes: 9
 relatedPeptides: ['semaglutide', 'bpc-157', 'ghk-cu', 'thymosin-alpha-1']
 faqs:
   - q: 'Does the counter-ion change the peptide sequence?'
@@ -19,6 +20,8 @@ faqs:
     a: 'As an anion content by ion chromatography, usually a percentage of the powder weight, alongside residual TFA by ion chromatography or 19F-NMR.'
   - q: 'Can I request a specific salt on a first order?'
     a: 'Yes, but plan for it. A salt exchange on a catalogue item is a custom step with its own lead time and minimum quantity, and it should be written into the specification rather than agreed verbally.'
+  - q: 'How much mass does the counter-ion add?'
+    a: 'It depends on the number of charged residues. A peptide with four basic residues carries about 236 Da of acetate or about 452 Da of TFA, a difference of roughly 216 Da. On a 3,000 Da peptide that is about 7 percent of the powder mass.'
 references:
   - text: "ICH Q2(R2), Validation of Analytical Procedures (2023)"
     url: "https://www.ich.org/page/quality-guidelines"
@@ -30,6 +33,8 @@ The same peptide sequence can leave a synthesis line as a trifluoroacetate salt,
 
 ## What actually differs between a TFA salt and an acetate salt?
 
+The peptide is the same molecule in both cases; only the small anion paired with the protonated basic residues changes. Because the two anions differ in mass by nearly a factor of two, that pairing decision moves the powder mass, the peptide content and sometimes the assay behaviour.
+
 **Direct answer.** The peptide backbone is identical; only the counter-ion paired with protonated basic residues changes. Trifluoroacetate (CF₃COO⁻, 113.02 g/mol) is heavier and more lipophilic than acetate (CH₃COO⁻, 59.04 g/mol), so a TFA salt carries more counter-ion mass per charged site, shows a lower peptide content for the same purity, and can suppress signal or shift retention in some assays.
 
 Three practical consequences follow.
@@ -38,12 +43,28 @@ Three practical consequences follow.
 2. **Solubility changes.** TFA salts often dissolve more readily in aqueous buffer and are more surface-active; acetate salts can be slower to wet out and are more likely to need a brief vortex.
 3. **Assay interference differs.** TFA absorbs below 220 nm and is a known ion-pairing agent in reversed-phase systems; labs running UV-spectroscopic or certain cell-based readouts frequently specify acetate for that reason alone.
 
+## The arithmetic of the counter-ion mass
+
+The mass difference is not a rounding error, and it can be calculated before the order is placed. Multiply the number of basic residues by the anion mass, add it to the peptide mass, and the peptide fraction of the powder follows.
+
+**Direct answer.** Each protonated basic residue pairs with one anion. Acetate contributes 59.04 Da per site and TFA 113.02 Da, so a peptide with four basic residues carries 236 Da of acetate or 452 Da of TFA — a 216 Da difference on the same sequence.
+
+| Basic residues | Acetate mass | TFA mass | Difference |
+| ---: | ---: | ---: | ---: |
+| 2 | 118 Da | 226 Da | 108 Da |
+| 4 | 236 Da | 452 Da | 216 Da |
+| 6 | 354 Da | 678 Da | 324 Da |
+
+On a 3,000 Da peptide with four basic residues, the acetate salt is 3,236 Da total and the TFA salt 3,452 Da — peptide contents of 92.7 % and 86.9 % respectively, for identical chromatographic purity. That gap is larger than the tier discount on most catalogue items.
+
 ## Which counter-ion should a purchase order specify?
+
+The choice follows the assay, not the catalogue default. TFA is fine where the peptide is an analytical reference and nothing downstream is sensitive to it; acetate is the safer default for cell work, UV spectroscopy and any protocol that names it.
 
 **Direct answer.** Specify TFA when the material is going into analytical work where the certificate's purity is the main comparison and no assay is sensitive to TFA. Specify acetate when the downstream assay is TFA-sensitive, when the peptide will be handled at high concentration, or when a customer's own protocol requires it. Always state the acceptable residual TFA limit either way.
 
 | Criterion | Trifluoroacetate salt | Acetate salt |
-|---|---|---|
+| --- | --- | --- |
 | Typical origin | Default from RP-HPLC purification | Additional ion-exchange step |
 | Counter-ion mass | Higher per charged site | Lower per charged site |
 | Peptide content for same purity | Lower | Higher |
@@ -54,11 +75,22 @@ Three practical consequences follow.
 
 ## How does the counter-ion change the certificate numbers?
 
-The certificate reports purity and content separately, and the counter-ion sits between them. Purity by RP-HPLC at 214 nm measures the proportion of peptide-related peak area; peptide content by elemental nitrogen analysis measures how much of the powder is actually peptide. A TFA salt with 99% chromatographic purity can still sit at 82–86% peptide content because the remaining mass is water plus counter-ion.
+Purity and content are measured by different methods, and the counter-ion sits between them: purity is an area percentage from the chromatogram, while content is a mass balance that includes the anion and the water. That is why a certificate can report 99 % purity and 86 % content on the same lot without contradiction.
+
+**Direct answer.** Purity by RP-HPLC measures peak area; content by elemental analysis measures peptide mass in the powder. The counter-ion is inside the content figure and outside the purity figure, so a TFA salt can be 99 % pure and still hold 82–86 % peptide.
 
 That is why a buyer comparing two quotes should compare peptide content, not only purity. The worked arithmetic — including the water and counter-ion terms — is set out in [Purity vs Content](/peppedia/purityvscontent). For the document itself, see [How to Read a Peptide Certificate of Analysis](/peppedia/readingapeptidecoa).
 
+| Figure | Method | Includes counter-ion? |
+| --- | --- | --- |
+| Purity | RP-HPLC area % | No |
+| Peptide content | Elemental nitrogen / mass balance | Yes |
+| Water | Karl Fischer | Separate term |
+| Counter-ion | Ion chromatography | Reported separately |
+
 ## What should a counter-ion specification contain?
+
+A specification that names the salt but not the residuals leaves the supplier room to ship whichever fraction is on hand. Five lines close that gap, and each one is a number the certificate can be checked against.
 
 **Direct answer.** Four lines: the intended salt form, the maximum residual of the exchange ion, the acceptance range for peptide content, and the water limit. Anything less and the supplier has room to ship whichever fraction is on hand.
 
@@ -73,6 +105,8 @@ A specification block that survives a supplier change:
 
 ## Where the salt form bites in real procurement
 
+The effect of the counter-ion depends on how the peptide is used. Low-concentration assays see adsorption, bulk formulation sees moisture and metal stability, and acidic peptides see a naturally small counter-ion load that makes a low content figure suspicious for a different reason.
+
 **Metabolic peptides.** Compounds such as [Semaglutide](/peptides/semaglutide) are handled at low microgram concentrations in assay buffer, where surface adsorption matters more than salt mass. A TFA salt that adsorbs to plastic can produce a flat standard curve that gets blamed on the peptide.
 
 **Repair and cosmetic peptides.** [BPC-157](/peptides/bpc-157) and [GHK-Cu](/peptides/ghk-cu) are frequently ordered in bulk for formulation work. GHK-Cu is a copper complex rather than a simple salt, so the specification has to name the copper content; acetate exchange on the wrong complex can strip copper and turn a blue powder grey.
@@ -81,32 +115,18 @@ A specification block that survives a supplier change:
 
 ## A short verification checklist for incoming lots
 
+Five checks reconcile the certificate with the purchase order, and the first one is the only one that requires no laboratory work. The rest are arithmetic on numbers the certificate already contains.
+
 1. Read the salt form on the certificate against the purchase order line, not against the previous lot.
 2. Check the residual TFA figure if acetate was specified; "not detected" should be stated with a limit of detection.
 3. Reconcile peptide content, water and counter-ion; ask for the arithmetic if the three do not add up.
 4. Confirm the assay compatibility before committing a study batch, not after.
 5. Archive the certificate against the lot number on the vial label.
 
-## FAQ
-
-**Does the counter-ion change the peptide sequence?**
-No. The sequence is identical. What changes is the small molecule paired with the charged residues, which shifts the net weight of the powder you receive and can shift behaviour in a given buffer.
-
-**Why is trifluoroacetate the default?**
-TFA is the standard ion-pairing agent in reversed-phase purification, so the purified fraction elutes as the TFA salt. Removing it means an additional ion-exchange step, which costs yield and money.
-
-**Is acetate always the better choice for cell work?**
-Not automatically. Acetate is preferred where TFA is known to interfere with a specific assay, but the exchange itself can introduce variability. Ask for the residual TFA figure and decide against your own assay.
-
-**How is the counter-ion reported on a certificate?**
-As an anion content by ion chromatography, usually a percentage of the powder weight, alongside residual TFA by ion chromatography or ¹⁹F-NMR.
-
-**Can I request a specific salt on a first order?**
-Yes, but plan for it. A salt exchange on a catalogue item is a custom step with its own lead time and minimum quantity, and it should be written into the specification rather than agreed verbally.
-
 ## Related reading
 
 - [Purity vs Content](/peppedia/purityvscontent) — why two numbers describe the same vial.
 - [How to Read a Peptide Certificate of Analysis](/peppedia/readingapeptidecoa) — the document that carries the counter-ion figure.
+- [Custom Synthesis](/peppedia/custompeptidesynthesismodifications) — where a salt change is specified.
 
 *All products are supplied for laboratory research use only and are not for human or veterinary diagnostic or therapeutic use.*
