@@ -326,6 +326,7 @@ const products = master.products
       geoSummary: p.geo_fact_summary,
       faqs: (p.faq_pairs || []).map((f) => ({ q: f.question, a: f.answer })),
       coa: coaFor(p),
+      demandRank: p.demand_rank ?? null,
       imageUrl: null,
       coaPdfUrl: null,
     };

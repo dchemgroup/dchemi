@@ -5065,7 +5065,8 @@
         ],
         "nearest_suggestions": [],
         "data_completeness": 0.5
-      }
+      },
+      "demand_rank": 4
     },
     {
       "id": "PP-018",
@@ -5474,7 +5475,8 @@
         ],
         "nearest_suggestions": [],
         "data_completeness": 0.5
-      }
+      },
+      "demand_rank": 12
     },
     {
       "id": "PP-019",
@@ -8213,7 +8215,8 @@
         ],
         "nearest_suggestions": [],
         "data_completeness": 0.5
-      }
+      },
+      "demand_rank": 7
     },
     {
       "id": "PP-029",
@@ -11813,7 +11816,8 @@
         ],
         "nearest_suggestions": [],
         "data_completeness": 0.5
-      }
+      },
+      "demand_rank": 6
     },
     {
       "id": "PP-043",
@@ -17158,7 +17162,8 @@
         ],
         "nearest_suggestions": [],
         "data_completeness": 0.5
-      }
+      },
+      "demand_rank": 9
     },
     {
       "id": "PP-059",
@@ -22035,7 +22040,8 @@
         ],
         "nearest_suggestions": [],
         "data_completeness": 0.5
-      }
+      },
+      "demand_rank": 11
     },
     {
       "id": "PP-077",
@@ -22452,7 +22458,8 @@
         ],
         "nearest_suggestions": [],
         "data_completeness": 0.5
-      }
+      },
+      "demand_rank": 8
     },
     {
       "id": "PP-078",
@@ -26392,7 +26399,8 @@
         ],
         "nearest_suggestions": [],
         "data_completeness": 0.5
-      }
+      },
+      "demand_rank": 3
     },
     {
       "id": "PP-091",
@@ -27783,7 +27791,8 @@
         ],
         "nearest_suggestions": [],
         "data_completeness": 0.5
-      }
+      },
+      "demand_rank": 1
     },
     {
       "id": "PP-095",
@@ -30154,7 +30163,8 @@
         ],
         "nearest_suggestions": [],
         "data_completeness": 0.5
-      }
+      },
+      "demand_rank": 5
     },
     {
       "id": "PP-103",
@@ -31113,7 +31123,8 @@
         ],
         "nearest_suggestions": [],
         "data_completeness": 0.5
-      }
+      },
+      "demand_rank": 10
     },
     {
       "id": "PP-106",
@@ -33515,7 +33526,8 @@
         ],
         "nearest_suggestions": [],
         "data_completeness": 0.5
-      }
+      },
+      "demand_rank": 2
     },
     {
       "id": "PP-111",

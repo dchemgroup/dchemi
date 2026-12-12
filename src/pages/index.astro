@@ -22,19 +22,11 @@ const latestArticles = (await getCollection('peppedia'))
   .sort((a, b) => b.data.publishedAt.getTime() - a.data.publishedAt.getTime())
   .slice(0, 3);
 
-const featuredSlugs = [
-  'retatrutide',
-  'tirzepatide',
-  'semaglutide',
-  'bpc-157',
-  'tb-500-thymosin-beta-4-fragment',
-  'ghk-cu',
-  'nad-plus',
-  'mots-c',
-];
-const featured = featuredSlugs
-  .map((s) => products.find((p) => p.slug === s))
-  .filter(Boolean)
+// Most-requested strip: ordered by the demand rank recorded in the master
+// catalogue (marketplace-listing presence plus category demand), not hand-picked.
+const featured = [...products]
+  .filter((p) => typeof (p as any).demandRank === 'number')
+  .sort((a, b) => (a as any).demandRank - (b as any).demandRank)
   .slice(0, 8) as Peptide[];
 
 const totalSkus = products.reduce((n, p) => n + p.specs.length, 0);
