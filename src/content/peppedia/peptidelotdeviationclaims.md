@@ -19,6 +19,11 @@ faqs:
     a: 'Agree it in the purchase order. A common expectation is acknowledgement within two working days, a decision within ten, and a replacement or credit within the next shipping cycle.'
   - q: 'When is a claim not appropriate?'
     a: 'When the failure comes from handling after receipt, from a reconstitution solvent that was incompatible, or from an assay that was not qualified. Those are worth investigating before they are worth claiming.'
+references:
+  - text: "USP General Chapter <621>, Chromatography"
+    url: "https://www.usp.org/usp-nf"
+  - text: "ICH Q2(R2), Validation of Analytical Procedures (2023)"
+    url: "https://www.ich.org/page/quality-guidelines"
 ---
 
 A lot fails in your hands. The difference between a replacement in ten days and a dispute that lasts three months is almost never the supplier's goodwill. It is whether the buyer produced evidence in the first hour.

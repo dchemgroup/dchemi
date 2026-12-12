@@ -18,6 +18,11 @@ faqs:
     a: "Day 0, 7, 14 and 28 at each temperature is the minimum that shows a trend. Add a day 3 point for molecules with known fast degradation, such as methionine-containing sequences."
   - q: "Do I need to test biological activity?"
     a: "If the study is supporting an assay, yes, at day 0 and at the last time point at minimum. Purity can stay constant while activity falls, particularly when aggregation is the degradation route."
+references:
+  - text: "ICH Q1A(R2), Stability Testing of New Drug Substances and Products (2003)"
+    url: "https://www.ich.org/page/quality-guidelines"
+  - text: "WHO Technical Report Series 961, Annex 2: Guidelines on the international packaging and shipping of vaccines (2005)"
+    url: "https://www.who.int/publications/i/item/WHO-TRS-961"
 ---
 
 Accelerated stability testing answers a narrow question quickly: which degradation routes does this molecule have, and how fast do they run when pushed. It does not, on its own, establish a shelf life. Laboratories that confuse the two end up extrapolating a four-week, 40 °C result into a two-year claim, which is not defensible.

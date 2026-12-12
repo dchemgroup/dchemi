@@ -18,6 +18,11 @@ faqs:
     a: "Yes, normally from a defined minimum order quantity per product. The label must still carry the product name, lot, quantity, storage statement and research-use wording."
   - q: "Does a custom label change the lead time?"
     a: "It does. Artwork approval and a print run typically add one to two weeks. Plan the first order of a new label as a separate step from the material order."
+references:
+  - text: "ISO 9001:2015, Quality management systems — Requirements"
+    url: "https://www.iso.org/standard/62085.html"
+  - text: "ISO/IEC 17025:2017, General requirements for the competence of testing and calibration laboratories"
+    url: "https://www.iso.org/standard/66912.html"
 ---
 
 Vial size looks like a pricing question and is really a utilization question. The cost per milligram falls as the pack gets bigger, but the cost per usable experiment depends on how much of the material you open before its re-test date, how precisely you can weigh it, and how much time you spend repackaging.

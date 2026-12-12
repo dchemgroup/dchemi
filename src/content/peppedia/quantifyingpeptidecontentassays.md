@@ -19,6 +19,11 @@ faqs:
     a: 'Elemental analysis is the common convention for lyophilised peptides. A280 is useful in solution and for stability trends, but it needs a known extinction coefficient.'
   - q: 'Do the methods disagree?'
     a: 'They can, and that is informative. A large gap between nitrogen-based content and a gravimetric fill usually points to water or counter-ion load rather than to a weighing error.'
+references:
+  - text: "USP General Chapter <621>, Chromatography"
+    url: "https://www.usp.org/usp-nf"
+  - text: "ICH Q2(R2), Validation of Analytical Procedures (2023)"
+    url: "https://www.ich.org/page/quality-guidelines"
 ---
 
 Purity and content are different numbers, and confusing them is the most common quantitative mistake in peptide procurement. Purity says what fraction of the peptide-related material is the target sequence. Content says how much of the powder is peptide at all. Only the second one tells you how much material you actually have.

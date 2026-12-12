@@ -20,6 +20,24 @@ const peppedia = defineCollection({
     readingMinutes: z.number().default(6),
     featured: z.boolean().default(false),
     relatedPeptides: z.array(z.string()).default([]),
+    /** Named authorship and review, shown as a byline and emitted as Person schema. */
+    author: z.string().default('Zhai Yunqian'),
+    reviewer: z.string().default('Zhang Qi'),
+    authorRole: z.string().default('Technical Editor, Peptide Chemistry'),
+    reviewerRole: z.string().default('Reviewer, Analytical Chemistry'),
+    /** Verifiable sources rendered as a References section. */
+    references: z
+      .array(z.object({ text: z.string(), url: z.string().optional() }))
+      .default([]),
+    /** Named authorship and review, shown as a byline and emitted as Person schema. */
+    author: z.string().default('Zhai Yunqian'),
+    reviewer: z.string().default('Zhang Qi'),
+    authorRole: z.string().default('Technical Editor, Peptide Chemistry'),
+    reviewerRole: z.string().default('Reviewer, Analytical Chemistry'),
+    /** Verifiable sources rendered as a References section. */
+    references: z
+      .array(z.object({ text: z.string(), url: z.string().optional() }))
+      .default([]),
     faqs: z
       .array(z.object({ q: z.string(), a: z.string() }))
       .default([]),

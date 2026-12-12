@@ -17,6 +17,11 @@ faqs:
     a: 'Four things: outer carton integrity, whether any cold packs are still cold, the tamper seal on the kit, and that the lot number on each vial matches the certificate in the box. Note any damage with the carrier before signing.'
   - q: 'What happens if a shipment arrives damaged?'
     a: 'Report it within seven days with photographs of the carton, the packing list and the affected vials, plus the lot number. The remedy is a reshipment of the affected quantity, not a refund.'
+references:
+  - text: "ICH Q1A(R2), Stability Testing of New Drug Substances and Products (2003)"
+    url: "https://www.ich.org/page/quality-guidelines"
+  - text: "WHO Technical Report Series 961, Annex 2: Guidelines on the international packaging and shipping of vaccines (2005)"
+    url: "https://www.who.int/publications/i/item/WHO-TRS-961"
 ---
 
 Most peptide shipments are damaged by handling, not by transit time. A lyophilised kit survives a week in an air-freight network; it does not survive a courier van at 45 °C over a weekend, a carton opened with a box cutter, or a customs hold where nobody supplies the end-use statement. The purchasing decision that prevents this is made before the order, not after the delivery.

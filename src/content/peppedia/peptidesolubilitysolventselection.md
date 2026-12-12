@@ -19,6 +19,13 @@ faqs:
     a: 'Adding the full volume of solvent at once and vortexing hard. Dribbling solvent onto the cake and allowing time without shear dissolves more peptide with less aggregation.'
   - q: 'Should I filter a peptide solution before use?'
     a: 'Filter only if particles are visible or the assay requires it. Peptides adsorb to many membrane materials, and a 0.22 micron filter can remove a meaningful fraction of a dilute solution.'
+references:
+  - text: "ICH Q3C(R8), Impurities: Guideline for Residual Solvents (2021)"
+    url: "https://www.ich.org/page/quality-guidelines"
+  - text: "ICH Q2(R2), Validation of Analytical Procedures (2023)"
+    url: "https://www.ich.org/page/quality-guidelines"
+  - text: "ISO/IEC 17025:2017, General requirements for the competence of testing and calibration laboratories"
+    url: "https://www.iso.org/standard/66912.html"
 ---
 
 Solubility problems are rarely about the peptide being insoluble. They are about the concentration the assay needs, the ionic strength of the buffer it goes into, and how the powder was first wetted. The solvent decision sits at the front of that chain, and getting it wrong shows up later as a flat curve or a precipitate nobody can explain.

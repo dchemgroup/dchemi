@@ -15,6 +15,15 @@ faqs:
     a: 'The complex is conventionally described as 1:1, with Cu(II) bound through the N-terminal amine and the histidine imidazole. In practice, batch certificates should state the measured copper content rather than assume stoichiometry.'
   - q: 'Can copper peptides be combined with vitamin C or strong chelators?'
     a: 'Not in the same phase without compatibility testing. Ascorbic acid reduces Cu(II) and chelators strip the metal, both of which change the complex. Sequential application or separate phases are the usual formulation strategies.'
+references:
+  - text: "Pickart L, Margolina A. Regenerative and Protective Actions of the GHK-Cu Peptide. Int J Mol Sci. 2018;19(7):1987"
+    url: "https://doi.org/10.3390/ijms19071987"
+  - text: "Lintner K, Peschard O. Biologically active peptides: from a laboratory bench curiosity to a functional skin care product. Int J Cosmet Sci. 2000;22(3):207"
+    url: "https://doi.org/10.1046/j.1467-2494.2000.00010.x"
+  - text: "Robinson LR, et al. Topical palmitoyl pentapeptide provides improvement in photoaged human facial skin. Int J Cosmet Sci. 2005;27(3):155"
+    url: "https://doi.org/10.1111/j.1467-2494.2005.00261.x"
+  - text: "Blanes-Mira C, et al. A synthetic hexapeptide (Argireline) with antiwrinkle activity. Int J Cosmet Sci. 2002;24(5):303"
+    url: "https://doi.org/10.1046/j.1467-2494.2002.00153.x"
 ---
 
 Copper peptides occupy a niche between peptide chemistry and inorganic coordination chemistry. They are sold as cosmetic raw materials and research reagents, and their analytical profile is unusual: the interesting part is not only the peptide, but the metal bound to it.

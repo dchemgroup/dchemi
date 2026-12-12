@@ -19,6 +19,11 @@ faqs:
     a: 'Compare purity by the same method, peptide content, counter-ion, water and the certificate structure — not the headline purity number alone.'
   - q: 'Are these compounds supplied for clinical use?'
     a: 'No. Everything in the catalogue is supplied for laboratory research use only and is not for human or veterinary diagnostic or therapeutic use.'
+references:
+  - text: "ISO 9001:2015, Quality management systems — Requirements"
+    url: "https://www.iso.org/standard/62085.html"
+  - text: "ISO/IEC 17025:2017, General requirements for the competence of testing and calibration laboratories"
+    url: "https://www.iso.org/standard/66912.html"
 ---
 
 The metabolic category has moved from single-receptor analogues to peptides engineered to engage two or three receptors at once. For a research buyer the difference is not pharmacological fashion; it is a set of concrete properties — sequence length, non-natural residues, hydrophobicity, aggregation behaviour — that change how the material is weighed, dissolved, stored and specified.

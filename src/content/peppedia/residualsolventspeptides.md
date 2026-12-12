@@ -18,6 +18,13 @@ faqs:
     a: "Headspace gas chromatography with a flame-ionisation or mass-spectrometric detector, calibrated against solvent standards in a matrix that matches the sample."
   - q: "Does a passing solvent result mean the peptide is clean?"
     a: "No. It means the solvents tested were below their limits. It says nothing about counter-ion content, water or the impurity profile."
+references:
+  - text: "ICH Q3C(R8), Impurities: Guideline for Residual Solvents (2021)"
+    url: "https://www.ich.org/page/quality-guidelines"
+  - text: "ISO 9001:2015, Quality management systems — Requirements"
+    url: "https://www.iso.org/standard/62085.html"
+  - text: "ISO/IEC 17025:2017, General requirements for the competence of testing and calibration laboratories"
+    url: "https://www.iso.org/standard/66912.html"
 ---
 
 Residual solvents are the least discussed and most frequently overlooked part of a peptide certificate. Buyers read purity, check the mass, glance at water, and skip the gas chromatography line — if there is one. Yet the solvents left over from synthesis and purification are the impurities most likely to be present at tenths of a percent, and the ones most likely to be missing from a certificate entirely.

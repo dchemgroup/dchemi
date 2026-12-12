@@ -1,0 +1,180 @@
+================================================================================================
+                          多肽主数据库构建报告 / MASTER PEPTIDE DB BUILD REPORT                           
+================================================================================================
+  构建时间 built_at             : 2026-11-25T14:20:18+08:00
+  生成器 generator             : build_master_db.py v1.0.0 (schema 2026.11)
+  输出目录 out_dir              : C:\Users\panli\Documents\deepseek-harness\default-workspace\master_db
+
+【1】规模 / SCALE
+  原始产品名 raw names           : 209
+  报价明细行 quote rows          : 1847
+  审定产品 curated              : 119  （《多肽产品名称与简称.xlsx》）
+  可上站产品 products            : 119  (publishable)
+  草稿产品 drafts               : 3  (隔离，禁止建站)
+  SKU (产品×规格)               : 266  （含草稿 270）
+  SKU 去重合并                  : 14 组（汇总表 284 行 → 同产品同规格多写法合并）
+  阶梯价档 tiers                : 798  (DERIVED，需商务复核)
+  站点分桶 buckets              : bioregulator=42, glp1_metabolic=16, solvent_ancillary=15, cosmetic_antiaging=14, repair_recovery=13, gh_secretagogue=10, blend=9
+
+【2】拼写与命名修正 / STANDARDIZATION (27 条规则)
+  · 'Cerbroysin'                                     -> 'Cerebrolysin'
+                                                          原因: 品牌名拼写
+  · 'Kisspetin-10'                                   -> 'Kisspeptin-10'
+                                                          原因: 缺失字母 p
+  · 'Triptorelln Acetate'                            -> 'Triptorelin Acetate'
+                                                          原因: l/n 混淆
+  · 'Trizepatide'                                    -> 'Tirzepatide'
+                                                          原因: i/r 顺序错
+  · 'CJC 1295(without DAC)out'                       -> 'CJC-1295 (Without DAC)'
+                                                          原因: 尾部冗余 out + 连字符
+  · 'Healthy Hair akin nails Blend'                  -> 'Healthy Hair Skin & Nails Blend'
+                                                          原因: akin→Skin、& 符号
+  · 'Asetic acid water 0.6%'                         -> 'Acetic Acid Water 0.6%'
+                                                          原因: Asetic→Acetic
+  · 'Demorphin'                                      -> 'Dermorphin'
+                                                          原因: 缺 r
+  · 'GHRP-6 Acctate'                                 -> 'GHRP-6 Acetate'
+                                                          原因: Acctate→Acetate
+  · 'FOX04 -DRI'                                     -> 'FOXO4-DRI'
+                                                          原因: 0/O 混淆 + 空格
+  · 'FST 344'                                        -> 'Follistatin (FST-344)'
+                                                          原因: 商品名/片段号混写
+  · 'LYSINE-PROLINE-VALINE'                          -> 'KPV'
+                                                          原因: 三字母全称应写 KPV
+  · 'Nad+'                                           -> 'NAD+'
+                                                          原因: 大小写
+  · 'SS·31'                                          -> 'SS-31 (Elamipretide)'
+                                                          原因: 中点号→连字符
+  · 'Snap8'                                          -> 'SNAP-8'
+                                                          原因: 大小写 + 连字符
+  · 'TB500'                                          -> 'TB-500 (Thymosin Beta-4 Fragment)'
+                                                          原因: 缺连字符
+  · 'BPC 157'                                        -> 'BPC-157'
+                                                          原因: 缺连字符
+  · 'MOTS-c (Human)'                                 -> 'MOTS-c'
+                                                          原因: (Human) 冗余
+  · 'MK677'                                          -> 'MK-677 (Ibutamoren)'
+                                                          原因: 缺连字符
+  · 'LL37'                                           -> 'LL-37'
+                                                          原因: 缺连字符
+  · 'BPC 5mg+TB5mg'                                  -> 'BPC-157 + TB-500 Blend'
+                                                          原因: 复配写法归一
+  · 'BPC 15mg+TB15mg'                                -> 'BPC-157 + TB-500 Blend'
+                                                          原因: 复配写法归一
+  · 'Glutathione(brand)'                             -> 'Glutathione'
+                                                          原因: (brand) 冗余
+  · 'L-carnitine 600mg L-carnitine 1200mg 左旋肉碱'      -> 'L-Carnitine'
+                                                          原因: 中文/重复规格串入名称
+  · 'Retatrutide 20mg + Trizepatide 40mg (10ml)'     -> 'Retatrutide + Tirzepatide Blend (20 mg + 40 mg)'
+                                                          原因: 复配项内嵌拼写错误
+  · 'SLUPP-322'                                      -> 'SLU-PP-322'
+                                                          原因: SMILES 命名残缺
+  · 'Follistatin-334'                                -> 'Follistatin (FST-344)'
+                                                          原因: 334→344
+  实际命中 27/27 条修正规则
+
+【3】CAS 校验 / CAS CHECKSUM
+  VALID                     : 0
+  INVALID_CHECKSUM          : 0
+  INVALID_FORMAT            : 0
+  MISSING（源表无 CAS 列）        : 122
+  算法自检 / self-test:
+    7732-18-5    checksum=PASS  ✓ 符合预期
+    64-19-7      checksum=PASS  ✓ 符合预期
+    50-00-0      checksum=PASS  ✓ 符合预期
+    1234-56-7    checksum=FAIL  ✓ 符合预期
+  ⚠ 结论：源工作簿只含名称/规格/价格，无 CAS、序列、分子量、纯度、COA 列，
+    因此 100% 产品为 MISSING。已输出 chemistry_reference.template.csv（122 行，含草稿），
+    填入后放回 reference/chemistry_reference.csv 重跑即可自动校验并合并。
+
+【4】唯一性 / UNIQUENESS
+  slug 总数 / 去重后             : 119 / 119  ✓
+  short_code 总数 / 去重后       : 119 / 119  ✓
+  slug 格式非法                 : 0 ✓
+
+【5】缺失字段 / MISSING FIELDS（按产品计）
+  cas 缺失                    : 119 / 119
+  sequence 缺失               : 119 / 119
+  purity 未取证 (supplier catalog default): 100
+  coa_url 缺失                : 119 / 119
+
+【6】规格异常 / SPEC ANOMALIES
+  · MISSING_VIAL_COUNT               6 个 SKU
+  · COMPOSITE_SPEC                   5 个 SKU
+  · UPPERCASE_UNIT                   4 个 SKU
+  · VOLUME_CONCENTRATION             4 个 SKU
+  · SUSPECT_VIAL_COUNT               2 个 SKU
+  · DUPLICATE_VIAL_TOKEN             1 个 SKU
+  · PER_VOLUME                       1 个 SKU
+    - P21 (P021): 10mg*41vials （装箱数疑似打串，请核对）
+    - Pancragen: 20mg*116vials （装箱数疑似打串，请核对）
+
+【7】价格一致性 / PRICE CROSS-CHECK
+  汇总行参与比对                   : 284 组
+  区间越界（上游分组差异）              : 6  （已在本库按分子拆分纠正）
+  无有效价格 SKU                 : 0
+    · 上游分组差异 [CJC-1295 (With DAC) 2mg*10vials min]: 汇总表 65.0 不在明细区间 [230.0, 305.0]
+    · 上游分组差异 [CJC-1295 (With DAC) 5mg*10vials min]: 汇总表 120.0 不在明细区间 [480.0, 1593.96]
+    · 上游分组差异 [Melanotan I 10mg*10vials min]: 汇总表 90.0 不在明细区间 [160.59, 210.0]
+    · 上游分组差异 [SLU-PP-332 10mg*10vials min]: 汇总表 380.0 不在明细区间 [490.0, 703.64]
+    · 上游分组差异 [SLU-PP-332 5mg*10vials min]: 汇总表 220.0 不在明细区间 [280.0, 373.36]
+    · 上游分组差异 [Vitamin B6 Injection 2ml:0.1g*10vials mid]: 汇总表 125.65 不在明细区间 [107.7, 107.7]
+
+【8】同物异名 / DUPLICATE CANDIDATES（未自动合并，建议每站只保留 1 条 canonical）
+  · [adipotide             ] AP   Adipotide (FTPP)                       ->  /products/adipotide-ftpp
+  · [bacteriostatic_water  ] WA   Bacteriostatic Water                   ->  /products/bacteriostatic-water
+  · [bacteriostatic_water  ] BW   Bacteriostatic Water                   ->  /products/bacteriostatic-water-bw
+  · [adipotide             ] FTPP FTPP (Adipotide)                       ->  /products/ftpp-adipotide
+  · [gonadorelin           ] GND  Gonadorelin                            ->  /products/gonadorelin
+  · [gonadorelin           ] GN   Gonadorelin Acetate                    ->  /products/gonadorelin-acetate
+  · [vitamin_b12           ] B12  Vitamin B12                            ->  /products/vitamin-b12
+  · [vitamin_b12           ] VB12 Vitamin B12 Injection                  ->  /products/vitamin-b12-injection
+
+【9】草稿隔离区 / DRAFTS (3 个，不参与任何站点构建)
+  · DR-001  Melanotan I / II (bundled listing)
+      slug=melanotan-i-ii-bundled-listing  blockers=['MISSING_SHORT_CODE', 'DRAFT_UNMAPPED']
+      近似候选: Melanotan II (MT-2) (score 0.524)
+      近似候选: Melanotan I (score 0.476)
+      备注: 歧义名：分销商一行同时写 Melanotan I 与 II，价格 90 CNY 无法判定归属，需人工拆分。
+  · DR-002  SLU-PP-322
+      slug=slu-pp-322  blockers=['MISSING_SHORT_CODE', 'DRAFT_UNMAPPED']
+      近似候选: SLU-PP-332 (score 0.875)
+      近似候选: SNAP-8 (score 0.25)
+      备注: 审定简称表漏登：源表有 SLU-PP-322（5mg 220 CNY / 10mg 380 CNY），与 SLU332 不是同一分子。
+  · DR-003  Vitamin B1 Injection
+      slug=vitamin-b1-injection  blockers=['MISSING_SHORT_CODE', 'DRAFT_UNMAPPED']
+      近似候选: Vitamin B12 Injection (score 0.947)
+      近似候选: Vitamin B6 Injection (score 0.944)
+      备注: 审定简称表漏登：HUAQI 目录有 Vitamin B1 Injection（2ML:0.1G*10）。
+
+【10】合规扫描 / COMPLIANCE
+  禁用词命中                     : 0  ✓
+  RESEARCH USE ONLY 覆盖      : 122 / 122
+
+【11】GEO 摘要质量 / GEO QUALITY
+  字数区间 min / median / max   : 68 / 75 / 83  (目标 60-90)
+  FAQ 条数                    : 366  (每产品 3 条)
+  slug 违规                   : 0
+
+【12】产出文件 / ARTIFACTS
+  JSON 主库                   : C:\Users\panli\Documents\deepseek-harness\default-workspace\master_db\master_peptides.json  (1244.5 KB)
+  审计宽表 CSV                  : C:\Users\panli\Documents\deepseek-harness\default-workspace\master_db\master_peptides_audit.csv  (92.6 KB)
+  复核清单 CSV                  : C:\Users\panli\Documents\deepseek-harness\default-workspace\master_db\master_peptides_review.csv  (14.8 KB)
+  化学字段模板                    : C:\Users\panli\Documents\deepseek-harness\default-workspace\master_db\chemistry_reference.template.csv  (4.4 KB)
+  审计表数据行                    : 270
+
+【!】WARNINGS (7)
+  ! 未映射原始名 3 个，已建为 draft 产品（publishable=false）待人工裁决
+  ! 上游分组差异 [CJC-1295 (With DAC) 2mg*10vials min]: 汇总表 65.0 不在明细区间 [230.0, 305.0]
+  ! 上游分组差异 [CJC-1295 (With DAC) 5mg*10vials min]: 汇总表 120.0 不在明细区间 [480.0, 1593.96]
+  ! 上游分组差异 [Melanotan I 10mg*10vials min]: 汇总表 90.0 不在明细区间 [160.59, 210.0]
+  ! 上游分组差异 [SLU-PP-332 10mg*10vials min]: 汇总表 380.0 不在明细区间 [490.0, 703.64]
+  ! 上游分组差异 [SLU-PP-332 5mg*10vials min]: 汇总表 220.0 不在明细区间 [280.0, 373.36]
+  ! 上游分组差异 [Vitamin B6 Injection 2ml:0.1g*10vials mid]: 汇总表 125.65 不在明细区间 [107.7, 107.7]
+
+【结论 / VERDICT】
+  ✓ 结构校验全部通过：slug/简称唯一、价格阶梯有序、合规文本无禁用词。
+  ! 化学字段（CAS/序列/分子量）尚未补录，上站前必须补齐并复核 COA。
+  ! 阶梯价为派生值（源表只有渠道价、无数量档位），上站前必须替换为真实报价。
+  ! 同物异名（Adipotide/FTPP、BAC Water、B12、Gonadorelin）建议每站只保留一条 canonical URL。
+================================================================================================

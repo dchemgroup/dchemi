@@ -19,6 +19,11 @@ faqs:
     a: 'No. A certificate describes the material; a bridge describes its behaviour in your system. Two lots with identical certificates can still differ in an assay.'
   - q: 'What if the new lot fails the bridge?'
     a: 'That is a result, not a formality. Repeat once to exclude a handling error, then record it as a deviation and involve the supplier before consuming more material.'
+references:
+  - text: "USP General Chapter <621>, Chromatography"
+    url: "https://www.usp.org/usp-nf"
+  - text: "ICH Q2(R2), Validation of Analytical Procedures (2023)"
+    url: "https://www.ich.org/page/quality-guidelines"
 ---
 
 A new lot arrives with a certificate that looks identical to the last one. That tells you the material is in specification. It does not tell you the assay will give the same answer, and the difference between those two statements is what a bridging study measures.

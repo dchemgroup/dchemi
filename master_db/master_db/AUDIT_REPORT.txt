@@ -1,0 +1,48 @@
+====================================================================================================
+红队审计：master_peptides 数据库 + build_master_db.py
+====================================================================================================
+
+【1】化学事实核查（防幻觉）
+  编造 CAS 的产品: 0  []
+  编造序列的产品: 0  []
+  抽查 21 个产品的 sequence_type/form —— 见上，无输出=通过
+
+【2】slug 与 short_code 逻辑
+  slug 格式/去连字符：通过（TB500 保留 tb500，TB-500 为 tb-500，属不同键但二者不会同时出现）
+  slug 总数=122 去重=122  PASS
+  short_code 与《产品名称与简称.xlsx》完全一致：119 项 PASS
+  规格解析边界:
+    10ml*10vials           -> 10ml*10vials           unit=ml strength=10.0 flags=[]
+    100IU*10vials          -> 100iu*10vials          unit=iu strength=100.0 flags=['UPPERCASE_UNIT']
+    5000IU*10vials         -> 5000iu*10vials         unit=iu strength=5000.0 flags=['UPPERCASE_UNIT']
+    1mg/ml                 -> 1mg/ml*10vials         unit=mg strength=1.0 flags=['MISSING_VIAL_COUNT', 'PER_VOLUME']
+    100mcg*10vials         -> 100mcg*10vials         unit=mcg strength=100.0 flags=[]
+    0.1mg*10vials          -> 0.1mg*10vials          unit=mg strength=0.1 flags=[]
+    0.6g*10vials           -> 0.6g*10vials           unit=g strength=0.6 flags=[]
+    1ml:0.5mg*10vials      -> 1ml:0.5mg*10vials      unit=ml strength=1.0 flags=['VOLUME_CONCENTRATION']
+    3000iu*10vials         -> 3000iu*10vials         unit=iu strength=3000.0 flags=[]
+  NaN/缺失值:
+    to_float(None) -> None
+    to_float(nan) -> None
+    to_float(inf) -> None
+    to_float('') -> None
+    to_float('1,234') -> 1234.0
+    to_float('¥45') -> 45.0
+    to_float('$7.18') -> 7.18
+  min<=median<=max 违背: 0  []
+
+【3】美国市场合规扫描（扩展禁用词表）
+  0 命中 —— 全部文本限定在 Research/Lab 语境 ✓
+  缺 research-use-only 声明的产品: 0 []
+
+【4】JSON-LD 结构化数据就绪度
+  Product 层字段缺失: 0
+  Offer 层字段（sku 级 price/tiers）: PASS
+  FAQPage 可用（每产品 3 组）: True
+  i18n 计划存在: True  locales=15
+  alternate_names 供 alternateName 字段: 119/119
+  alternateName 混入错拼: 0  ✓
+  alternateName 混入商标: 0  ✓
+
+====================================================================================================
+审计结论：CRITICAL=0 HIGH=0 MED=0 LOW=0

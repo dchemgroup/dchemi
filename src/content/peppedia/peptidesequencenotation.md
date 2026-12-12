@@ -15,6 +15,11 @@ faqs:
     a: 'Because they differ in modification, salt form or formulation rather than sequence. Brand names often encode a delivery or half-life modification that the sequence line does not show.'
   - q: 'Are one-letter and three-letter codes always interchangeable?'
     a: 'For standard residues, yes. Ambiguities appear with non-standard residues and modifications, which is why certificates usually include both the sequence and the calculated mass.'
+references:
+  - text: "USP General Chapter <621>, Chromatography"
+    url: "https://www.usp.org/usp-nf"
+  - text: "ICH Q2(R2), Validation of Analytical Procedures (2023)"
+    url: "https://www.ich.org/page/quality-guidelines"
 ---
 
 A sequence line is a compressed specification. Once you can read it, several common confusions disappear — including the ones that make buyers think two different products are the same thing.

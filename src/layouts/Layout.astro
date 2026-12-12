@@ -101,11 +101,7 @@ const website = {
   alternateName: SITE.alternateName,
   publisher: { '@id': `${SITE.url}/#organization` },
   inLanguage: 'en',
-  potentialAction: {
-    '@type': 'SearchAction',
-    target: { '@type': 'EntryPoint', urlTemplate: `${SITE.url}/products?q={search_term_string}` },
-    'query-input': 'required name=search_term_string',
-  },
+
 };
 
 const allJsonLd = [organization, website, ...structuredData];

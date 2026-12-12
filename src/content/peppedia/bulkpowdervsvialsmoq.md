@@ -19,6 +19,11 @@ faqs:
     a: 'A minimum mass of powder, a minimum number of vials per fill size, and often a setup charge for label artwork and fill verification.'
   - q: 'Is bulk powder more at risk in transit?'
     a: 'It is more exposed per gram, because a single damaged pouch can spoil a large mass. Vials amortise the risk across many small containers.'
+references:
+  - text: "ISO 9001:2015, Quality management systems — Requirements"
+    url: "https://www.iso.org/standard/62085.html"
+  - text: "ISO/IEC 17025:2017, General requirements for the competence of testing and calibration laboratories"
+    url: "https://www.iso.org/standard/66912.html"
 ---
 
 A catalogue buyer chooses a pack size. A distributor chooses a supply model. The two are not the same decision, and the mistake that costs the most is ordering bulk powder on the assumption that it behaves like a large vial — same handling, same documentation, same risk profile.

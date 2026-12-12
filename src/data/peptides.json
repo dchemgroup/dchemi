@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T09:27:48.419Z",
+  "generatedAt": "2026-12-12T05:35:38.369Z",
   "sourceVersion": "1.0.0",
   "currency": "USD",
   "priceUnit": "Kit (10 vials)",
@@ -1158,7 +1158,7 @@
       "sequenceType": "metal_complex",
       "moleculeClass": "metal_complex",
       "form": "lyophilized_powder",
-      "appearance": "White Lyophilized Powder",
+      "appearance": "Blue Lyophilized Powder",
       "purity": "≥99.0% (HPLC)",
       "purityVerified": false,
       "storage": {
@@ -1243,7 +1243,7 @@
       "currency": "USD",
       "priceUnit": "Kit (10 vials)",
       "moqKits": 1,
-      "geoSummary": "AHK-Cu (AU) is a copper-complexed peptide supplied as white lyophilized powder. The catalogue lists 2 pack sizes: 50 mg, 100 mg. The CAS number, full sequence and molecular weight are recorded in the lot-specific certificate of analysis (COA). Purity is stated at ≥99.0% (HPLC) with white lyophilized powder appearance. Each kit contains 10 vials; minimum order quantity is 1 kit. Store the lyophilized powder at -20 °C, protected from light and moisture. For laboratory research use only; not for human or veterinary use.",
+      "geoSummary": "AHK-Cu (AU) is a copper-complexed peptide supplied as blue-green lyophilized powder. The catalogue lists 2 pack sizes: 50 mg, 100 mg. The CAS number, full sequence and molecular weight are recorded in the lot-specific certificate of analysis (COA). Purity is stated at ≥99.0% (HPLC) with blue-green lyophilized powder appearance. Each kit contains 10 vials; minimum order quantity is 1 kit. Store the lyophilized powder at -20 °C, protected from light and moisture. For laboratory research use only; not for human or veterinary use.",
       "faqs": [
         {
           "q": "How is AHK-Cu tested for purity and identity?",
@@ -1263,7 +1263,7 @@
         "lotFormat": "VC-2026-AU-01",
         "lotExample": "VC-2026-AU-0X",
         "method": "RP-HPLC (purity) · ESI-MS (identity)",
-        "appearance": "White Lyophilized Powder",
+        "appearance": "Blue Lyophilized Powder",
         "puritySpec": "≥99.0% (HPLC)",
         "moistureSpec": "≤ 5.0 % (Karl Fischer)",
         "endotoxinSpec": "≤ 5 EU/mg (LAL, where applicable)",
@@ -6443,7 +6443,7 @@
       "currency": "USD",
       "priceUnit": "Kit (10 vials)",
       "moqKits": 1,
-      "geoSummary": "GHK-Cu (CU) is a copper-complexed peptide supplied as white lyophilized powder. The catalogue lists 2 pack sizes: 50 mg, 100 mg. The CAS number, full sequence and molecular weight are recorded in the lot-specific certificate of analysis (COA). Purity is stated at ≥99.0% (HPLC) with white lyophilized powder appearance. Each kit contains 10 vials; minimum order quantity is 1 kit. Store the lyophilized powder at -20 °C, protected from light and moisture. For laboratory research use only; not for human or veterinary use.",
+      "geoSummary": "GHK-Cu (CU) is a copper-complexed peptide supplied as blue-green lyophilized powder. The catalogue lists 2 pack sizes: 50 mg, 100 mg. The CAS number, full sequence and molecular weight are recorded in the lot-specific certificate of analysis (COA). Purity is stated at ≥99.0% (HPLC) with blue-green lyophilized powder appearance. Each kit contains 10 vials; minimum order quantity is 1 kit. Store the lyophilized powder at -20 °C, protected from light and moisture. For laboratory research use only; not for human or veterinary use.",
       "faqs": [
         {
           "q": "How is GHK-Cu tested for purity and identity?",

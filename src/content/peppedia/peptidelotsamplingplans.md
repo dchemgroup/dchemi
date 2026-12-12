@@ -19,6 +19,11 @@ faqs:
     a: 'Not by regulation for research-use material, but a written plan is what turns an ad hoc check into a record that can be defended later. Buyers ask for the plan during an audit.'
   - q: 'When should a lot be rejected outright?'
     a: 'When the sample fails a specification that the purchase order named, or when the certificate cannot be reconciled with the material. Do not average a failure away across a kit.'
+references:
+  - text: "USP General Chapter <621>, Chromatography"
+    url: "https://www.usp.org/usp-nf"
+  - text: "ICH Q2(R2), Validation of Analytical Procedures (2023)"
+    url: "https://www.ich.org/page/quality-guidelines"
 ---
 
 A kit of ten vials arrives. You are not going to test all ten, and testing none is not a plan either. The question is how much evidence you need per lot, and how to record it so that it still means something in two years.

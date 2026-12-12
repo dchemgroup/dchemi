@@ -19,6 +19,11 @@ faqs:
     a: 'There is no single threshold, but coupling efficiency and deletion-sequence load rise noticeably beyond roughly thirty residues, and every additional residue compounds the effect.'
   - q: 'Can a supplier guarantee a custom sequence will work?'
     a: 'No. Feasibility is an assessment based on sequence motifs, not a guarantee. The deliverable is a specification and a lot that meets it, not a biological outcome.'
+references:
+  - text: "ICH Q2(R2), Validation of Analytical Procedures (2023)"
+    url: "https://www.ich.org/page/quality-guidelines"
+  - text: "ISO/IEC 17025:2017, General requirements for the competence of testing and calibration laboratories"
+    url: "https://www.iso.org/standard/66912.html"
 ---
 
 Off-the-shelf catalogue compounds are the minority of what a laboratory actually needs. A custom sequence usually differs from a catalogue item by one or two deliberate changes — an acetylated N-terminus, an amidated C-terminus, a lipid chain, a PEG moiety, a cyclised backbone — and each change carries its own synthesis risk, purification cost and analytical consequence.

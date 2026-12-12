@@ -18,6 +18,11 @@ faqs:
     a: "Only if you have verified it. The assigned value should come from your own analysis of the standard, with the method and the uncertainty recorded."
   - q: "What is system suitability testing?"
     a: "A short set of checks run before samples: retention time reproducibility, peak symmetry, resolution between the main peak and the nearest impurity, and a response check against the standard."
+references:
+  - text: "ICH Q2(R2), Validation of Analytical Procedures (2023)"
+    url: "https://www.ich.org/page/quality-guidelines"
+  - text: "ISO/IEC 17025:2017, General requirements for the competence of testing and calibration laboratories"
+    url: "https://www.iso.org/standard/66912.html"
 ---
 
 Every laboratory that runs a purity or content assay eventually needs a reference standard, and most buy one badly. The common failure is buying a certified material at ten times the price for an assay that only needs a well-characterised comparator, or the opposite: using an unqualified vial as if it were a standard and building a year of data on an unknown baseline.

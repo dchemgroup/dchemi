@@ -19,6 +19,11 @@ faqs:
     a: 'Not necessarily. Test the first lot from a new supplier, any lot going into a regulated or published study, and any lot whose price moved sharply. Routine lots can rely on the supplier certificate plus your own incoming check.'
   - q: 'What does a third-party report not tell you?'
     a: 'It does not tell you the material is suitable for your assay. Identity and purity are necessary and not sufficient; matrix effects, adsorption and lot-to-lot behaviour still have to be tested in your own system.'
+references:
+  - text: "ICH Q2(R2), Validation of Analytical Procedures (2023)"
+    url: "https://www.ich.org/page/quality-guidelines"
+  - text: "ISO/IEC 17025:2017, General requirements for the competence of testing and calibration laboratories"
+    url: "https://www.iso.org/standard/66912.html"
 ---
 
 An in-house certificate and an independent report answer the same question — what is in this vial — but they carry different weight, because one is issued by the party selling the material. Understanding the difference tells you when the extra cost buys something real.

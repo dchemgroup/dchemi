@@ -18,6 +18,11 @@ faqs:
     a: "Yes for almost all receptor assays. The four-parameter logistic handles asymmetry that a three-parameter fit misrepresents, and it is available in every standard curve-fitting package."
   - q: "How do I express potency?"
     a: "As an EC50 with a confidence interval, and as a relative potency against a reference standard. The second is what makes lots comparable across days."
+references:
+  - text: "USP General Chapter <621>, Chromatography"
+    url: "https://www.usp.org/usp-nf"
+  - text: "ICH Q2(R2), Validation of Analytical Procedures (2023)"
+    url: "https://www.ich.org/page/quality-guidelines"
 ---
 
 A purity certificate tells you what fraction of the material is the intended molecule. It does not tell you whether that molecule still works. Potency assays fill that gap, and they are the part of peptide QC most often improvised — a single concentration, a single plate, no reference standard, and an EC50 calculated from four points.

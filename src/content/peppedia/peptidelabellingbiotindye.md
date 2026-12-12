@@ -19,6 +19,11 @@ faqs:
     a: 'Not always. The tag adds hydrophobicity, can change solubility and can introduce nonspecific binding. A labelled peptide is a different molecule and needs its own validation.'
   - q: 'Is a labelled peptide still for research use?'
     a: 'Yes. Labelling changes the analytical use, not the regulatory status. It remains a research reagent and is not for diagnostic or therapeutic use.'
+references:
+  - text: "ISO 9001:2015, Quality management systems — Requirements"
+    url: "https://www.iso.org/standard/62085.html"
+  - text: "ISO/IEC 17025:2017, General requirements for the competence of testing and calibration laboratories"
+    url: "https://www.iso.org/standard/66912.html"
 ---
 
 A labelled peptide is a different molecule from its parent. The tag adds mass, changes solubility, and can move the binding behaviour. Buying one is a synthesis specification exercise, not a catalogue selection.

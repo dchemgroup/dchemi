@@ -19,6 +19,11 @@ faqs:
     a: 'A single stock at the highest workable concentration, split into single-use aliquots, is more reproducible than re-dissolving a vial each time. Repeated freeze-thaw is the larger error source.'
   - q: 'Is a ten-fold serial dilution always appropriate?'
     a: 'Only when the assay response spans several orders of magnitude. For a narrow window, half-log or two-fold steps give better curve resolution with fewer points lost at the extremes.'
+references:
+  - text: "ICH Q2(R2), Validation of Analytical Procedures (2023)"
+    url: "https://www.ich.org/page/quality-guidelines"
+  - text: "ISO/IEC 17025:2017, General requirements for the competence of testing and calibration laboratories"
+    url: "https://www.iso.org/standard/66912.html"
 ---
 
 Most failed assays do not fail because the peptide was wrong. They fail because the concentration on the worksheet was not the concentration in the well. The arithmetic is simple; the places it goes wrong are not.

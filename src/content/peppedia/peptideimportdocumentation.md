@@ -19,6 +19,11 @@ faqs:
     a: 'The invoice, packing list, the intended-use statement and, where the country requires it, an import permit or registration number. Speed comes from having these before the shipment arrives.'
   - q: 'What happens when documents and shipment disagree?'
     a: 'The shipment is held. A discrepancy between the invoice value, the weight and the packing list is the most common reason for delay, and it is resolved by the supplier issuing corrected documents.'
+references:
+  - text: "ISO 9001:2015, Quality management systems — Requirements"
+    url: "https://www.iso.org/standard/62085.html"
+  - text: "ISO/IEC 17025:2017, General requirements for the competence of testing and calibration laboratories"
+    url: "https://www.iso.org/standard/66912.html"
 ---
 
 A shipment that clears customs without friction is not lucky. It arrives with a document set that answers the questions an officer will ask before the officer asks them. For research peptides the set is small and predictable, and most delays come from one document disagreeing with another.

@@ -17,6 +17,11 @@ faqs:
     a: 'No. Purity is an area percentage at a chosen wavelength. Water content and counter-ion mass are outside it, so a high-purity lot can still deliver materially less NAD+ per milligram of powder.'
   - q: 'How should NAD+ be stored?'
     a: 'Our specification is −20 °C, protected from light and moisture. Solutions are held at 2–8 °C and used promptly. Repeated warming to room temperature and cooling back is the handling pattern to avoid.'
+references:
+  - text: "USP General Chapter <621>, Chromatography"
+    url: "https://www.usp.org/usp-nf"
+  - text: "ICH Q2(R2), Validation of Analytical Procedures (2023)"
+    url: "https://www.ich.org/page/quality-guidelines"
 ---
 
 NAD+ is the one line in a peptide order that does not behave like a peptide. It is a dinucleotide — CAS 53-84-9, molecular weight about 663 — with no sequence to confirm, a different wavelength for purity, and a moisture sensitivity that determines whether the lot is still usable three months after delivery. Buying it on a peptide specification is the mistake that matters.

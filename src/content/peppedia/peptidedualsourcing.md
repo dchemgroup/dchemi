@@ -19,6 +19,11 @@ faqs:
     a: 'It reduces supply risk and can increase quality risk, because two processes mean two sets of variability. The mitigation is a documented bridging test on each lot, not an assumption of equivalence.'
   - q: 'What is the cheapest way to keep a second source warm?'
     a: 'One small order per quarter of the compound with the highest consumption, tested in-house and recorded. That keeps the account active and the documentation current.'
+references:
+  - text: "ISO 9001:2015, Quality management systems — Requirements"
+    url: "https://www.iso.org/standard/62085.html"
+  - text: "ISO/IEC 17025:2017, General requirements for the competence of testing and calibration laboratories"
+    url: "https://www.iso.org/standard/66912.html"
 ---
 
 Single sourcing is efficient until the day it is not. A supplier that stops shipping, changes a purification method or fails a lot can halt a study with no warning. Dual sourcing is the insurance, and like insurance it costs something every year whether or not it is used.

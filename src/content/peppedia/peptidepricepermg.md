@@ -17,6 +17,11 @@ faqs:
     a: 'Almost always, and often by a wide margin, because packaging and handling are a fixed cost per vial. The trade-off is that a larger vial opened repeatedly carries more handling risk.'
   - q: 'When does a bulk order actually save money?'
     a: 'When the tier discount exceeds the storage and handling cost of holding the stock. The 10–49 and 50+ bands are typically worth several percent, which is easy to lose again on a lot that degrades in storage.'
+references:
+  - text: "ISO 9001:2015, Quality management systems — Requirements"
+    url: "https://www.iso.org/standard/62085.html"
+  - text: "ISO/IEC 17025:2017, General requirements for the competence of testing and calibration laboratories"
+    url: "https://www.iso.org/standard/66912.html"
 ---
 
 Two quotations for "5 mg BPC-157" can differ by 30% and still both be honest, because the kit is a container rather than a quantity. The only figure that survives comparison is **cost per milligram of net peptide**, and reaching it takes three adjustments: strength, salt and water, and landed cost.

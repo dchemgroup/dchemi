@@ -18,6 +18,11 @@ faqs:
     a: "Yes, at -80 C, in single-use aliquots. Freezing a solution in one tube and thawing it repeatedly is the fastest way to aggregate a peptide."
   - q: "Why does my solution turn cloudy after a week?"
     a: "Usually aggregation or microbial growth. A 0.22 micron filter and a visual check under light will tell you which, before you use it in an assay."
+references:
+  - text: "ICH Q1A(R2), Stability Testing of New Drug Substances and Products (2003)"
+    url: "https://www.ich.org/page/quality-guidelines"
+  - text: "WHO Technical Report Series 961, Annex 2: Guidelines on the international packaging and shipping of vaccines (2005)"
+    url: "https://www.who.int/publications/i/item/WHO-TRS-961"
 ---
 
 Reconstitution is the point where a stable lyophilised powder becomes a solution with a shelf life measured in days, and most laboratories invent that shelf life rather than measuring it. The result is either wasteful discarding of good material or, worse, use of a degraded solution in an assay whose failure is then blamed on the peptide.

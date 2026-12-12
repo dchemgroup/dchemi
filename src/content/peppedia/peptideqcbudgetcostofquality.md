@@ -18,6 +18,11 @@ faqs:
     a: "No. A high purity figure for the wrong molecule is entirely possible, and identity is the cheaper of the two tests when outsourced as a single mass confirmation."
   - q: "Is third-party testing worth the premium?"
     a: "For a dispute, a first lot from a new supplier, or a customer audit, yes. For routine release testing of a known supplier, an in-house method with an in-house standard is usually enough."
+references:
+  - text: "USP General Chapter <621>, Chromatography"
+    url: "https://www.usp.org/usp-nf"
+  - text: "ICH Q2(R2), Validation of Analytical Procedures (2023)"
+    url: "https://www.ich.org/page/quality-guidelines"
 ---
 
 Quality testing is usually discussed as a technical question and budgeted as an afterthought. The result is predictable: a laboratory either tests everything on every lot and spends more on QC than on peptide, or tests nothing and discovers the problem in an assay that cannot be repeated.

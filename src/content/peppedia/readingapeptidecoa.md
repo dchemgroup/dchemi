@@ -16,6 +16,11 @@ faqs:
     a: 'A datasheet describes the catalogue item in general — sequence, molecular weight, typical purity. A COA reports what was measured on one specific batch, with a lot number, methods and acceptance limits.'
   - q: 'Is a chromatogram image required on the COA?'
     a: 'It is good practice but not mandatory. What matters is the reported purity, the method, the wavelength and the retention time; the trace is supporting evidence that helps you sanity-check the number.'
+references:
+  - text: "USP General Chapter <621>, Chromatography"
+    url: "https://www.usp.org/usp-nf"
+  - text: "ICH Q2(R2), Validation of Analytical Procedures (2023)"
+    url: "https://www.ich.org/page/quality-guidelines"
 ---
 
 A certificate of analysis is the only document that connects a number on a marketing page to a physical vial in your hand. Most problems with peptide supply are not "the material was fake" — they are "the certificate did not say what the buyer assumed". This page walks through the sections in the order they usually appear.

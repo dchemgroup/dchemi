@@ -17,6 +17,13 @@ faqs:
     a: 'It should be supplied as a sterile, preserved solution, but the specification is what matters: ask for sterility, bacterial endotoxin, particulate matter, pH and preservative assay on the lot certificate. A preserved solution is not the same claim as a sterile one.'
   - q: 'Can preserved water be frozen?'
     a: 'No. Our specification stores it at 2–8 °C, protected from light, and explicitly says not to freeze. Freezing can concentrate the preservative and crack the container.'
+references:
+  - text: "USP General Chapter <921>, Water Determination"
+    url: "https://www.usp.org/usp-nf"
+  - text: "ICH Q2(R2), Validation of Analytical Procedures (2023)"
+    url: "https://www.ich.org/page/quality-guidelines"
+  - text: "ISO/IEC 17025:2017, General requirements for the competence of testing and calibration laboratories"
+    url: "https://www.iso.org/standard/66912.html"
 ---
 
 Solvent is the cheapest line on a peptide order and the one most often specified by habit. The three questions that actually decide the purchase are: which preserved water the vial contains, whether its pH suits the peptide's salt form, and which release tests the lot carries. Everything else — vial size, kit count, label wording — follows from those.

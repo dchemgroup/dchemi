@@ -19,6 +19,11 @@ faqs:
     a: 'Water content, the presence of a hygroscopic counter-ion, the container closure, and any history of degradation at the specified storage condition.'
   - q: 'What should a lab do at the retest date?'
     a: 'Re-run identity and purity on the retained material, compare against the release data, and record the outcome before using the lot further.'
+references:
+  - text: "ICH Q1A(R2), Stability Testing of New Drug Substances and Products (2003)"
+    url: "https://www.ich.org/page/quality-guidelines"
+  - text: "WHO Technical Report Series 961, Annex 2: Guidelines on the international packaging and shipping of vaccines (2005)"
+    url: "https://www.who.int/publications/i/item/WHO-TRS-961"
 ---
 
 A certificate that carries a retest date instead of an expiry date is not being vague — it is describing a different kind of claim. Understanding which claim is being made changes what a laboratory does with a lot that has been in the freezer for two years, and what a buyer should ask before accepting a short interval.

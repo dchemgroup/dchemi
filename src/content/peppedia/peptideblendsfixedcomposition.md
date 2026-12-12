@@ -15,6 +15,11 @@ faqs:
     a: 'Only if the method resolves every component and the figure is defined per component. A single area percentage across co-eluting components hides the ratio, which is the part that matters.'
   - q: 'Why are blends harder to source than single peptides?'
     a: 'Because they are compounded, not synthesised as one molecule. The ratio, the filling accuracy and the homogeneity of the powder all depend on process control at the supplier, not on the synthesis alone.'
+references:
+  - text: "ICH Q2(R2), Validation of Analytical Procedures (2023)"
+    url: "https://www.ich.org/page/quality-guidelines"
+  - text: "ISO/IEC 17025:2017, General requirements for the competence of testing and calibration laboratories"
+    url: "https://www.iso.org/standard/66912.html"
 ---
 
 A blend is not a bigger peptide. It is a formulation: two or more peptides (sometimes plus an ancillary) filled into one vial at a defined ratio. That changes what you must specify, and it changes what a certificate can prove.

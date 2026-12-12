@@ -18,6 +18,11 @@ faqs:
     a: "The ability to resolve the main peak from degradation products and from the counter-ion. Demonstrate it by stressing a sample, not by asserting it."
   - q: "How often does the method need re-validation?"
     a: "On a change of column chemistry, mobile phase composition or detector, or when system suitability starts failing. Routine re-checks belong to system suitability, not validation."
+references:
+  - text: "USP General Chapter <621>, Chromatography"
+    url: "https://www.usp.org/usp-nf"
+  - text: "ICH Q2(R2), Validation of Analytical Procedures (2023)"
+    url: "https://www.ich.org/page/quality-guidelines"
 ---
 
 A laboratory that runs its own HPLC for peptide release testing has, in practice, a method that has never been validated. It was adapted from a supplier certificate, it separates the main peak from something, and nobody has measured whether the separation means anything.

@@ -16,6 +16,11 @@ faqs:
     a: 'Vials are filled in batches during one lyophilisation run, so a kit keeps a single lot number and a single certificate of analysis across ten units. It also matches how laboratories consume material over a study.'
   - q: 'Is a higher purity number always better?'
     a: 'Not on its own. Purity (HPLC area %) describes how much of the UV-absorbing signal is the target peptide; content (mass balance) tells you how much peptide is actually in the vial. Both matter, and both belong on the certificate.'
+references:
+  - text: "ICH Q2(R2), Validation of Analytical Procedures (2023)"
+    url: "https://www.ich.org/page/quality-guidelines"
+  - text: "ISO/IEC 17025:2017, General requirements for the competence of testing and calibration laboratories"
+    url: "https://www.iso.org/standard/66912.html"
 ---
 
 Peptides sit in an unusual spot in the laboratory supply chain: small enough to be made by solid-phase synthesis, complex enough that two suppliers can quote the "same" product and deliver materially different material. This primer covers what the product actually is, how it is made, and which numbers on the paperwork deserve your attention.

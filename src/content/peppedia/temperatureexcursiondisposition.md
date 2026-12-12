@@ -18,6 +18,11 @@ faqs:
     a: "Retest when the excursion is short and the molecule is a lyophilised powder; reject when the product is a solution, when the indicator shows a breach, or when the excursion exceeded 72 hours."
   - q: "Does a cold excursion matter as much as a warm one?"
     a: "Less often, but freezing a liquid formulation can cause aggregation and freeze-thaw damage. A solution that arrived frozen should be inspected for particulates before use."
+references:
+  - text: "ICH Q1A(R2), Stability Testing of New Drug Substances and Products (2003)"
+    url: "https://www.ich.org/page/quality-guidelines"
+  - text: "WHO Technical Report Series 961, Annex 2: Guidelines on the international packaging and shipping of vaccines (2005)"
+    url: "https://www.who.int/publications/i/item/WHO-TRS-961"
 ---
 
 Most peptide shipments arrive in spec. The ones that do not arrive become a decision problem: the material is in your hands, the experiment is waiting, and the honest question is whether the excursion changed anything that matters. Answering it from evidence takes an hour; answering it from optimism takes a failed experiment and a wasted lot.

@@ -19,6 +19,11 @@ faqs:
     a: 'Ask which steps happen on their site: synthesis, purification, lyophilisation, fill. A supplier who cannot describe the split is usually a trading intermediary.'
   - q: 'Should a supplier charge for a qualification sample?'
     a: 'Often yes, and that is normal. Free samples are usually unsold production or promotional stock, which is exactly what you cannot audit.'
+references:
+  - text: "ISO 9001:2015, Quality management systems — Requirements"
+    url: "https://www.iso.org/standard/62085.html"
+  - text: "ISO/IEC 17025:2017, General requirements for the competence of testing and calibration laboratories"
+    url: "https://www.iso.org/standard/66912.html"
 ---
 
 Supplier qualification for research peptides is not a compliance ritual. It is a set of questions whose answers predict whether the next lot will match this one, whether a dispute can be resolved with evidence, and whether the documentation will survive the first serious review by a customer's quality department.

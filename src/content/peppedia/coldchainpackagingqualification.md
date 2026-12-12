@@ -18,6 +18,11 @@ faqs:
     a: "Three seasonal profiles is the convention: summer, winter and ambient. A small supplier can start with two — the hottest and the coldest route it actually serves."
   - q: "What temperature should a lyophilised peptide ship at?"
     a: "Ambient is acceptable for most lyophilised powders over short transits. Frozen or 2-8 C is used for proteins, solutions and long routes."
+references:
+  - text: "ICH Q1A(R2), Stability Testing of New Drug Substances and Products (2003)"
+    url: "https://www.ich.org/page/quality-guidelines"
+  - text: "WHO Technical Report Series 961, Annex 2: Guidelines on the international packaging and shipping of vaccines (2005)"
+    url: "https://www.who.int/publications/i/item/WHO-TRS-961"
 ---
 
 A shipping box is a small controlled environment that nobody qualifies. Suppliers buy an insulated liner, add gel packs, and hope; buyers receive a parcel that feels cold and assume it is fine. Both are guesses.

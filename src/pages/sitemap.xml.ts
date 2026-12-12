@@ -4,6 +4,8 @@ import data from '../data/peptides.json';
 import coaLots from '../../data/coa-lots.json';
 import { COMPARISONS } from '../lib/comparisons';
 import { CATEGORY_PAGES } from '../lib/categories';
+import { readdirSync, statSync } from 'node:fs';
+import { join } from 'node:path';
 
 const SITE = 'https://dchemi.com';
 
@@ -55,7 +57,6 @@ export const GET: APIRoute = async () => {
     ...staticPages.map(
       (p) => `  <url>
     <loc>${SITE}${p.loc}</loc>
-    <lastmod>${today}</lastmod>
     <changefreq>${p.changefreq}</changefreq>
     <priority>${p.priority}</priority>
   </url>`
@@ -73,7 +74,6 @@ export const GET: APIRoute = async () => {
           : '';
       return `  <url>
     <loc>${SITE}/peptides/${p.slug}</loc>
-    <lastmod>${dataDate}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
 ${image}  </url>`;
@@ -81,7 +81,6 @@ ${image}  </url>`;
     ...comparisons.map(
       (pair) => `  <url>
     <loc>${SITE}/compare/${pair}</loc>
-    <lastmod>${today}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>`
@@ -94,6 +93,25 @@ ${image}  </url>`;
     <priority>0.8</priority>
   </url>`
     ),
+    // Specification sheets: one per product, lastmod from the file itself.
+    ...(() => {
+      const dir = join(process.cwd(), 'public', 'documents', 'specifications');
+      let files: string[] = [];
+      try {
+        files = readdirSync(dir).filter((f) => f.endsWith('.pdf'));
+      } catch {
+        return [] as string[];
+      }
+      return files.sort().map((f) => {
+        const stamp = new Date(statSync(join(dir, f)).mtime).toISOString().slice(0, 10);
+        return `  <url>
+    <loc>${SITE}/documents/specifications/${f}</loc>
+    <lastmod>${stamp}</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>`;
+      });
+    })(),
     // Certificates of analysis: PDFs are indexable and this is the only machine
     // readable list of them. lastmod is the lot's analysis date.
     ...Object.values(coaLots as Record<string, { lot: string; url: string; analysisDate?: string }>).map(

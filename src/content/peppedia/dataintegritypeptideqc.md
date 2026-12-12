@@ -18,6 +18,11 @@ faqs:
     a: "No. Failed runs are part of the record. Keep them, annotate why they were rejected, and link them to the investigation."
   - q: "How long should raw data be kept?"
     a: "As long as the results they support. For research data, five years is a working default; for anything published or supplied to a customer, longer."
+references:
+  - text: "USP General Chapter <621>, Chromatography"
+    url: "https://www.usp.org/usp-nf"
+  - text: "ICH Q2(R2), Validation of Analytical Procedures (2023)"
+    url: "https://www.ich.org/page/quality-guidelines"
 ---
 
 Data integrity sounds like a regulatory topic and is really a practical one: can you show, six months from now, that the number you reported came from the sample you say it came from, analysed the way you say it was? If the answer depends on memory, the data are not defensible.

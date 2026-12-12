@@ -19,6 +19,11 @@ faqs:
     a: 'Yes, at the same solvent percentage and the same volume added. If the peptide is added in DMSO or a dilute acid, the vehicle is a variable and must be controlled.'
   - q: 'How long is a peptide stable in complete medium?'
     a: 'It varies with the sequence, the temperature and the medium. Peptidases in serum shorten the half-life substantially, which is why many protocols replace medium rather than rely on a single addition.'
+references:
+  - text: "ICH Q2(R2), Validation of Analytical Procedures (2023)"
+    url: "https://www.ich.org/page/quality-guidelines"
+  - text: "ISO/IEC 17025:2017, General requirements for the competence of testing and calibration laboratories"
+    url: "https://www.iso.org/standard/66912.html"
 ---
 
 A peptide that behaved perfectly in buffer can behave differently the moment it meets serum, plastic and a filtration membrane. None of those effects show up on a certificate, and all of them change the concentration the cells actually see.

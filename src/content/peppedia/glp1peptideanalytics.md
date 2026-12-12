@@ -15,6 +15,11 @@ faqs:
     a: 'Not on its own. Lipidated analogues may carry impurities with similar chromophores but different acylation states. Mass confirmation, and ideally a second orthogonal method, is needed to establish identity and purity together.'
   - q: 'What causes carryover between injections?'
     a: 'Hydrophobic, lipidated peptides adsorb to tubing, seals and the column inlet. Blank injections and a stronger wash solvent are the standard mitigations, and both should be part of method validation.'
+references:
+  - text: "USP General Chapter <621>, Chromatography"
+    url: "https://www.usp.org/usp-nf"
+  - text: "ICH Q2(R2), Validation of Analytical Procedures (2023)"
+    url: "https://www.ich.org/page/quality-guidelines"
 ---
 
 Metabolic peptides — GLP-1, GIP and amylin analogues — are among the most commercially visible products in the research catalogue and among the least forgiving analytically. They combine high hydrophobicity, site-specific modification and a strong tendency to self-associate. A method optimised for a simple linear peptide will often report a confident number that does not survive a second look.

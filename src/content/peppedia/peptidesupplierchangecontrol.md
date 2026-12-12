@@ -18,6 +18,11 @@ faqs:
     a: "Thirty days before shipment is a reasonable default for process changes, and immediate notification for changes that affect an already-released lot."
   - q: "What if the supplier refuses a change control clause?"
     a: "Ask for notification only, rather than approval rights. Many suppliers will accept a notification obligation even when they will not accept a veto."
+references:
+  - text: "ISO 9001:2015, Quality management systems — Requirements"
+    url: "https://www.iso.org/standard/62085.html"
+  - text: "ISO/IEC 17025:2017, General requirements for the competence of testing and calibration laboratories"
+    url: "https://www.iso.org/standard/66912.html"
 ---
 
 A peptide buyer's assumptions are built on the first lot: this impurity profile, this water content, this dissolution behaviour. When a supplier changes the synthesis route or the lyophilisation cycle without saying so, the second lot can differ in ways the certificate does not capture, and the assay that worked in January fails in June.

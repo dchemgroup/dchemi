@@ -18,6 +18,11 @@ faqs:
     a: "Usually a cycle run above the formulation's collapse temperature, or a fill volume that was too high. It is a process signal, not a cosmetic one."
   - q: "Should I ask for the cycle parameters?"
     a: "Ask for the shelf temperature, chamber pressure and duration, plus the residual water result. A supplier who cannot state them is not controlling the step."
+references:
+  - text: "ICH Q1A(R2), Stability Testing of New Drug Substances and Products (2003)"
+    url: "https://www.ich.org/page/quality-guidelines"
+  - text: "WHO Technical Report Series 961, Annex 2: Guidelines on the international packaging and shipping of vaccines (2005)"
+    url: "https://www.who.int/publications/i/item/WHO-TRS-961"
 ---
 
 Lyophilisation is the step that turns a purified peptide solution into the powder a laboratory receives, and it is the step buyers understand least. The certificate reports a water figure; the vial shows a cake; the rest of the cycle is invisible. That invisibility is where quality is won and lost.

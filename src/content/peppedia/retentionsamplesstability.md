@@ -18,6 +18,15 @@ faqs:
     a: "Yes. A retained sample stored more casually than the working stock cannot answer a question about the working stock."
   - q: "What is the difference between a retention sample and a stability sample?"
     a: "A retention sample is an archive of what was received. A stability sample is a scheduled series pulled at defined intervals. The first answers what, the second answers how long."
+references:
+  - text: "ICH Q1A(R2), Stability Testing of New Drug Substances and Products (2003)"
+    url: "https://www.ich.org/page/quality-guidelines"
+  - text: "WHO Technical Report Series 961, Annex 2: Guidelines on the international packaging and shipping of vaccines (2005)"
+    url: "https://www.who.int/publications/i/item/WHO-TRS-961"
+  - text: "USP General Chapter <621>, Chromatography"
+    url: "https://www.usp.org/usp-nf"
+  - text: "ICH Q2(R2), Validation of Analytical Procedures (2023)"
+    url: "https://www.ich.org/page/quality-guidelines"
 ---
 
 Retention samples are the cheapest insurance a laboratory can hold, and most hold none. The vial that could answer a question six months from now was used in an experiment, and the lot record contains a certificate and a date.

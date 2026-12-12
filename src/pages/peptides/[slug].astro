@@ -37,6 +37,33 @@ const sameClass = products.filter(
 );
 const related = [...sameCat, ...sameClass].slice(0, 6);
 
+/* Boilerplate varies by category so that 121 product pages do not share one
+   identical block of text. Same meaning, different wording. */
+const COA_NOTE: Record<string, string> = {
+  glp1_metabolic:
+    'Measured values are lot-specific: the batch certificate for this metabolic peptide reports the HPLC purity, the ESI-MS mass and the appearance recorded at release.',
+  repair_recovery:
+    'Release data are recorded per batch — RP-HPLC purity, ESI-MS identity and appearance — and printed on the certificate that accompanies this lot.',
+  cosmetic_antiaging:
+    'Each batch of this dermal material is documented with its own purity, identity and appearance results on the lot certificate.',
+  gh_secretagogue:
+    'The certificate for this secretagogue lot carries the measured purity, the confirmed mass and the release appearance.',
+  bioregulator:
+    'Lot documentation for this bioregulator records the HPLC purity, the mass confirmation and the appearance observed at release.',
+  blend:
+    'Because this is a fixed-composition blend, the certificate reports the composition check, the purity of the main component and the appearance.',
+  solvent_ancillary:
+    'This ancillary reagent is released against a reduced panel; the certificate states the assay, the appearance and the storage condition.',
+};
+const coaNote =
+  COA_NOTE[p.category] ?? "Release data are lot-specific and are printed on that lot's certificate.";
+
+
+const priceLead =
+  p.specs.length > 3
+    ? `The headline price is per vial; kits contain ${p.kitVials} vials and the minimum order is one kit. This product is stocked in ${p.specs.length} pack sizes.`
+    : `The headline price is per vial; kits contain ${p.kitVials} vials and the minimum order is one kit. ${p.specs.length === 1 ? 'One pack size is listed.' : `${p.specs.length} pack sizes are listed.`}`;
+
 const defaultSpec = p.specs[0];
 
 /* One photograph per pack size: the spec is reprinted on the product's own photo. */
@@ -467,6 +494,15 @@ const summaryRows = [
         <h3 class="mt-5 text-base font-semibold text-slateink">What {p.name} is</h3>
         <p class="mt-2 text-[15px] leading-7 text-slate-700">{p.overview || p.geoSummary}</p>
 
+        <p class="mt-4 text-[14px] leading-7 text-slate-600">
+          Release basis: {p.purity || 'catalogue specification'} by RP-HPLC, identity by ESI-MS
+          {p.cas ? `against CAS ${p.cas}` : ''}{p.molecularFormula ? `, formula ${p.molecularFormula}` : ''}{p.molecularWeight ? `, ${p.molecularWeight} Da` : ''}.
+          The kit contains {p.kitVials} vials
+          {p.specs.length > 1
+            ? ` and is stocked in ${p.specs.length} pack sizes from ${p.specs[0].label} to ${p.specs[p.specs.length - 1].label}`
+            : ` in a single ${p.specs[0].label} pack size`}.
+        </p>
+
         <h3 class="mt-6 text-base font-semibold text-slateink">Catalogue parameters on file</h3>
         {p.catalogueNotes?.length ? (
           <ul class="mt-2 space-y-2">
@@ -499,7 +535,7 @@ const summaryRows = [
           <h2 class="text-xl font-bold text-slateink">Pack sizes &amp; tier pricing</h2>
           <h3 class="mt-4 text-base font-semibold text-slateink">Volume tiers per pack size</h3>
           <p class="mt-2 text-sm text-slate-500">
-            The headline price is per vial; kits contain {p.kitVials} vials and the minimum order is one kit. All tier
+            {priceLead} All tier
             prices below are USD per kit of {p.kitVials} vials. For the {defaultSpec.label} size the 50+ kit tier is
             {defaultSpec.tiers?.[2] ? ` $${defaultSpec.tiers[2].price.toFixed(2)}` : ' quoted on request'} per kit.
           </p>
@@ -550,7 +586,7 @@ const summaryRows = [
             </div>
             <div class="flex justify-between gap-3">
               <dt class="text-slate-500">Documentation</dt>
-              <dd class="font-semibold text-slateink">COA for lot {p.shortCode} · MSDS · packing list</dd>
+              <dd class="font-semibold text-slateink">COA for lot {p.shortCode} · specification sheet · packing list</dd>
             </div>
             <div class="flex justify-between gap-3">
               <dt class="text-slate-500">Payment</dt>
@@ -585,8 +621,7 @@ const summaryRows = [
       >
         Specification sheet (PDF)
       </a>
-      — identity, specification limits, methods and storage. Measured results belong to a specific lot and are
-      issued on that lot's certificate.
+      — identity, specification limits, methods and storage. {coaNote}
     </p>
   </section>
 

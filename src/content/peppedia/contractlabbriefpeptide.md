@@ -18,6 +18,11 @@ faqs:
     a: "Two per lot: one for testing and one retained. Send them with a lot number, a storage instruction and a chain-of-custody note."
   - q: "What is the most common reason a brief fails?"
     a: "Acceptance criteria left to the laboratory. Without a stated limit, the lab reports a number and the buyer has nothing to compare it against."
+references:
+  - text: "ICH Q2(R2), Validation of Analytical Procedures (2023)"
+    url: "https://www.ich.org/page/quality-guidelines"
+  - text: "ISO/IEC 17025:2017, General requirements for the competence of testing and calibration laboratories"
+    url: "https://www.iso.org/standard/66912.html"
 ---
 
 Outsourcing peptide testing usually begins with an email that says "please test this for purity and identity". What comes back is a certificate that answers a slightly different question, and the buyer discovers the gap only when the result has to be compared with something else.

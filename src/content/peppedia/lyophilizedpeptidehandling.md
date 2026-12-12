@@ -15,6 +15,11 @@ faqs:
     a: 'It depends on the peptide. Most dissolve in sterile water or dilute acetic acid; some require a small amount of DMSO or a buffer at a defined pH. Use the solvent stated on the certificate or datasheet, and add it down the vial wall rather than onto the cake.'
   - q: 'How many freeze–thaw cycles are acceptable?'
     a: 'There is no universal number, but repeated cycling is the most common cause of aggregation in stored solutions. Aliquot on first reconstitution and use each aliquot once.'
+references:
+  - text: "ICH Q1A(R2), Stability Testing of New Drug Substances and Products (2003)"
+    url: "https://www.ich.org/page/quality-guidelines"
+  - text: "WHO Technical Report Series 961, Annex 2: Guidelines on the international packaging and shipping of vaccines (2005)"
+    url: "https://www.who.int/publications/i/item/WHO-TRS-961"
 ---
 
 Lyophilised peptides are shipped at ambient temperature and stored frozen. That gap — ambient during transit, −20 °C on arrival — is where most avoidable losses happen. This note covers the handling sequence that keeps the powder as close as possible to the state it left the freeze-dryer in.

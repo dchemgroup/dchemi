@@ -18,6 +18,11 @@ faqs:
     a: "Yes, provided the research-use statement is translated with equal prominence. A translated label that drops the RUO wording is a compliance defect, not a localisation choice."
   - q: "What if a customer asks whether a peptide works for a condition?"
     a: "Do not answer it. Refer to the published literature and restate the research-use status. A single anecdotal answer can be read as a health claim and reclassify the product."
+references:
+  - text: "ISO 9001:2015, Quality management systems — Requirements"
+    url: "https://www.iso.org/standard/62085.html"
+  - text: "ISO/IEC 17025:2017, General requirements for the competence of testing and calibration laboratories"
+    url: "https://www.iso.org/standard/66912.html"
 ---
 
 Reselling research peptides is a documentation business wearing a logistics coat. The molecules do not change when they pass from a manufacturer to a distributor, but the claims attached to them do — and those claims, not the chemistry, determine whether a product stays inside the research-use boundary or drifts toward something that requires a different regulatory pathway.

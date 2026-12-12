@@ -18,6 +18,11 @@ faqs:
     a: "Enough for the cake plus a small gas volume, typically one third to one half of the vial capacity. Too little headspace produces a collapsed or foamy cake."
   - q: "Should I ask for a specific stopper?"
     a: "For cell-culture work, ask for a stopper with low extractables and confirm that no silicone oil is used. For most research work, a standard butyl stopper is acceptable."
+references:
+  - text: "ICH Q1A(R2), Stability Testing of New Drug Substances and Products (2003)"
+    url: "https://www.ich.org/page/quality-guidelines"
+  - text: "WHO Technical Report Series 961, Annex 2: Guidelines on the international packaging and shipping of vaccines (2005)"
+    url: "https://www.who.int/publications/i/item/WHO-TRS-961"
 ---
 
 Most buyers specify the peptide and ignore the container. That is a mistake in both directions: the vial, the stopper and the headspace all influence how much product survives lyophilisation, how much moisture it picks up afterwards, and how much peptide sticks to the surfaces.

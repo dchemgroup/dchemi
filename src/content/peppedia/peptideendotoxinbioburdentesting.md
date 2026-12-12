@@ -19,6 +19,13 @@ faqs:
     a: 'That the sample, incubated under the specified conditions for the specified period, produced no visible growth. It certifies that test, not the absence of all organisms.'
   - q: 'Should every catalogue peptide carry an endotoxin figure?'
     a: 'Not necessarily. It matters most where the peptide contacts cells or where the assay is sensitive. Ask for the figure on the lot you will use rather than on a representative lot.'
+references:
+  - text: "USP General Chapter <85>, Bacterial Endotoxins Test"
+    url: "https://www.usp.org/usp-nf"
+  - text: "ICH Q2(R2), Validation of Analytical Procedures (2023)"
+    url: "https://www.ich.org/page/quality-guidelines"
+  - text: "ISO/IEC 17025:2017, General requirements for the competence of testing and calibration laboratories"
+    url: "https://www.iso.org/standard/66912.html"
 ---
 
 A research peptide that is 99% pure by HPLC can still ruin a cell-based experiment, because purity measures peptide-related peaks, not what else survived the process. Endotoxin and bioburden answer a different question: what bacterial material is present, and is the vial clean enough to put in front of a living system.

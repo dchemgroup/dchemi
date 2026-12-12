@@ -18,6 +18,11 @@ faqs:
     a: "Phase one within two working days, phase two within thirty. If the root cause is not found by then, document the hypotheses tested and close with a corrective action."
   - q: "Does an OOS always mean the lot is bad?"
     a: "No. Laboratory error, sample handling and method issues account for a large share. The investigation exists to separate those from a genuine product failure."
+references:
+  - text: "USP General Chapter <621>, Chromatography"
+    url: "https://www.usp.org/usp-nf"
+  - text: "ICH Q2(R2), Validation of Analytical Procedures (2023)"
+    url: "https://www.ich.org/page/quality-guidelines"
 ---
 
 An out-of-specification result is a decision point, not a number. The laboratory has a result that says the material fails, and it must decide whether the material is bad, the method is bad, or the sample was mishandled. Handled well, the investigation takes two days and produces a defensible record. Handled badly, it takes a month and produces a re-run.

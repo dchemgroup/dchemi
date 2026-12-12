@@ -19,6 +19,11 @@ faqs:
     a: 'Cracks are cosmetic in most cases, but they increase the surface exposed to moisture on repeated opening. Record them and keep the vial sealed between uses.'
   - q: 'Is cake appearance part of the specification?'
     a: 'It is recorded as appearance on the certificate. Read it as an observation unless the specification states a requirement, and ask what the acceptance criterion actually is.'
+references:
+  - text: "ICH Q1A(R2), Stability Testing of New Drug Substances and Products (2003)"
+    url: "https://www.ich.org/page/quality-guidelines"
+  - text: "WHO Technical Report Series 961, Annex 2: Guidelines on the international packaging and shipping of vaccines (2005)"
+    url: "https://www.who.int/publications/i/item/WHO-TRS-961"
 ---
 
 Before a certificate is read and before a vial is opened, the cake itself is evidence. Its shape, colour and texture record what the freeze-drying cycle did to the material, and in a procurement dispute the photograph of a collapsed cake is often more persuasive than a purity figure.

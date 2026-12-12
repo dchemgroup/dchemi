@@ -18,6 +18,11 @@ faqs:
     a: "A low concentration of a non-ionic detergent can reduce surface adsorption and interfacial aggregation, but it changes the assay. Validate it before adding it to a working protocol."
   - q: "Can I filter aggregates out?"
     a: "You can remove large ones, but a 0.22 micron filter does not remove oligomers, and filtering a solution can itself generate aggregates at the membrane surface."
+references:
+  - text: "ICH Q1A(R2), Stability Testing of New Drug Substances and Products (2003)"
+    url: "https://www.ich.org/page/quality-guidelines"
+  - text: "WHO Technical Report Series 961, Annex 2: Guidelines on the international packaging and shipping of vaccines (2005)"
+    url: "https://www.who.int/publications/i/item/WHO-TRS-961"
 ---
 
 Aggregation is the quiet failure mode of peptide work. Purity is 98%, the certificate is clean, the solution is clear, and the assay still underperforms — because 10% of the peptide is sitting in soluble oligomers that the receptor cannot see. Unlike hydrolysis, aggregation does not change the mass, so a mass confirmation will not warn you.

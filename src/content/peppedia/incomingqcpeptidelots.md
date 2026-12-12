@@ -20,6 +20,11 @@ faqs:
     a: "Weigh the vial, subtract the tare, then correct for water and counter-ion content. A 5-10% shortfall is usually explained by water; a shortfall beyond that is a specification question for the supplier."
   - q: "Can I release a lot on the supplier COA alone?"
     a: "For non-critical work, sometimes. For anything that will generate data you intend to publish or defend, run at least an identity check and a purity check locally. The supplier certificate documents their batch, not your vial."
+references:
+  - text: "USP General Chapter <621>, Chromatography"
+    url: "https://www.usp.org/usp-nf"
+  - text: "ICH Q2(R2), Validation of Analytical Procedures (2023)"
+    url: "https://www.ich.org/page/quality-guidelines"
 ---
 
 Incoming quality control is the step most laboratories skip, and it is the cheapest insurance in the whole workflow. A supplier certificate describes the batch the supplier tested. It does not prove that the vial in your freezer contains that batch, that it survived transit, or that the material behaves the same way in your assay buffer.

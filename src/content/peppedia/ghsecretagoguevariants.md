@@ -17,6 +17,11 @@ faqs:
     a: 'Only if the column, gradient, wavelength and integration rules match. A figure measured at 214 nm and one measured at 280 nm are not the same measurement, and a broad or split peak from one method may not appear in the other.'
   - q: 'Which strengths should a first order use?'
     a: 'Match the strength to how much you will consume per session and how many sessions the study needs. Larger vials lower the cost per milligram but raise the cost of a failed lot and the risk of repeated freeze–thaw on a partially used vial.'
+references:
+  - text: "ICH Q2(R2), Validation of Analytical Procedures (2023)"
+    url: "https://www.ich.org/page/quality-guidelines"
+  - text: "ISO/IEC 17025:2017, General requirements for the competence of testing and calibration laboratories"
+    url: "https://www.iso.org/standard/66912.html"
 ---
 
 Three checks separate a comparable GH secretagogue quote from a number on a page: whether the sequence carries a DAC, which salt form it is supplied as, and the analytical method behind the purity figure. Buyers who skip them end up comparing a modified peptide against an unmodified one, or a 5 mg vial of acetate salt against a 5 mg vial of a different salt.

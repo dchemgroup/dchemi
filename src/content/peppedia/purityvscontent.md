@@ -15,6 +15,11 @@ faqs:
     a: 'Typically by mass balance: gross vial mass, net powder mass, then correction for water (Karl Fischer), counter-ion (ion chromatography or titration) and, in some labs, nitrogen content by elemental analysis.'
   - q: 'Does salt form really change the weight that much?'
     a: 'It can. Acetate and TFA salts add mass per charged residue; for a highly charged peptide the counter-ion can account for a meaningful percentage of the powder you weigh out.'
+references:
+  - text: "USP General Chapter <621>, Chromatography"
+    url: "https://www.usp.org/usp-nf"
+  - text: "ICH Q2(R2), Validation of Analytical Procedures (2023)"
+    url: "https://www.ich.org/page/quality-guidelines"
 ---
 
 Two certificates can both say "≥99%" and still describe vials that differ by 15% in the amount of peptide you can actually dissolve. The confusion comes from reading *purity*, *content* and *net weight* as the same thing. They are three different measurements taken at three different stages.

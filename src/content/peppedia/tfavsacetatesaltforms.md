@@ -19,6 +19,11 @@ faqs:
     a: 'As an anion content by ion chromatography, usually a percentage of the powder weight, alongside residual TFA by ion chromatography or 19F-NMR.'
   - q: 'Can I request a specific salt on a first order?'
     a: 'Yes, but plan for it. A salt exchange on a catalogue item is a custom step with its own lead time and minimum quantity, and it should be written into the specification rather than agreed verbally.'
+references:
+  - text: "ICH Q2(R2), Validation of Analytical Procedures (2023)"
+    url: "https://www.ich.org/page/quality-guidelines"
+  - text: "ISO/IEC 17025:2017, General requirements for the competence of testing and calibration laboratories"
+    url: "https://www.iso.org/standard/66912.html"
 ---
 
 The same peptide sequence can leave a synthesis line as a trifluoroacetate salt, an acetate salt, or a mixture, and the difference is visible in the number printed under "Peptide Content" on the certificate. For a procurement lead the counter-ion is a specification decision, not a packaging detail: it sets the mass you pay for, the way the powder dissolves, and whether a downstream assay behaves the way the literature says it should.

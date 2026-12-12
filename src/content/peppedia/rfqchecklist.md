@@ -16,6 +16,15 @@ faqs:
     a: 'Unit price per kit, tier breaks, currency and incoterm, lead time from payment, shipping cost and method, and the documentation that ships with the goods. A number alone is not a quotation.'
   - q: 'Is a proforma invoice binding?'
     a: 'It is the commercial offer that a bank transfer is based on. Confirm lot numbers, quantities, incoterm and the document list on the proforma before paying — after payment, changes become change orders.'
+references:
+  - text: "ISO 9001:2015, Quality management systems — Requirements"
+    url: "https://www.iso.org/standard/62085.html"
+  - text: "ISO/IEC 17025:2017, General requirements for the competence of testing and calibration laboratories"
+    url: "https://www.iso.org/standard/66912.html"
+  - text: "USP General Chapter <621>, Chromatography"
+    url: "https://www.usp.org/usp-nf"
+  - text: "ICH Q2(R2), Validation of Analytical Procedures (2023)"
+    url: "https://www.ich.org/page/quality-guidelines"
 ---
 
 Most supply problems in this category are preventable at the quotation stage. The twelve questions below are the ones that actually change the outcome; everything else is logistics detail.

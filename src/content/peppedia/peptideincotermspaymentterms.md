@@ -19,6 +19,11 @@ faqs:
     a: 'Freight, insurance, duties, customs brokerage, cold-chain packaging and any import permit costs. A quote that ignores these understates the real per-milligram figure.'
   - q: 'Does the Incoterm change the price on a peptide quote?'
     a: 'It should. A DDP price carries the seller freight, duty and risk, so it is always higher than the same goods quoted EXW. Compare quotes only at the same term.'
+references:
+  - text: "ISO 9001:2015, Quality management systems — Requirements"
+    url: "https://www.iso.org/standard/62085.html"
+  - text: "ISO/IEC 17025:2017, General requirements for the competence of testing and calibration laboratories"
+    url: "https://www.iso.org/standard/66912.html"
 ---
 
 Two clauses decide most of the commercial risk in a peptide purchase, and neither appears in the certificate: the term that says when risk passes, and the terms that say when money moves. Both are negotiable, and both are frequently left to the supplier's default.
